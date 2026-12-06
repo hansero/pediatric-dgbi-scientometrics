@@ -1,0 +1,58 @@
+{
+  "gate_5_status": "READY",
+  "fixed_denominator_n": 728,
+  "errors": [],
+  "warnings": [],
+  "checks_passed": {
+    "master_corpus_n": 728,
+    "prisma_matches_n": true,
+    "gold_recall_pct": 94.44,
+    "yearly_sum_matches_n": true,
+    "table_1_matches_n": true,
+    "bradford_matches_n": true,
+    "specialty_bridge_matches_n": true,
+    "regression_models_bounded_se": 0.803,
+    "open_science_license_safe": true
+  },
+  "figures": {
+    "fig1_prisma_biblio_flow": {
+      "pdf": 46241,
+      "svg": 22051,
+      "png": 999563,
+      "tif": 3065488
+    },
+    "fig2_trends_rome_upset": {
+      "pdf": 48115,
+      "svg": 78674,
+      "png": 1192214,
+      "tif": 3645020
+    },
+    "fig3_rrr_evidence_ror": {
+      "pdf": 62286,
+      "svg": 120929,
+      "png": 849402,
+      "tif": 3810406
+    },
+    "fig4_alluvial_forest": {
+      "pdf": 55353,
+      "svg": 81846,
+      "png": 1601671,
+      "tif": 4109770
+    },
+    "fig_s1_collab_and_journal_bridge": {
+      "pdf": 48614,
+      "svg": 102158,
+      "png": 1397288,
+      "tif": 4358644
+    },
+    "fig_s2_leiden_keywords_and_bursts": {
+      "pdf": 56945,
+      "svg": 135127,
+      "png": 2361981,
+      "tif": 4797786
+    }
+  },
+  "online_resources_xlsx": "c:\\Users\\Oguzhan Serin\\Desktop\\Resul_Bibliyo\\outputs\\tables\\Online_Resources_S1_to_S6.xlsx",
+  "open_science_csv": "c:\\Users\\Oguzhan Serin\\Desktop\\Resul_Bibliyo\\outputs\\open_science\\analytic_corpus_public_release.csv",
+  "open_science_dict": "c:\\Users\\Oguzhan Serin\\Desktop\\Resul_Bibliyo\\outputs\\open_science\\DATA_DICTIONARY.md"
+}

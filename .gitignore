@@ -1,0 +1,53 @@
+# Python & test tooling
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Environment & API secrets
+.env
+.env.*
+
+# Licensed raw, intermediate, and validation datasets (Clarivate WoSCC / Elsevier Scopus must NOT be redistributed)
+data/raw/
+data/processed/
+data/validation/
+
+# Raw institution coauthorship edge list (contains affiliation-parsed contact email string)
+outputs/tables/network_institution_edges.csv
+
+# Oversized TIFF figure exports (vector PDF/SVG and 600-DPI PNG are retained)
+outputs/figures/*.tif
+
+# Unpublished manuscript drafts, EndNote databases, reference PDFs, and internal planning notes
+Submission_*/
+manuscript/
+feedback_from_RESUL_Round1/
+docs/
+/*.pdf
+Plan.md
+Revision Plan.md
+plan_yalınlaştırma.md
+*_StudyFlow_*.md
+final_revision_before_submission.md
+protocol_v1.md
+
+# Local manuscript-draft packaging & target-journal audit helpers (depend on excluded manuscript/ folders)
+src/audit/build_submission_v3.py
+src/audit/docx_exporter.py
+src/audit/manuscript_audit.py
+outputs/reports/phase5_scientific_writing_audit.json
+tests/test_phase5_viz_and_audit.py
+
+# Local OS/editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

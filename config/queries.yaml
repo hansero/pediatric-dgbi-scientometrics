@@ -1,0 +1,219 @@
+version: "v2.2"
+date_span: "2006-2026"
+
+wos:
+  editions:
+    - SCI-EXPANDED
+    - SSCI
+    - ESCI
+  document_types:
+    - Article
+    - Review
+  language: English
+  years: "2006-2026"
+  pilot_blocks:
+    block_1_colic_ids: >
+      TS=("infant* colic*" OR "infantile colic*" OR "baby colic*" OR "infant* distress syndrome"
+      OR (colic* NEAR/3 (infant* OR newborn* OR neonat* OR baby OR babies))
+      OR ("paroxysmal fussing" NEAR/3 (infant* OR baby OR babies))
+      OR (("excessive crying" OR "unexplained crying") NEAR/3 (infant* OR baby OR babies)
+          AND (colic* OR "distress syndrome" OR "functional gastrointestinal" OR "Rome III" OR "Rome IV")))
+    block_2_regurgitation: >
+      TS=("infant* regurgitat*" OR "infantile regurgitat*"
+      OR ((regurgitat* OR posset* OR "spitting up") NEAR/3 (infant* OR newborn* OR neonat* OR baby OR babies))
+      OR ("functional gastroesophageal reflux" NEAR/3 (infant* OR baby OR babies)))
+    block_3_dyschezia: >
+      TS=("infant* dyschezia" OR "infantile dyschezia"
+      OR (dyschezia NEAR/4 (infant* OR newborn* OR neonat* OR baby OR babies OR pediatric* OR paediatric*)))
+    block_4_functional_diarrhea: >
+      TS=("toddler* diarrh*" OR (toddler* NEAR/2 diarrh*)
+      OR "chronic nonspecific diarrh*" OR "chronic non-specific diarrh*"
+      OR ("functional diarrh*" NEAR/5 (infant* OR toddler* OR child* OR pediatric* OR paediatric* OR "Rome III" OR "Rome IV")))
+    block_5_dgbi_umbrella: >
+      TS=(("functional gastrointestinal disorder*" OR "disorders of gut-brain interaction" OR "Rome III" OR "Rome IV")
+      NEAR/6 (infant* OR toddler* OR neonat*)
+      AND (regurgitat* OR posset* OR colic* OR "distress syndrome" OR dyschezia OR "functional diarrh*" OR "toddler* diarrh*"))
+  exclusion_block: >
+    NOT TS=("mitral regurgitation" OR "aortic regurgitation" OR "tricuspid regurgitation" OR "pulmonary regurgitation"
+    OR "valvular regurgitation" OR "valve regurgitation" OR "renal colic" OR "ureter* colic" OR "biliary colic"
+    OR "equine colic" OR horse* OR foal* OR veterinar* OR endometrios* OR rectovaginal
+    OR "preterm infant*" OR "premature infant*" OR "very low birth weight" OR VLBW OR NICU OR "neonatal intensive care" OR "apnea of prematurity"
+    OR "cerebral palsy" OR "neurologically impaired" OR "neurodevelopmental disabilit*"
+    OR "esophageal atresia")
+    NOT WC=("Veterinary Sciences" OR "Cardiac & Cardiovascular Systems" OR "Urology & Nephrology" OR "Dentistry, Oral Surgery & Medicine")
+  api_exclusion_block: >
+    NOT TS=("mitral regurgitation" OR "aortic regurgitation" OR "tricuspid regurgitation" OR "pulmonary regurgitation"
+    OR "valvular regurgitation" OR "valve regurgitation" OR "renal colic" OR "ureter* colic" OR "biliary colic"
+    OR "equine colic" OR horse* OR foal* OR veterinar* OR endometrios* OR rectovaginal
+    OR "preterm infant*" OR "premature infant*" OR "very low birth weight" OR VLBW OR NICU OR "neonatal intensive care" OR "apnea of prematurity"
+    OR "cerebral palsy" OR "neurologically impaired" OR "neurodevelopmental disabilit*"
+    OR "esophageal atresia")
+  api_full_query: |
+    (
+      (
+        TS=(
+          "infant* colic*" OR "infantile colic*" OR "baby colic*"
+          OR "infant* distress syndrome"
+          OR (colic* NEAR/3 (infant* OR newborn* OR neonat* OR baby OR babies))
+          OR ("paroxysmal fussing" NEAR/3 (infant* OR baby OR babies))
+          OR (("excessive crying" OR "unexplained crying") NEAR/3 (infant* OR baby OR babies) AND (colic* OR "distress syndrome" OR "functional gastrointestinal" OR "Rome III" OR "Rome IV"))
+          OR "infant* regurgitat*" OR "infantile regurgitat*"
+          OR ((regurgitat* OR posset* OR "spitting up") NEAR/3 (infant* OR newborn* OR neonat* OR baby OR babies))
+          OR ("functional gastroesophageal reflux" NEAR/3 (infant* OR baby OR babies))
+          OR "infant* dyschezia" OR "infantile dyschezia"
+          OR (dyschezia NEAR/4 (infant* OR newborn* OR neonat* OR baby OR babies OR pediatric* OR paediatric*))
+          OR "toddler* diarrh*" OR (toddler* NEAR/2 diarrh*)
+          OR "chronic nonspecific diarrh*" OR "chronic non-specific diarrh*"
+          OR ("functional diarrh*" NEAR/5 (infant* OR toddler* OR child* OR pediatric* OR paediatric* OR "Rome III" OR "Rome IV"))
+          OR (("functional gastrointestinal disorder*" OR "disorders of gut-brain interaction" OR "Rome III" OR "Rome IV")
+              NEAR/6 (infant* OR toddler* OR neonat*)
+              AND (regurgitat* OR posset* OR colic* OR "distress syndrome" OR dyschezia OR "functional diarrh*" OR "toddler* diarrh*"))
+        )
+      )
+      NOT TS=(
+        "mitral regurgitation" OR "aortic regurgitation" OR "tricuspid regurgitation" OR "pulmonary regurgitation"
+        OR "valvular regurgitation" OR "valve regurgitation" OR "renal colic" OR "ureter* colic" OR "biliary colic"
+        OR "equine colic" OR horse* OR foal* OR veterinar* OR endometrios* OR rectovaginal
+        OR "preterm infant*" OR "premature infant*" OR "very low birth weight" OR VLBW OR NICU OR "neonatal intensive care" OR "apnea of prematurity"
+        OR "cerebral palsy" OR "neurologically impaired" OR "neurodevelopmental disabilit*"
+        OR "esophageal atresia"
+      )
+    )
+    AND PY=(2006-2026)
+    AND DT=(Article OR Review)
+  full_query: |
+    (
+      TS=(
+        "infant* colic*" OR "infantile colic*" OR "baby colic*"
+        OR "infant* distress syndrome"
+        OR (colic* NEAR/3 (infant* OR newborn* OR neonat* OR baby OR babies))
+        OR ("paroxysmal fussing" NEAR/3 (infant* OR baby OR babies))
+        OR (("excessive crying" OR "unexplained crying") NEAR/3 (infant* OR baby OR babies) AND (colic* OR "distress syndrome" OR "functional gastrointestinal" OR "Rome III" OR "Rome IV"))
+        OR "infant* regurgitat*" OR "infantile regurgitat*"
+        OR ((regurgitat* OR posset* OR "spitting up") NEAR/3 (infant* OR newborn* OR neonat* OR baby OR babies))
+        OR ("functional gastroesophageal reflux" NEAR/3 (infant* OR baby OR babies))
+        OR "infant* dyschezia" OR "infantile dyschezia"
+        OR (dyschezia NEAR/4 (infant* OR newborn* OR neonat* OR baby OR babies OR pediatric* OR paediatric*))
+        OR "toddler* diarrh*" OR (toddler* NEAR/2 diarrh*)
+        OR "chronic nonspecific diarrh*" OR "chronic non-specific diarrh*"
+        OR ("functional diarrh*" NEAR/5 (infant* OR toddler* OR child* OR pediatric* OR paediatric* OR "Rome III" OR "Rome IV"))
+        OR (("functional gastrointestinal disorder*" OR "disorders of gut-brain interaction" OR "Rome III" OR "Rome IV")
+            NEAR/6 (infant* OR toddler* OR neonat*)
+            AND (regurgitat* OR posset* OR colic* OR "distress syndrome" OR dyschezia OR "functional diarrh*" OR "toddler* diarrh*"))
+      )
+    )
+    NOT TS=(
+      "mitral regurgitation" OR "aortic regurgitation" OR "tricuspid regurgitation" OR "pulmonary regurgitation"
+      OR "valvular regurgitation" OR "valve regurgitation" OR "renal colic" OR "ureter* colic" OR "biliary colic"
+      OR "equine colic" OR horse* OR foal* OR veterinar* OR endometrios* OR rectovaginal
+      OR "preterm infant*" OR "premature infant*" OR "very low birth weight" OR VLBW OR NICU OR "neonatal intensive care" OR "apnea of prematurity"
+      OR "cerebral palsy" OR "neurologically impaired" OR "neurodevelopmental disabilit*"
+      OR "esophageal atresia"
+    )
+    NOT WC=("Veterinary Sciences" OR "Cardiac & Cardiovascular Systems" OR "Urology & Nephrology" OR "Dentistry, Oral Surgery & Medicine")
+
+scopus:
+  document_types:
+    - ar
+    - re
+  language: English
+  years: "2006-2026"
+  pilot_blocks:
+    block_1_colic_ids: >
+      TITLE-ABS-KEY("infant* colic*" OR "infantile colic*" OR "baby colic*" OR "infant* distress syndrome"
+      OR (colic* W/3 (infant* OR newborn* OR neonat* OR baby OR babies))
+      OR ("paroxysmal fussing" W/3 (infant* OR baby OR babies))
+      OR (("excessive crying" OR "unexplained crying") W/3 (infant* OR baby OR babies)
+          AND (colic* OR "distress syndrome" OR "functional gastrointestinal" OR "Rome III" OR "Rome IV")))
+    block_2_regurgitation: >
+      TITLE-ABS-KEY("infant* regurgitat*" OR "infantile regurgitat*"
+      OR ((regurgitat* OR posset* OR "spitting up") W/3 (infant* OR newborn* OR neonat* OR baby OR babies))
+      OR ("functional gastroesophageal reflux" W/3 (infant* OR baby OR babies)))
+    block_3_dyschezia: >
+      TITLE-ABS-KEY("infant* dyschezia" OR "infantile dyschezia"
+      OR (dyschezia W/4 (infant* OR newborn* OR neonat* OR baby OR babies OR pediatric* OR paediatric*)))
+    block_4_functional_diarrhea: >
+      TITLE-ABS-KEY("toddler* diarrh*" OR (toddler* W/2 diarrh*)
+      OR "chronic nonspecific diarrh*" OR "chronic non-specific diarrh*"
+      OR ("functional diarrh*" W/5 (infant* OR toddler* OR child* OR pediatric* OR paediatric* OR "Rome III" OR "Rome IV")))
+    block_5_dgbi_umbrella: >
+      TITLE-ABS-KEY(("functional gastrointestinal disorder*" OR "disorders of gut-brain interaction" OR "Rome III" OR "Rome IV")
+      W/6 (infant* OR toddler* OR neonat*)
+      AND (regurgitat* OR posset* OR colic* OR "distress syndrome" OR dyschezia OR "functional diarrh*" OR "toddler* diarrh*"))
+  full_query: |
+    (
+      (
+        TITLE-ABS-KEY(
+          "infant* colic*" OR "infantile colic*" OR "baby colic*"
+          OR "infant* distress syndrome"
+          OR (colic* W/3 (infant* OR newborn* OR neonat* OR baby OR babies))
+          OR ("paroxysmal fussing" W/3 (infant* OR baby OR babies))
+          OR (("excessive crying" OR "unexplained crying") W/3 (infant* OR baby OR babies) AND (colic* OR "distress syndrome" OR "functional gastrointestinal" OR "Rome III" OR "Rome IV"))
+          OR "infant* regurgitat*" OR "infantile regurgitat*"
+          OR ((regurgitat* OR posset* OR "spitting up") W/3 (infant* OR newborn* OR neonat* OR baby OR babies))
+          OR ("functional gastroesophageal reflux" W/3 (infant* OR baby OR babies))
+          OR "infant* dyschezia" OR "infantile dyschezia"
+          OR (dyschezia W/4 (infant* OR newborn* OR neonat* OR baby OR babies OR pediatric* OR paediatric*))
+          OR "toddler* diarrh*" OR (toddler* W/2 diarrh*)
+          OR "chronic nonspecific diarrh*" OR "chronic non-specific diarrh*"
+          OR ("functional diarrh*" W/5 (infant* OR toddler* OR child* OR pediatric* OR paediatric* OR "Rome III" OR "Rome IV"))
+          OR (("functional gastrointestinal disorder*" OR "disorders of gut-brain interaction" OR "Rome III" OR "Rome IV")
+              W/6 (infant* OR toddler* OR neonat*)
+              AND (regurgitat* OR posset* OR colic* OR "distress syndrome" OR dyschezia OR "functional diarrh*" OR "toddler* diarrh*"))
+        )
+      )
+      AND (PUBYEAR > 2005 AND PUBYEAR < 2027)
+      AND (LIMIT-TO(DOCTYPE, "ar") OR LIMIT-TO(DOCTYPE, "re"))
+      AND (LIMIT-TO(LANGUAGE, "English"))
+    )
+    AND NOT (
+      TITLE-ABS-KEY(
+        "mitral regurgitation" OR "aortic regurgitation" OR "tricuspid regurgitation" OR "pulmonary regurgitation"
+        OR "valvular regurgitation" OR "valve regurgitation" OR "renal colic" OR "ureter* colic" OR "biliary colic"
+        OR "equine colic" OR horse* OR foal* OR veterinar* OR endometrios* OR rectovaginal
+        OR "preterm infant*" OR "premature infant*" OR "very low birth weight" OR VLBW OR NICU OR "neonatal intensive care" OR "apnea of prematurity"
+        OR "cerebral palsy" OR "neurologically impaired" OR "neurodevelopmental disabilit*"
+        OR "esophageal atresia"
+      )
+      OR SUBJAREA(VETE) OR SUBJAREA(DENT)
+    )
+  api_full_query: |
+    (
+      (
+        TITLE-ABS-KEY(
+          "infant* colic*" OR "infantile colic*" OR "baby colic*"
+          OR "infant* distress syndrome"
+          OR (colic* W/3 (infant* OR newborn* OR neonat* OR baby OR babies))
+          OR ("paroxysmal fussing" W/3 (infant* OR baby OR babies))
+          OR (("excessive crying" OR "unexplained crying") W/3 (infant* OR baby OR babies) AND (colic* OR "distress syndrome" OR "functional gastrointestinal" OR "Rome III" OR "Rome IV"))
+          OR "infant* regurgitat*" OR "infantile regurgitat*"
+          OR ((regurgitat* OR posset* OR "spitting up") W/3 (infant* OR newborn* OR neonat* OR baby OR babies))
+          OR ("functional gastroesophageal reflux" W/3 (infant* OR baby OR babies))
+          OR "infant* dyschezia" OR "infantile dyschezia"
+          OR (dyschezia W/4 (infant* OR newborn* OR neonat* OR baby OR babies OR pediatric* OR paediatric*))
+          OR "toddler* diarrh*" OR (toddler* W/2 diarrh*)
+          OR "chronic nonspecific diarrh*" OR "chronic non-specific diarrh*"
+          OR ("functional diarrh*" W/5 (infant* OR toddler* OR child* OR pediatric* OR paediatric* OR "Rome III" OR "Rome IV"))
+          OR (("functional gastrointestinal disorder*" OR "disorders of gut-brain interaction" OR "Rome III" OR "Rome IV")
+              W/6 (infant* OR toddler* OR neonat*)
+              AND (regurgitat* OR posset* OR colic* OR "distress syndrome" OR dyschezia OR "functional diarrh*" OR "toddler* diarrh*"))
+        )
+      )
+      AND (PUBYEAR > 2005 AND PUBYEAR < 2027)
+      AND (DOCTYPE(ar) OR DOCTYPE(re))
+      AND LANGUAGE(english)
+    )
+    AND NOT (
+      TITLE-ABS-KEY(
+        "mitral regurgitation" OR "aortic regurgitation" OR "tricuspid regurgitation" OR "pulmonary regurgitation"
+        OR "valvular regurgitation" OR "valve regurgitation" OR "renal colic" OR "ureter* colic" OR "biliary colic"
+        OR "equine colic" OR horse* OR foal* OR veterinar* OR endometrios* OR rectovaginal
+        OR "preterm infant*" OR "premature infant*" OR "very low birth weight" OR VLBW OR NICU OR "neonatal intensive care" OR "apnea of prematurity"
+        OR "cerebral palsy" OR "neurologically impaired" OR "neurodevelopmental disabilit*"
+        OR "esophageal atresia"
+      )
+      OR SUBJAREA(VETE) OR SUBJAREA(DENT)
+    )
+
+pubmed:
+  baseline_pediatric_query: '("Infant"[Mesh] OR "Child, Preschool"[Mesh]) AND English[lang]'

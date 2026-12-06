@@ -1,0 +1,123 @@
+protocol_version: "v1.0"
+protocol_frozen_date: "2026-11-20"
+random_seed: 42
+
+time_window:
+  start_year: 2006
+  end_year: 2026
+
+rome_eras:
+  rome_iii: [2006, 2015]
+  rome_iv: [2016, 2025]
+  rome_v_transition: [2026, 2026]
+
+analysis_windows:
+  mature_citation_window: [2006, 2024]
+  transition_buffer_exclude: [2016, 2017]
+  funding_primary_start_year: 2009
+  coi_start_year: 2017
+
+dedup:
+  fuzzy_auto_merge_threshold: 95
+  fuzzy_manual_review_min: 90
+  early_access_year_tolerance: 1
+
+focus_rule:
+  min_abstract_mentions: 2
+  title_keywords_mesh_sufficient: true
+  use_keywords_plus: false
+
+disorder_groups:
+  - Colic_Only
+  - Regurgitation_Only
+  - Dyschezia_Only
+  - FuncDiarrhea_Only
+  - Multi_Disorder_Overlap
+
+validation:
+  small_groups_full_audit:
+    - Dyschezia_Only
+    - FuncDiarrhea_Only
+  large_groups_sample_n: 75
+  excluded_boundary_sample_n: 50
+  intra_rater_retest_fraction: 0.20
+  target_precision: 0.90
+  target_relative_recall: 0.90
+  max_false_negative_rate: 0.05
+  target_kappa: 0.80
+
+sensitivity_suite:
+  - id: S1
+    name: "Citation Time Window"
+    description: "2006-2024 mature window vs 2006-2025 complete years vs 2006-2026 full corpus"
+  - id: S2
+    name: "Guideline/Consensus Exclusion"
+    description: "Including vs excluding is_guideline_consensus == 1"
+  - id: S3
+    name: "Single-Database Citation Scale (Risk A)"
+    description: "Scopus-only (in_scopus == 1) vs WoSCC-only (in_wos == 1) regression calibration"
+  - id: S4
+    name: "Fractional Overlap Weighting"
+    description: "5 mutually exclusive groups vs 1/k fractional distribution of Multi_Disorder_Overlap"
+  - id: S5
+    name: "Rome IV Transition Buffer"
+    description: "Excluding 2016-2017 transition years (2006-2015 vs 2018-2025)"
+
+prevalence_reference_ranges:
+  Regurgitation_Only:
+    age_window: "0-12 months (meta-analysis 0-48 months)"
+    low_pct: 8.0
+    high_pct: 24.1
+    estimation_basis: "Global Rome IV random-effects meta-analysis pooled estimate (8.0%; 95% CI 5-13%) to US Rome IV community survey (24.1%); European multicenter Rome IV survey intermediate at 13.8%"
+    low_bound_source: "Velasco-Benítez CA et al., Pediatr Gastroenterol Hepatol Nutr 2022 (PMID:36148289; PMC9482830; pooled 8.0%, 95% CI 5-13%)"
+    high_bound_source: "Robin SG et al., J Pediatr 2018 (PMID:29398057; US infants 24.1%)"
+    point_estimates:
+      global_meta_pooled_pct: 8.0
+      europe_multicenter_pct: 13.8
+      us_community_pct: 24.1
+    sources:
+      - "Velasco-Benítez CA et al., Pediatr Gastroenterol Hepatol Nutr 2022 (PMID:36148289; PMC9482830)"
+      - "Steutel NF et al., J Pediatr 2020 (PMID:32446468)"
+      - "Robin SG et al., J Pediatr 2018 (PMID:29398057)"
+  Colic_Only:
+    age_window: "< 5 months (meta-analysis 0-48 months)"
+    low_pct: 3.0
+    high_pct: 5.2
+    estimation_basis: "Global Rome IV random-effects meta-analysis pooled estimate (3.0%; 95% CI 1-6%) to US Rome IV community survey (5.2%)"
+    low_bound_source: "Velasco-Benítez CA et al., Pediatr Gastroenterol Hepatol Nutr 2022 (PMID:36148289; PMC9482830; pooled 3.0%, 95% CI 1-6%)"
+    high_bound_source: "Robin SG et al., J Pediatr 2018 (PMID:29398057; US infants 5.2%)"
+    point_estimates:
+      global_meta_pooled_pct: 3.0
+      us_community_pct: 5.2
+    sources:
+      - "Velasco-Benítez CA et al., Pediatr Gastroenterol Hepatol Nutr 2022 (PMID:36148289; PMC9482830)"
+      - "Steutel NF et al., J Pediatr 2020 (PMID:32446468)"
+      - "Robin SG et al., J Pediatr 2018 (PMID:29398057)"
+  Dyschezia_Only:
+    age_window: "< 9 months (0-12 months pooled)"
+    low_pct: 4.0
+    high_pct: 6.9
+    estimation_basis: "European multicenter Rome IV survey (4.0%) to European random-effects meta-analysis pooled estimate (6.9%; 95% CI 3.1-11.9%, 9 studies across Rome II-IV, n = 5,611)"
+    low_bound_source: "Steutel NF et al., J Pediatr 2020 (PMID:32446468; European infants 0-12m 4.0%)"
+    high_bound_source: "Bloem MN et al., J Pediatr Gastroenterol Nutr 2025 (PMID:39775925; PMC11959110; European pooled 6.9%, 95% CI 3.1-11.9%)"
+    point_estimates:
+      europe_multicenter_pct: 4.0
+      europe_meta_pooled_pct: 6.9
+      europe_meta_ci_low_pct: 3.1
+      europe_meta_ci_high_pct: 11.9
+    sources:
+      - "Steutel NF et al., J Pediatr 2020 (PMID:32446468)"
+      - "Bloem MN et al., J Pediatr Gastroenterol Nutr 2025 (PMID:39775925; PMC11959110)"
+  FuncDiarrhea_Only:
+    age_window: "6-60 months (toddlers 13-48 months)"
+    low_pct: 0.0
+    high_pct: 0.6
+    estimation_basis: "US Rome IV community survey (0.0%) to European multicenter Rome IV toddler survey (0.6%); upper RRR is mathematically unbounded due to the 0.0% prevalence floor (Option A: lower-bound RRR only, no synthetic midpoint)"
+    low_bound_source: "Robin SG et al., J Pediatr 2018 (PMID:29398057; US toddlers 0.0%)"
+    high_bound_source: "Steutel NF et al., J Pediatr 2020 (PMID:32446468; European toddlers 13-48m 0.6%)"
+    point_estimates:
+      us_community_pct: 0.0
+      europe_multicenter_pct: 0.6
+    sources:
+      - "Robin SG et al., J Pediatr 2018 (PMID:29398057)"
+      - "Steutel NF et al., J Pediatr 2020 (PMID:32446468)"

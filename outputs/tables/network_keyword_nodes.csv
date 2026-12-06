@@ -1,0 +1,194 @@
+term,frequency,degree,tls,avg_pub_year,median_nci,cluster_id,dominant_disorder_group
+infant colic,562,184,2537,2018.11,0.6421,0,Colic_Only
+crying,164,134,1019,2017.2,0.8411,0,Colic_Only
+probiotics,132,87,704,2018.45,0.9577,1,Colic_Only
+breastfeeding,97,91,565,2017.33,0.8955,1,Colic_Only
+treatment outcome,82,76,526,2017.33,0.8843,1,Colic_Only
+prospective studies,81,102,537,2016.58,1.08,4,Colic_Only
+randomized controlled trial,78,83,533,2017.27,1.1334,1,Colic_Only
+gastrointestinal diseases,74,73,484,2019.85,1.1715,2,Multi_Disorder_Overlap
+constipation,67,54,367,2019.06,1.0935,2,Multi_Disorder_Overlap
+gut microbiota,64,56,395,2019.61,1.3115,1,Colic_Only
+infant formula,63,70,420,2014.98,1.0645,3,Colic_Only
+infant regurgitation,60,59,353,2017.35,0.8399,3,Multi_Disorder_Overlap
+mothers,59,60,333,2018.34,0.8799,0,Colic_Only
+surveys and questionnaires,59,71,352,2018.25,0.8571,2,Colic_Only
+gastroesophageal reflux,58,53,298,2015.12,0.7286,3,Regurgitation_Only
+limosilactobacillus reuteri,58,44,302,2018.53,1.5367,1,Colic_Only
+functional gastrointestinal disorders,53,46,260,2020.57,0.9588,2,Multi_Disorder_Overlap
+prevalence,47,47,260,2019.3,1.5422,2,Multi_Disorder_Overlap
+cross-sectional studies,44,54,268,2020.05,1.2231,2,Colic_Only
+risk factors,44,58,264,2017.84,1.0593,4,Colic_Only
+parents,39,54,229,2019.33,0.581,0,Colic_Only
+feces,38,54,270,2017.34,1.7391,1,Colic_Only
+pregnancy,35,49,217,2018.71,0.9568,4,Colic_Only
+vomiting,32,51,203,2015.41,1.0149,3,Regurgitation_Only
+case-control studies,30,33,123,2017.5,0.379,4,Colic_Only
+infant behavior,30,37,184,2014.1,0.8792,0,Colic_Only
+excessive crying,26,26,97,2018.62,0.3415,0,Colic_Only
+migraine disorders,26,18,84,2017.96,0.8532,4,Colic_Only
+follow-up studies,25,46,162,2014.56,0.5241,4,Colic_Only
+sleep,25,35,143,2018.16,0.8853,0,Colic_Only
+time factors,25,37,156,2014.16,0.8731,0,Colic_Only
+diarrhea,24,31,131,2018.75,2.0127,2,Multi_Disorder_Overlap
+quality of life,24,29,108,2018.83,0.9134,2,Colic_Only
+simethicone,22,15,77,2016.68,0.5044,1,Colic_Only
+abdominal pain,21,30,110,2020.43,0.8296,2,Colic_Only
+massage,20,15,64,2019.0,1.1865,0,Colic_Only
+cow's milk protein allergy,19,18,82,2014.63,0.9083,3,Colic_Only
+cohort studies,17,22,79,2019.18,1.1804,4,Colic_Only
+infant care,17,19,74,2012.53,0.6974,0,Colic_Only
+infant dyschezia,17,19,90,2020.71,0.8799,2,Multi_Disorder_Overlap
+milk,17,21,82,2014.82,0.4483,3,Colic_Only
+prebiotics,17,23,106,2017.59,1.0539,1,Colic_Only
+anti-bacterial agents,16,24,90,2021.19,0.9397,4,Colic_Only
+irritable bowel syndrome,16,19,68,2020.31,1.0476,2,Colic_Only
+"milk, human",16,21,76,2016.38,1.4703,1,Colic_Only
+mother-child relations,15,22,77,2015.2,1.0665,0,Colic_Only
+pilot projects,15,16,63,2016.33,0.5813,1,Colic_Only
+dietary supplements,14,20,67,2017.57,0.9185,1,Colic_Only
+dysbiosis,14,15,70,2020.93,1.4581,1,Colic_Only
+incidence,14,15,54,2015.93,0.8331,4,Colic_Only
+migraine,14,8,41,2019.0,0.8641,4,Colic_Only
+retrospective studies,14,18,56,2017.36,0.4287,0,Colic_Only
+bottle feeding,13,18,63,2012.08,0.3347,1,Colic_Only
+chiropractic,13,14,52,2015.54,0.4706,0,Colic_Only
+complementary therapies,13,11,41,2017.54,0.6866,0,Colic_Only
+"depression, postpartum",13,19,80,2017.23,0.9568,0,Colic_Only
+"diagnosis, differential",13,18,46,2014.38,0.581,0,Colic_Only
+diet,13,15,51,2016.92,1.308,1,Colic_Only
+infant nutritional physiological phenomena,13,28,82,2014.69,1.0665,3,Colic_Only
+laryngopharyngeal reflux,13,18,71,2014.77,0.611,3,Multi_Disorder_Overlap
+single-blind method,13,19,70,2017.54,1.1732,0,Colic_Only
+acupuncture therapy,12,12,54,2015.25,0.4691,0,Colic_Only
+defecation,12,19,62,2017.5,1.0328,2,Dyschezia_Only
+functional constipation,12,15,57,2020.33,0.8548,2,Multi_Disorder_Overlap
+oligosaccharides,12,25,89,2017.75,1.7077,3,Colic_Only
+age factors,11,19,53,2013.18,0.4938,3,Colic_Only
+depression,11,15,56,2018.18,1.494,0,Colic_Only
+food hypersensitivity,11,16,45,2014.73,1.3616,2,Colic_Only
+gastroenterology,11,9,30,2020.55,0.9588,2,Colic_Only
+intestines,11,16,49,2015.0,1.3696,1,Colic_Only
+italy,11,23,62,2017.36,1.5661,1,Colic_Only
+longitudinal studies,11,16,55,2017.73,0.6301,0,Colic_Only
+odds ratio,11,13,40,2015.09,0.6624,4,Colic_Only
+parenting,11,13,42,2017.0,1.3669,0,Colic_Only
+practice guidelines as topic,11,15,51,2015.55,0.2779,3,Multi_Disorder_Overlap
+"stress, psychological",11,15,49,2019.27,0.6055,0,Colic_Only
+anxiety,10,13,49,2020.2,1.2231,0,Colic_Only
+child development,10,16,48,2017.9,0.4764,3,Colic_Only
+denmark,10,19,57,2016.5,0.3488,4,Colic_Only
+gastrointestinal tract,10,11,39,2016.6,1.2275,1,Colic_Only
+lactobacillus,10,13,46,2016.4,1.6747,1,Colic_Only
+logistic models,10,18,52,2018.4,0.5324,4,Colic_Only
+synbiotics,10,10,43,2020.0,0.6129,1,Colic_Only
+treatment,10,8,25,2015.9,0.1745,1,Colic_Only
+functional diarrhea,9,13,51,2018.44,0.9511,2,Multi_Disorder_Overlap
+"health knowledge, attitudes, practice",9,11,36,2015.11,1.211,0,Colic_Only
+lacticaseibacillus rhamnosus,9,13,46,2020.44,1.0935,1,Colic_Only
+leukocyte l1 antigen complex,9,14,51,2019.44,1.0935,1,Colic_Only
+"manipulation, chiropractic",9,11,46,2015.56,0.8731,0,Colic_Only
+nutrition,9,4,14,2017.33,0.7821,3,Colic_Only
+reflux,9,10,35,2019.22,0.6349,3,Colic_Only
+severity of illness index,9,19,51,2014.89,1.211,1,Colic_Only
+turkey,9,9,30,2016.0,0.4888,0,Colic_Only
+allergy,8,11,38,2021.88,0.5991,3,Colic_Only
+cattle,8,12,33,2018.12,0.9583,3,Multi_Disorder_Overlap
+clinical trial,8,4,15,2016.75,0.5257,0,Colic_Only
+fathers,8,12,41,2016.75,1.5448,0,Colic_Only
+feeding,8,9,34,2019.75,0.3708,3,Colic_Only
+formula,8,13,43,2017.75,0.453,3,Colic_Only
+headache,8,5,21,2019.5,0.593,4,Colic_Only
+iran,8,4,13,2019.88,0.3649,0,Colic_Only
+lactase,8,8,30,2019.25,0.7151,0,Colic_Only
+maternal nutritional physiological phenomena,8,9,30,2014.75,0.361,0,Colic_Only
+musculoskeletal manipulations,8,9,28,2020.12,0.9254,0,Colic_Only
+parent-child relations,8,7,25,2010.75,0.7221,0,Colic_Only
+research design,8,12,33,2012.0,0.5127,1,Colic_Only
+united states,8,8,21,2016.38,1.1499,2,Colic_Only
+australia,7,6,18,2016.14,0.4585,2,Colic_Only
+bacteria,7,9,30,2018.71,1.8575,1,Colic_Only
+bifidobacterium,7,10,35,2016.14,1.5661,1,Colic_Only
+biomarkers,7,13,38,2018.43,1.6364,1,Colic_Only
+caregivers,7,4,19,2020.71,0.2324,0,Colic_Only
+feeding behavior,7,9,24,2010.86,0.6319,0,Colic_Only
+france,7,12,30,2019.29,0.9165,2,Colic_Only
+functional abdominal pain,7,11,31,2022.29,1.0794,2,Colic_Only
+gastric emptying,7,15,46,2010.86,0.734,3,Regurgitation_Only
+helicobacter pylori,7,10,32,2017.43,1.5,2,Colic_Only
+inflammation,7,13,38,2019.0,1.0539,1,Colic_Only
+irritable mood,7,11,39,2009.43,0.4323,0,Colic_Only
+management,7,3,11,2014.29,1.0,0,Colic_Only
+maternal depression,7,7,21,2016.0,0.6835,0,Colic_Only
+meta-analysis,7,2,10,2022.14,0.3483,0,Colic_Only
+milk proteins,7,16,45,2013.43,0.8133,3,Colic_Only
+pain,7,3,10,2017.14,0.1367,0,Colic_Only
+pediatric,7,8,19,2019.0,0.1441,2,Multi_Disorder_Overlap
+postpartum period,7,13,40,2022.0,1.5979,0,Colic_Only
+prenatal exposure delayed effects,7,8,24,2019.71,1.0539,4,Colic_Only
+prognosis,7,12,32,2014.57,0.9511,1,Colic_Only
+proton pump inhibitors,7,6,18,2017.43,0.4375,3,Colic_Only
+saudi arabia,7,6,17,2022.14,0.233,0,Colic_Only
+weight gain,7,11,39,2010.86,1.0959,3,Regurgitation_Only
+acupuncture,6,9,32,2016.17,0.9163,0,Colic_Only
+algorithms,6,10,37,2015.33,0.6508,3,Multi_Disorder_Overlap
+antifoaming agents,6,6,23,2014.67,1.682,1,Colic_Only
+attitude to health,6,17,49,2008.17,0.4021,0,Colic_Only
+bifidobacterium breve,6,10,32,2018.17,1.0024,1,Colic_Only
+cesarean section,6,7,18,2017.0,1.0904,2,Multi_Disorder_Overlap
+cross-over studies,6,7,21,2011.83,0.8738,3,Regurgitation_Only
+cyclic vomiting syndrome,6,9,27,2016.17,0.8745,2,Multi_Disorder_Overlap
+diet therapy,6,6,17,2014.5,0.8955,0,Colic_Only
+evidence-based medicine,6,2,7,2013.0,0.8236,0,Colic_Only
+gestational age,6,12,32,2013.33,0.8644,4,Colic_Only
+growth,6,9,24,2014.67,0.8261,3,Colic_Only
+infant crying,6,5,15,2020.5,0.3075,0,Colic_Only
+"infant, newborn, diseases",6,5,14,2015.5,0.5799,2,Colic_Only
+interviews as topic,6,4,11,2014.17,0.9852,0,Colic_Only
+intestinal diseases,6,16,42,2009.0,0.5526,0,Colic_Only
+locust bean gum,6,16,46,2018.0,1.0714,3,Regurgitation_Only
+manual therapy,6,7,19,2021.67,0.8481,0,Colic_Only
+pediatricians,6,3,9,2022.67,0.1165,0,Colic_Only
+postpartum depression,6,13,32,2018.17,1.1998,2,Colic_Only
+reproducibility of results,6,6,17,2020.83,1.6913,0,Colic_Only
+risk assessment,6,13,33,2011.5,0.5754,4,Colic_Only
+rome iv,6,4,12,2021.17,1.7302,2,Multi_Disorder_Overlap
+rome iv criteria,6,9,21,2023.5,0.1849,2,Multi_Disorder_Overlap
+starch,6,14,42,2014.83,0.6554,3,Regurgitation_Only
+sweden,6,8,25,2015.17,1.2997,0,Colic_Only
+systematic review,6,4,11,2017.67,1.6339,1,Colic_Only
+thickened formula,6,12,33,2022.0,0.9112,3,Regurgitation_Only
+whey,6,8,31,2016.33,0.5991,3,Colic_Only
+acupuncture points,5,8,30,2013.4,0.9155,0,Colic_Only
+"administration, oral",5,7,24,2017.8,0.8011,1,Colic_Only
+asthma,5,4,11,2018.4,0.9588,0,Colic_Only
+breast milk,5,2,6,2017.4,0.0916,0,Colic_Only
+circadian rhythm,5,4,12,2021.2,1.788,0,Colic_Only
+counseling,5,3,10,2015.0,0.6974,0,Colic_Only
+crying time,5,6,20,2021.0,0.2526,1,Colic_Only
+cytokines,5,9,22,2020.2,1.5661,1,Colic_Only
+development,5,5,13,2021.6,1.9175,0,Colic_Only
+eczema,5,6,19,2022.4,1.1804,4,Colic_Only
+epidemiology,5,10,22,2013.6,1.494,2,Colic_Only
+flatulence,5,2,7,2018.0,0.5431,0,Colic_Only
+fussiness,5,6,15,2016.4,0.6835,0,Colic_Only
+galactans,5,13,42,2015.0,0.734,3,Regurgitation_Only
+gastroenteritis,5,5,12,2012.6,0.75,2,Colic_Only
+helicobacter infections,5,8,21,2016.2,0.9504,2,Colic_Only
+hydrocortisone,5,8,22,2018.0,1.188,0,Colic_Only
+mannans,5,13,42,2015.0,0.734,3,Regurgitation_Only
+maternal nutrition,5,5,13,2021.0,0.6835,0,Colic_Only
+melatonin,5,5,13,2018.0,0.2146,0,Colic_Only
+netherlands,5,9,23,2023.4,3.7804,2,Colic_Only
+osteopathic medicine,5,5,11,2021.0,0.6055,0,Colic_Only
+osteopathy,5,4,9,2019.6,0.466,0,Colic_Only
+phytotherapy,5,3,9,2014.8,0.466,0,Colic_Only
+plant gums,5,13,42,2015.0,0.734,3,Regurgitation_Only
+primary health care,5,3,9,2021.6,0.3633,0,Colic_Only
+qualitative research,5,4,11,2020.8,0.9172,0,Colic_Only
+saliva,5,8,21,2018.2,0.7552,0,Colic_Only
+sleep wake disorders,5,8,21,2020.8,1.188,0,Colic_Only
+smoking,5,8,23,2014.0,0.6624,4,Colic_Only
+social support,5,4,10,2017.4,0.436,0,Colic_Only
+temperament,5,13,31,2014.6,0.5097,0,Colic_Only
+toddler,5,10,28,2020.0,2.4604,2,Multi_Disorder_Overlap

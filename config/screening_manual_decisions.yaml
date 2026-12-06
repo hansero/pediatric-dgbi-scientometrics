@@ -1,0 +1,19 @@
+# Audited corpus-wide manual screening exclusions (Protocol v1.4 final refinement).
+# All entries were verified uniformly across the entire candidate pool (all 18 bilingual-title
+# records and all 6 bench/in-vitro candidates in the N=726 Wave 1 corpus) and keyed by
+# canonical WoS UT / Scopus EID / DOI / PMID identifiers.
+
+exclude_records:
+  - uid: "2-s2.0-84858120182"
+    reason: "non_english_language"
+    note: "Revista Chilena de Nutricion (2011); verified Spanish full text with English abstract only (both R1 and R2 agreed)."
+  - uid: "2-s2.0-80055102458"
+    reason: "non_english_language"
+    note: "Quaderni ACP (2011;18(2):80-85); verified Italian full text with English abstract only (corpus-wide bilingual title audit)."
+  - uid: "2-s2.0-84904747751"
+    reason: "non_english_language"
+    note: "Revista Enfermagem UERJ (2014;22(2):245-250); verified Portuguese full text with English abstract only (corpus-wide bilingual title audit)."
+  - uid: "WOS:001487930900001"
+    alt_uid: "2-s2.0-105004756135"
+    reason: "exclusion_animal_preclinical"
+    note: "Eur J Pediatr (2025, PMID 40355562); bench laboratory rheometry/viscosity study of 5 anti-regurgitation formulas with zero human infant participants (consensus=0)."

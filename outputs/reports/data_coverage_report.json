@@ -1,0 +1,37 @@
+{
+  "total_records": 1145,
+  "records_2009_plus": 1067,
+  "records_2017_plus": 703,
+  "counts": {
+    "in_pubmed": 897,
+    "in_openalex": 1025,
+    "in_crossref": 1011,
+    "with_doi": 1048,
+    "with_pmid": 901,
+    "with_abstract": 1113,
+    "with_language": 1145,
+    "with_authors": 1142,
+    "with_affiliations": 1128,
+    "with_countries": 1124,
+    "with_keywords_or_mesh": 1089,
+    "with_funding_any": 434,
+    "with_funding_2009_plus": 427,
+    "with_coi_2017_plus": 306
+  },
+  "percentages": {
+    "in_pubmed": 78.34,
+    "in_openalex": 89.52,
+    "in_crossref": 88.3,
+    "with_doi": 91.53,
+    "with_pmid": 78.69,
+    "with_abstract": 97.21,
+    "with_language": 100.0,
+    "with_authors": 99.74,
+    "with_affiliations": 98.52,
+    "with_countries": 98.17,
+    "with_keywords_or_mesh": 95.11,
+    "with_funding_any": 37.9,
+    "with_funding_2009_plus": 40.02,
+    "with_coi_2017_plus": 43.53
+  }
+}

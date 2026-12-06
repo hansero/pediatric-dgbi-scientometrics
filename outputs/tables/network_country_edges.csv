@@ -1,0 +1,824 @@
+entity_level,source,target,weight,fractional_weight
+country,Belgium,Italy,14,3.9997
+country,Belgium,France,13,5.5913
+country,Belgium,Indonesia,13,7.4703
+country,Belgium,Netherlands,12,4.3403
+country,Italy,Poland,12,2.6997
+country,France,Italy,11,3.7497
+country,Italy,United States,11,4.6317
+country,Belgium,Poland,10,2.1663
+country,Italy,Netherlands,10,3.4375
+country,Italy,United Kingdom,10,3.7644
+country,Netherlands,United Kingdom,10,3.6637
+country,United Kingdom,United States,10,4.1845
+country,Italy,Spain,9,2.2269
+country,Netherlands,United States,9,5.3929
+country,Australia,United Kingdom,7,2.5978
+country,Australia,United States,7,3.825
+country,France,Netherlands,7,1.8958
+country,France,Poland,7,0.9997
+country,France,United Kingdom,7,1.9311
+country,U Arab Emirates,United Arab Emirates,7,1.6594
+country,Canada,United States,6,3.625
+country,Colombia,United States,6,3.0278
+country,Netherlands,Poland,6,1.372
+country,Switzerland,United Kingdom,6,2.7083
+country,Australia,Canada,5,3.2917
+country,Australia,France,5,0.6311
+country,Australia,Italy,5,0.8394
+country,Belgium,Brazil,5,1.0839
+country,Canada,France,5,2.2917
+country,Denmark,Sweden,5,2.7083
+country,France,United States,5,0.6519
+country,Germany,Italy,5,1.1048
+country,Israel,Italy,5,0.6811
+country,Italy,Sweden,5,3.3333
+country,Netherlands,Singapore,5,1.0373
+country,Netherlands,Spain,5,1.125
+country,Norway,Sweden,5,3.2083
+country,Argentina,Poland,4,0.3656
+country,Argentina,United Kingdom,4,0.3656
+country,Australia,Poland,4,0.5061
+country,Belgium,Israel,4,0.5561
+country,Belgium,Mexico,4,0.4658
+country,Belgium,Singapore,4,0.4241
+country,Belgium,United Kingdom,4,0.5561
+country,Finland,Italy,4,0.5686
+country,France,Spain,4,1.2436
+country,Iq,Iraq,4,3.5
+country,Israel,Poland,4,0.5561
+country,Italy,Slovenia,4,1.2917
+country,Lk,Sri Lanka,4,1.95
+country,Ma,Morocco,4,0.3553
+country,Norway,United Kingdom,4,1.3333
+country,Poland,United Kingdom,4,0.3656
+country,Poland,United States,4,0.5864
+country,Spain,United Kingdom,4,1.2917
+country,Viet Nam,Vietnam,4,1.3667
+country,Argentina,Belgium,3,0.2228
+country,Argentina,France,3,0.2228
+country,Argentina,Italy,3,0.2228
+country,Argentina,Netherlands,3,0.2887
+country,Australia,Belgium,3,0.4728
+country,Australia,Netherlands,3,0.8958
+country,Belgium,Egypt,3,0.4198
+country,Belgium,Germany,3,0.5333
+country,Belgium,Greece,3,2.0833
+country,Belgium,Ma,3,0.2644
+country,Belgium,Morocco,3,0.2644
+country,Belgium,Spain,3,0.3603
+country,Belgium,Switzerland,3,0.7262
+country,Belgium,Türkiye,3,1.1736
+country,Belgium,U Arab Emirates,3,0.3542
+country,Belgium,United Arab Emirates,3,0.3542
+country,Belgium,United States,3,0.5214
+country,Brazil,Indonesia,3,0.6394
+country,Brazil,Italy,3,0.4728
+country,Brazil,Mexico,3,0.2714
+country,Brazil,United States,3,1.188
+country,Canada,Italy,3,1.1667
+country,China,Singapore,3,0.438
+country,Colombia,Mexico,3,0.3611
+country,Czech Republic,Czechia,3,0.2853
+country,Czech Republic,Italy,3,0.2853
+country,Czech Republic,Spain,3,0.2853
+country,Czechia,Italy,3,0.2853
+country,Czechia,Spain,3,0.2853
+country,Denmark,Norway,3,1.2083
+country,Denmark,United Kingdom,3,0.7083
+country,Finland,France,3,0.4436
+country,Finland,Poland,3,0.4436
+country,Finland,United States,3,0.4436
+country,France,Indonesia,3,0.2163
+country,France,Israel,3,0.2228
+country,France,Ma,3,0.2644
+country,France,Morocco,3,0.2644
+country,France,Switzerland,3,1.2083
+country,Germany,Poland,3,0.5333
+country,Germany,Spain,3,0.7833
+country,Indonesia,Italy,3,0.2163
+country,Indonesia,Poland,3,0.2163
+country,Israel,Spain,3,0.2853
+country,Italy,Lebanon,3,0.2873
+country,Italy,Ma,3,0.2303
+country,Italy,Morocco,3,0.2303
+country,Italy,Norway,3,0.4083
+country,Italy,Saudi Arabia,3,0.6623
+country,Italy,Switzerland,3,1.0833
+country,Italy,U Arab Emirates,3,0.2248
+country,Italy,United Arab Emirates,3,0.2248
+country,Kuwait,Lebanon,3,0.3623
+country,Kuwait,Saudi Arabia,3,0.3623
+country,Lebanon,Saudi Arabia,3,0.3623
+country,Lk,Netherlands,3,0.95
+country,Ma,U Arab Emirates,3,0.2784
+country,Ma,United Arab Emirates,3,0.2784
+country,Mexico,United States,3,0.3547
+country,Morocco,U Arab Emirates,3,0.2784
+country,Morocco,United Arab Emirates,3,0.2784
+country,Netherlands,Sri Lanka,3,0.95
+country,Netherlands,U Arab Emirates,3,0.372
+country,Netherlands,United Arab Emirates,3,0.372
+country,Norway,Spain,3,0.4083
+country,Poland,Spain,3,0.3603
+country,Saudi Arabia,United States,3,2.0714
+country,Slovenia,Spain,3,0.2917
+country,Spain,United States,3,0.3603
+country,Sweden,United Kingdom,3,0.7083
+country,Sweden,United States,3,1.2083
+country,Argentina,Australia,2,0.1394
+country,Argentina,Brazil,2,0.1458
+country,Argentina,Chile,2,0.1603
+country,Argentina,Indonesia,2,0.1394
+country,Argentina,Israel,2,0.1458
+country,Argentina,Ma,2,0.1394
+country,Argentina,Morocco,2,0.1394
+country,Argentina,Singapore,2,0.2198
+country,Argentina,Thailand,2,0.1394
+country,Argentina,U Arab Emirates,2,0.2054
+country,Argentina,United Arab Emirates,2,0.2054
+country,Australia,Brazil,2,0.3958
+country,Australia,China,2,1.0769
+country,Australia,Denmark,2,1.125
+country,Australia,Finland,2,0.3667
+country,Australia,Indonesia,2,0.1394
+country,Australia,Iran,2,2.0
+country,Australia,Ma,2,0.1394
+country,Australia,Morocco,2,0.1394
+country,Australia,Singapore,2,1.0769
+country,Australia,Switzerland,2,0.625
+country,Australia,Thailand,2,0.1394
+country,Australia,Viet Nam,2,1.0
+country,Australia,Vietnam,2,1.0
+country,Bahrain,Bh,2,0.5714
+country,Belgium,China,2,0.188
+country,Belgium,Malaysia,2,0.254
+country,Belgium,Peru,2,2.0
+country,Belgium,Saudi Arabia,2,0.3111
+country,Belgium,Taiwan,2,2.0
+country,Belgium,Thailand,2,0.1394
+country,Brazil,Colombia,2,0.1944
+country,Brazil,France,2,0.1394
+country,Brazil,Gt,2,0.1944
+country,Brazil,Guatemala,2,0.1944
+country,Brazil,Israel,2,0.1394
+country,Brazil,Poland,2,0.1394
+country,Brazil,Ve,2,0.1944
+country,Brazil,Venezuela,2,0.1944
+country,Canada,United Kingdom,2,0.4583
+country,China,Indonesia,2,0.188
+country,China,Italy,2,0.5769
+country,China,Netherlands,2,0.3611
+country,China,United States,2,1.5
+country,Colombia,El Salvador,2,0.25
+country,Colombia,Gt,2,0.1944
+country,Colombia,Guatemala,2,0.1944
+country,Colombia,Nicaragua,2,0.4167
+country,Colombia,Pa,2,0.4167
+country,Colombia,Panama,2,0.4167
+country,Colombia,Ve,2,0.1944
+country,Colombia,Venezuela,2,0.1944
+country,Croatia,Italy,2,0.2083
+country,Croatia,Slovenia,2,0.2083
+country,Croatia,Spain,2,0.2083
+country,Czech Republic,Finland,2,0.2019
+country,Czech Republic,France,2,0.1603
+country,Czech Republic,Netherlands,2,0.2083
+country,Czech Republic,Norway,2,0.2083
+country,Czech Republic,United Kingdom,2,0.2083
+country,Czech Republic,United States,2,0.1603
+country,Czechia,Finland,2,0.2019
+country,Czechia,France,2,0.1603
+country,Czechia,Netherlands,2,0.2083
+country,Czechia,Norway,2,0.2083
+country,Czechia,United Kingdom,2,0.2083
+country,Czechia,United States,2,0.1603
+country,Denmark,France,2,0.2083
+country,Denmark,Switzerland,2,1.125
+country,Denmark,United States,2,0.2083
+country,Egypt,Indonesia,2,0.2198
+country,Egypt,Italy,2,0.1678
+country,Egypt,Kuwait,2,0.2909
+country,Egypt,Lebanon,2,0.2909
+country,Egypt,Saudi Arabia,2,0.2909
+country,El Salvador,Mexico,2,0.25
+country,Finland,Netherlands,2,1.125
+country,Finland,Spain,2,0.2019
+country,France,Norway,2,0.2083
+country,France,Singapore,2,0.2019
+country,France,Slovenia,2,0.1667
+country,France,Sweden,2,0.2083
+country,France,Thailand,2,0.1394
+country,France,Türkiye,2,1.0625
+country,France,U Arab Emirates,2,0.1875
+country,France,United Arab Emirates,2,0.1875
+country,Germany,Netherlands,2,0.5833
+country,Germany,Switzerland,2,0.5833
+country,Greece,Israel,2,0.2083
+country,Greece,Italy,2,0.2083
+country,Greece,Slovenia,2,0.2083
+country,Greece,Spain,2,0.2083
+country,Gt,Guatemala,2,0.1944
+country,Gt,Mexico,2,0.1944
+country,Gt,Ve,2,0.1944
+country,Gt,Venezuela,2,0.1944
+country,Guatemala,Mexico,2,0.1944
+country,Guatemala,Ve,2,0.1944
+country,Guatemala,Venezuela,2,0.1944
+country,Indonesia,Israel,2,0.1394
+country,Indonesia,Ma,2,0.1394
+country,Indonesia,Malaysia,2,0.254
+country,Indonesia,Mexico,2,0.188
+country,Indonesia,Morocco,2,0.1394
+country,Indonesia,Netherlands,2,0.1736
+country,Indonesia,Singapore,2,0.188
+country,Indonesia,Switzerland,2,0.6429
+country,Indonesia,Thailand,2,0.1394
+country,Indonesia,Türkiye,2,0.1736
+country,Indonesia,United Kingdom,2,0.1394
+country,Iran,Italy,2,0.1623
+country,Iran,Kuwait,2,0.1623
+country,Iran,Lebanon,2,0.1623
+country,Iran,Saudi Arabia,2,0.1623
+country,Iran,U Arab Emirates,2,0.1623
+country,Iran,United Arab Emirates,2,0.1623
+country,Iran,United States,2,1.0714
+country,Israel,Netherlands,2,0.1458
+country,Israel,Slovenia,2,0.2083
+country,Israel,United Kingdom,2,0.1458
+country,Italy,Kuwait,2,0.1623
+country,Italy,Mexico,2,1.0769
+country,Italy,Singapore,2,0.4103
+country,Italy,Thailand,2,0.1394
+country,Kuwait,Kw,2,0.2714
+country,Kuwait,U Arab Emirates,2,0.1623
+country,Kuwait,United Arab Emirates,2,0.1623
+country,Kw,Lebanon,2,0.2714
+country,Kw,Saudi Arabia,2,0.2714
+country,Lebanon,U Arab Emirates,2,0.1623
+country,Lebanon,United Arab Emirates,2,0.1623
+country,Lk,Singapore,2,0.45
+country,Ma,Poland,2,0.1394
+country,Ma,Singapore,2,0.2019
+country,Ma,Thailand,2,0.1394
+country,Ma,United Kingdom,2,0.1394
+country,Mexico,Netherlands,2,0.2778
+country,Mexico,Singapore,2,0.2222
+country,Mexico,Spain,2,1.0769
+country,Mexico,Ve,2,0.1944
+country,Mexico,Venezuela,2,0.1944
+country,Morocco,Poland,2,0.1394
+country,Morocco,Singapore,2,0.2019
+country,Morocco,Thailand,2,0.1394
+country,Morocco,United Kingdom,2,0.1394
+country,Netherlands,Norway,2,0.2083
+country,Netherlands,Slovenia,2,0.1667
+country,Netherlands,Türkiye,2,0.1736
+country,Netherlands,Viet Nam,2,0.3667
+country,Netherlands,Vietnam,2,0.3667
+country,Nicaragua,Pa,2,0.4167
+country,Nicaragua,Panama,2,0.4167
+country,Nicaragua,United States,2,0.4167
+country,Norway,United States,2,0.2083
+country,Pa,Panama,2,0.4167
+country,Pa,United States,2,0.4167
+country,Panama,United States,2,0.4167
+country,Pe,Peru,2,0.2833
+country,Poland,Singapore,2,0.2198
+country,Poland,Thailand,2,0.1394
+country,Poland,U Arab Emirates,2,0.2054
+country,Poland,United Arab Emirates,2,0.2054
+country,Qa,Qatar,2,0.8333
+country,Qa,United Kingdom,2,0.8333
+country,Qatar,United Kingdom,2,0.8333
+country,Saudi Arabia,U Arab Emirates,2,0.1623
+country,Saudi Arabia,United Arab Emirates,2,0.1623
+country,Singapore,Sri Lanka,2,0.45
+country,Singapore,U Arab Emirates,2,0.2679
+country,Singapore,United Arab Emirates,2,0.2679
+country,Singapore,United Kingdom,2,0.2198
+country,Singapore,United States,2,0.254
+country,Slovenia,United Kingdom,2,0.1667
+country,Spain,Switzerland,2,1.0833
+country,Switzerland,United States,2,0.625
+country,Thailand,United Kingdom,2,0.1394
+country,Türkiye,United States,2,2.0
+country,U Arab Emirates,United Kingdom,2,0.2054
+country,U Arab Emirates,United States,2,0.2143
+country,United Arab Emirates,United Kingdom,2,0.2054
+country,United Arab Emirates,United States,2,0.2143
+country,Ve,Venezuela,2,0.1944
+country,Aecc,United Kingdom,1,1.0
+country,Algeria,Dz,1,0.0909
+country,Algeria,Egypt,1,0.0909
+country,Algeria,Iran,1,0.0909
+country,Algeria,Italy,1,0.0909
+country,Algeria,Kuwait,1,0.0909
+country,Algeria,Lebanon,1,0.0909
+country,Algeria,Ma,1,0.0909
+country,Algeria,Morocco,1,0.0909
+country,Algeria,Saudi Arabia,1,0.0909
+country,Algeria,U Arab Emirates,1,0.0909
+country,Algeria,United Arab Emirates,1,0.0909
+country,Argentina,Bolivia,1,0.0833
+country,Argentina,China,1,0.0769
+country,Argentina,Colombia,1,0.0833
+country,Argentina,El Salvador,1,0.0833
+country,Argentina,Germany,1,0.0833
+country,Argentina,Greece,1,0.0833
+country,Argentina,Gt,1,0.0833
+country,Argentina,Guatemala,1,0.0833
+country,Argentina,Mexico,1,0.0833
+country,Argentina,Pakistan,1,1.0
+country,Argentina,Pe,1,0.0833
+country,Argentina,Peru,1,0.0833
+country,Argentina,Slovenia,1,0.0833
+country,Argentina,Spain,1,0.0833
+country,Argentina,Switzerland,1,0.0833
+country,Argentina,Türkiye,1,0.0625
+country,Argentina,United States,1,0.1429
+country,Argentina,Ve,1,0.0833
+country,Argentina,Venezuela,1,0.0833
+country,Australia,Chile,1,0.0769
+country,Australia,Israel,1,0.0625
+country,Australia,Norway,1,0.125
+country,Australia,Royal Children's Hospital,1,1.0
+country,Australia,Slovenia,1,1.0
+country,Australia,Sweden,1,0.125
+country,Australia,Türkiye,1,0.0625
+country,Australia,U Arab Emirates,1,0.0625
+country,Australia,United Arab Emirates,1,0.0625
+country,Austria,Czech Republic,1,0.125
+country,Austria,Czechia,1,0.125
+country,Austria,Finland,1,0.125
+country,Austria,Italy,1,0.125
+country,Austria,Netherlands,1,0.125
+country,Austria,Norway,1,0.125
+country,Austria,Spain,1,0.125
+country,Austria,United Kingdom,1,0.125
+country,Bahrain,Egypt,1,0.5
+country,Bahrain,Germany,1,0.0714
+country,Bahrain,Iran,1,0.0714
+country,Bahrain,Italy,1,0.0714
+country,Bahrain,Jordan,1,0.0714
+country,Bahrain,Kuwait,1,0.0714
+country,Bahrain,Kw,1,0.0714
+country,Bahrain,Lebanon,1,0.0714
+country,Bahrain,Om,1,0.0714
+country,Bahrain,Oman,1,0.0714
+country,Bahrain,Saudi Arabia,1,0.0714
+country,Bahrain,U Arab Emirates,1,0.0714
+country,Bahrain,United Arab Emirates,1,0.0714
+country,Bahrain,United States,1,0.0714
+country,Belgium,Canada,1,0.5
+country,Belgium,Chile,1,0.0769
+country,Belgium,Colombia,1,0.1111
+country,Belgium,Czech Republic,1,0.0769
+country,Belgium,Czechia,1,0.0769
+country,Belgium,Finland,1,0.0769
+country,Belgium,Ga,1,0.125
+country,Belgium,Gabon,1,0.125
+country,Belgium,Gt,1,0.1111
+country,Belgium,Guatemala,1,0.1111
+country,Belgium,Hong Kong,1,0.1111
+country,Belgium,India,1,0.1429
+country,Belgium,Ireland,1,0.3333
+country,Belgium,Kuwait,1,0.2
+country,Belgium,Kw,1,0.2
+country,Belgium,Lebanon,1,0.2
+country,Belgium,Norway,1,0.2
+country,Belgium,Pakistan,1,0.1429
+country,Belgium,Ph,1,0.1429
+country,Belgium,Romania,1,1.0
+country,Belgium,Slovenia,1,0.0833
+country,Belgium,Sweden,1,0.25
+country,Belgium,UZ Brussel,1,0.5
+country,Belgium,Ukraine,1,0.25
+country,Belgium,Ve,1,0.1111
+country,Belgium,Venezuela,1,0.1111
+country,Belgium,Viet Nam,1,0.1667
+country,Belgium,Vietnam,1,0.1667
+country,Bh,Egypt,1,0.5
+country,Bh,Germany,1,0.0714
+country,Bh,Iran,1,0.0714
+country,Bh,Italy,1,0.0714
+country,Bh,Jordan,1,0.0714
+country,Bh,Kuwait,1,0.0714
+country,Bh,Kw,1,0.0714
+country,Bh,Lebanon,1,0.0714
+country,Bh,Om,1,0.0714
+country,Bh,Oman,1,0.0714
+country,Bh,Saudi Arabia,1,0.0714
+country,Bh,U Arab Emirates,1,0.0714
+country,Bh,United Arab Emirates,1,0.0714
+country,Bh,United States,1,0.0714
+country,Bolivia,Brazil,1,0.0833
+country,Bolivia,Chile,1,0.0833
+country,Bolivia,Colombia,1,0.0833
+country,Bolivia,El Salvador,1,0.0833
+country,Bolivia,Gt,1,0.0833
+country,Bolivia,Guatemala,1,0.0833
+country,Bolivia,Mexico,1,0.0833
+country,Bolivia,Pe,1,0.0833
+country,Bolivia,Peru,1,0.0833
+country,Bolivia,Ve,1,0.0833
+country,Bolivia,Venezuela,1,0.0833
+country,Brazil,Chile,1,0.0833
+country,Brazil,Czech Republic,1,0.0769
+country,Brazil,Czechia,1,0.0769
+country,Brazil,Egypt,1,0.0769
+country,Brazil,El Salvador,1,0.0833
+country,Brazil,Finland,1,0.0769
+country,Brazil,Ma,1,0.0625
+country,Brazil,Morocco,1,0.0625
+country,Brazil,Netherlands,1,0.0625
+country,Brazil,Pe,1,0.0833
+country,Brazil,Peru,1,0.0833
+country,Brazil,Singapore,1,0.1111
+country,Brazil,Spain,1,0.0769
+country,Brazil,Thailand,1,0.0625
+country,Brazil,Türkiye,1,0.0625
+country,Brazil,U Arab Emirates,1,0.0625
+country,Brazil,United Arab Emirates,1,0.0625
+country,Brazil,United Kingdom,1,0.0625
+country,Brown University Health,Hasbro Children's Hospital,1,0.25
+country,Brown University Health,The Warren Alpert Medical School of Brown University,1,0.25
+country,Brown University Health,United States,1,0.25
+country,Brown University Health,Women & Infants Hospital,1,0.25
+country,Canada,Chile,1,1.0
+country,Canada,Denmark,1,0.125
+country,Canada,Finland,1,0.1667
+country,Canada,Israel,1,1.0
+country,Canada,Netherlands,1,0.3333
+country,Canada,Norway,1,0.125
+country,Canada,Poland,1,0.1667
+country,Canada,Saudi Arabia,1,0.5
+country,Canada,Sweden,1,0.125
+country,Canada,Switzerland,1,0.125
+country,Chile,China,1,0.0769
+country,Chile,Colombia,1,0.0833
+country,Chile,El Salvador,1,0.0833
+country,Chile,France,1,0.0769
+country,Chile,Gt,1,0.0833
+country,Chile,Guatemala,1,0.0833
+country,Chile,Indonesia,1,0.0769
+country,Chile,Italy,1,0.0769
+country,Chile,Ma,1,0.0769
+country,Chile,Mexico,1,0.0833
+country,Chile,Morocco,1,0.0769
+country,Chile,Pe,1,0.0833
+country,Chile,Peru,1,0.0833
+country,Chile,Poland,1,0.0769
+country,Chile,Singapore,1,0.0769
+country,Chile,Thailand,1,0.0769
+country,Chile,United Kingdom,1,0.0769
+country,Chile,Ve,1,0.0833
+country,Chile,Venezuela,1,0.0833
+country,China,Denmark,1,1.0
+country,China,France,1,0.0769
+country,China,Hong Kong,1,0.1111
+country,China,Lk,1,0.25
+country,China,Ma,1,0.0769
+country,China,Malaysia,1,0.1111
+country,China,Mexico,1,0.1111
+country,China,Morocco,1,0.0769
+country,China,Poland,1,0.0769
+country,China,Saudi Arabia,1,0.1111
+country,China,Sri Lanka,1,0.25
+country,China,Thailand,1,0.0769
+country,China,Türkiye,1,0.1111
+country,China,United Kingdom,1,0.0769
+country,Colombia,Netherlands,1,0.5
+country,Colombia,Pe,1,0.0833
+country,Colombia,Peru,1,0.0833
+country,Colombia,Singapore,1,0.1111
+country,Croatia,Czech Republic,1,0.0833
+country,Croatia,Czechia,1,0.0833
+country,Croatia,Denmark,1,0.0833
+country,Croatia,France,1,0.0833
+country,Croatia,Greece,1,0.125
+country,Croatia,Israel,1,0.125
+country,Croatia,Lebanon,1,0.125
+country,Croatia,Montenegro,1,0.125
+country,Croatia,Netherlands,1,0.0833
+country,Croatia,Norway,1,0.0833
+country,Croatia,Serbia,1,0.125
+country,Croatia,Sweden,1,0.0833
+country,Croatia,United Kingdom,1,0.0833
+country,Croatia,United States,1,0.0833
+country,Cy,Türkiye,1,1.0
+country,Cyprus,Greece,1,1.0
+country,Czech Republic,Denmark,1,0.0833
+country,Czech Republic,Egypt,1,0.0769
+country,Czech Republic,Indonesia,1,0.0769
+country,Czech Republic,Israel,1,0.0769
+country,Czech Republic,Mexico,1,0.0769
+country,Czech Republic,Poland,1,0.0769
+country,Czech Republic,Slovenia,1,0.0833
+country,Czech Republic,Sweden,1,0.0833
+country,Czechia,Denmark,1,0.0833
+country,Czechia,Egypt,1,0.0769
+country,Czechia,Indonesia,1,0.0769
+country,Czechia,Israel,1,0.0769
+country,Czechia,Mexico,1,0.0769
+country,Czechia,Poland,1,0.0769
+country,Czechia,Slovenia,1,0.0833
+country,Czechia,Sweden,1,0.0833
+country,Denmark,Italy,1,0.0833
+country,Denmark,Netherlands,1,0.0833
+country,Denmark,Slovenia,1,0.0833
+country,Denmark,Spain,1,0.0833
+country,Denmark,Ukraine,1,1.0
+country,Dz,Egypt,1,0.0909
+country,Dz,Iran,1,0.0909
+country,Dz,Italy,1,0.0909
+country,Dz,Kuwait,1,0.0909
+country,Dz,Lebanon,1,0.0909
+country,Dz,Ma,1,0.0909
+country,Dz,Morocco,1,0.0909
+country,Dz,Saudi Arabia,1,0.0909
+country,Dz,U Arab Emirates,1,0.0909
+country,Dz,United Arab Emirates,1,0.0909
+country,Egypt,Finland,1,0.0769
+country,Egypt,France,1,0.0769
+country,Egypt,India,1,0.1429
+country,Egypt,Iran,1,0.0909
+country,Egypt,Israel,1,0.0769
+country,Egypt,Kw,1,0.2
+country,Egypt,Ma,1,0.0909
+country,Egypt,Malaysia,1,0.1429
+country,Egypt,Mexico,1,0.0769
+country,Egypt,Morocco,1,0.0909
+country,Egypt,Pakistan,1,0.1429
+country,Egypt,Ph,1,0.1429
+country,Egypt,Poland,1,0.0769
+country,Egypt,Spain,1,0.0769
+country,Egypt,Switzerland,1,0.1429
+country,Egypt,U Arab Emirates,1,0.0909
+country,Egypt,United Arab Emirates,1,0.0909
+country,Egypt,United States,1,0.0769
+country,El Salvador,Gt,1,0.0833
+country,El Salvador,Guatemala,1,0.0833
+country,El Salvador,Nicaragua,1,0.1667
+country,El Salvador,Pa,1,0.1667
+country,El Salvador,Panama,1,0.1667
+country,El Salvador,Pe,1,0.0833
+country,El Salvador,Peru,1,0.0833
+country,El Salvador,United States,1,0.1667
+country,El Salvador,Ve,1,0.0833
+country,El Salvador,Venezuela,1,0.0833
+country,Finland,Indonesia,1,0.0769
+country,Finland,Israel,1,0.0769
+country,Finland,Mexico,1,0.0769
+country,Finland,Norway,1,0.125
+country,Finland,Sweden,1,1.0
+country,Finland,United Kingdom,1,0.125
+country,France,Ga,1,0.125
+country,France,Gabon,1,0.125
+country,France,Germany,1,0.0833
+country,France,Greece,1,0.0833
+country,France,Ireland,1,0.3333
+country,France,Lu,1,1.0
+country,France,Mexico,1,0.0769
+country,Ga,Gabon,1,0.125
+country,Ga,Ma,1,0.125
+country,Ga,Morocco,1,0.125
+country,Ga,Singapore,1,0.125
+country,Ga,U Arab Emirates,1,0.125
+country,Ga,United Arab Emirates,1,0.125
+country,Gabon,Ma,1,0.125
+country,Gabon,Morocco,1,0.125
+country,Gabon,Singapore,1,0.125
+country,Gabon,U Arab Emirates,1,0.125
+country,Gabon,United Arab Emirates,1,0.125
+country,Germany,Greece,1,0.0833
+country,Germany,Iran,1,0.0714
+country,Germany,Israel,1,0.0833
+country,Germany,Jordan,1,0.0714
+country,Germany,Kuwait,1,0.0714
+country,Germany,Kw,1,0.0714
+country,Germany,Lebanon,1,0.0714
+country,Germany,Norway,1,0.2
+country,Germany,Om,1,0.0714
+country,Germany,Oman,1,0.0714
+country,Germany,Russia,1,1.0
+country,Germany,Saudi Arabia,1,0.0714
+country,Germany,Slovenia,1,0.0833
+country,Germany,Sweden,1,0.25
+country,Germany,U Arab Emirates,1,0.0714
+country,Germany,United Arab Emirates,1,0.0714
+country,Germany,United Kingdom,1,0.0833
+country,Germany,United States,1,0.0714
+country,Greece,Lebanon,1,0.125
+country,Greece,Montenegro,1,0.125
+country,Greece,Netherlands,1,0.0833
+country,Greece,Poland,1,0.0833
+country,Greece,Serbia,1,0.125
+country,Greece,Switzerland,1,0.0833
+country,Greece,United Kingdom,1,0.0833
+country,Gt,Pe,1,0.0833
+country,Gt,Peru,1,0.0833
+country,Gt,Singapore,1,0.1111
+country,Gt,United States,1,0.1111
+country,Guatemala,Pe,1,0.0833
+country,Guatemala,Peru,1,0.0833
+country,Guatemala,Singapore,1,0.1111
+country,Guatemala,United States,1,0.1111
+country,Hasbro Children's Hospital,The Warren Alpert Medical School of Brown University,1,0.25
+country,Hasbro Children's Hospital,United States,1,0.25
+country,Hasbro Children's Hospital,Women & Infants Hospital,1,0.25
+country,Hong Kong,Indonesia,1,0.1111
+country,Hong Kong,Malaysia,1,0.1111
+country,Hong Kong,Mexico,1,0.1111
+country,Hong Kong,Netherlands,1,0.1111
+country,Hong Kong,Saudi Arabia,1,0.1111
+country,Hong Kong,Singapore,1,0.1111
+country,Hong Kong,Türkiye,1,0.1111
+country,India,Indonesia,1,0.1429
+country,India,Malaysia,1,0.1429
+country,India,Pakistan,1,0.1429
+country,India,Ph,1,0.1429
+country,India,Switzerland,1,0.1429
+country,Indonesia,Pakistan,1,0.1429
+country,Indonesia,Ph,1,0.1429
+country,Indonesia,Saudi Arabia,1,0.1111
+country,Indonesia,Spain,1,0.0769
+country,Indonesia,U Arab Emirates,1,0.0625
+country,Indonesia,United Arab Emirates,1,0.0625
+country,Indonesia,United States,1,0.0769
+country,Iq,Romania,1,0.5
+country,Iran,Jordan,1,0.0714
+country,Iran,Kw,1,0.0714
+country,Iran,Ma,1,0.0909
+country,Iran,Morocco,1,0.0909
+country,Iran,Om,1,0.0714
+country,Iran,Oman,1,0.0714
+country,Iran,United Kingdom,1,1.0
+country,Iraq,Romania,1,0.5
+country,Ireland,Netherlands,1,0.3333
+country,Israel,Lebanon,1,0.125
+country,Israel,Ma,1,0.0625
+country,Israel,Mexico,1,0.0769
+country,Israel,Montenegro,1,0.125
+country,Israel,Morocco,1,0.0625
+country,Israel,Serbia,1,0.125
+country,Israel,Switzerland,1,0.0833
+country,Israel,Thailand,1,0.0625
+country,Israel,Türkiye,1,0.0625
+country,Israel,U Arab Emirates,1,0.0625
+country,Israel,United Arab Emirates,1,0.0625
+country,Israel,United States,1,0.0769
+country,Italy,Jordan,1,0.0714
+country,Italy,Kw,1,0.0714
+country,Italy,Montenegro,1,0.125
+country,Italy,Om,1,0.0714
+country,Italy,Oman,1,0.0714
+country,Italy,Pe,1,0.2
+country,Italy,Peru,1,0.2
+country,Italy,Psychology and Communication,1,1.0
+country,Italy,Serbia,1,0.125
+country,Italy,Türkiye,1,0.0625
+country,Italy,UZ Brussel,1,0.5
+country,Italy,Ukraine,1,0.25
+country,Italy,and Information Engineering “Guglielmo Marconi” – DEI,1,0.2
+country,Japan,Taiwan,1,1.0
+country,Jordan,Kuwait,1,0.0714
+country,Jordan,Kw,1,0.0714
+country,Jordan,Lebanon,1,0.0714
+country,Jordan,Om,1,0.0714
+country,Jordan,Oman,1,0.0714
+country,Jordan,Saudi Arabia,1,0.0714
+country,Jordan,U Arab Emirates,1,0.0714
+country,Jordan,United Arab Emirates,1,0.0714
+country,Jordan,United States,1,0.0714
+country,Kazakhstan,Kz,1,1.0
+country,Kuwait,Ma,1,0.0909
+country,Kuwait,Morocco,1,0.0909
+country,Kuwait,Om,1,0.0714
+country,Kuwait,Oman,1,0.0714
+country,Kuwait,United States,1,0.0714
+country,Kw,Om,1,0.0714
+country,Kw,Oman,1,0.0714
+country,Kw,U Arab Emirates,1,0.0714
+country,Kw,United Arab Emirates,1,0.0714
+country,Kw,United States,1,0.0714
+country,Lebanon,Ma,1,0.0909
+country,Lebanon,Montenegro,1,0.125
+country,Lebanon,Morocco,1,0.0909
+country,Lebanon,Om,1,0.0714
+country,Lebanon,Oman,1,0.0714
+country,Lebanon,Serbia,1,0.125
+country,Lebanon,Slovenia,1,0.125
+country,Lebanon,Spain,1,0.125
+country,Lebanon,United States,1,0.0714
+country,Lk,Viet Nam,1,0.2
+country,Lk,Vietnam,1,0.2
+country,Ma,Netherlands,1,0.0625
+country,Ma,Saudi Arabia,1,0.0909
+country,Ma,Türkiye,1,0.0625
+country,Malaysia,Mexico,1,0.1111
+country,Malaysia,Netherlands,1,0.1111
+country,Malaysia,Pakistan,1,0.1429
+country,Malaysia,Ph,1,0.1429
+country,Malaysia,Saudi Arabia,1,0.1111
+country,Malaysia,Singapore,1,0.1111
+country,Malaysia,Switzerland,1,0.1429
+country,Malaysia,Türkiye,1,0.1111
+country,Mauritius,Mu,1,1.0
+country,Mexico,Nicaragua,1,0.1667
+country,Mexico,Pa,1,0.1667
+country,Mexico,Panama,1,0.1667
+country,Mexico,Pe,1,0.0833
+country,Mexico,Peru,1,0.0833
+country,Mexico,Poland,1,0.0769
+country,Mexico,Saudi Arabia,1,0.1111
+country,Mexico,Türkiye,1,0.1111
+country,Mexico,U Arab Emirates,1,0.1667
+country,Mexico,United Arab Emirates,1,0.1667
+country,Mexico,Viet Nam,1,0.1667
+country,Mexico,Vietnam,1,0.1667
+country,Montenegro,Serbia,1,0.125
+country,Montenegro,Slovenia,1,0.125
+country,Montenegro,Spain,1,0.125
+country,Morocco,Netherlands,1,0.0625
+country,Morocco,Saudi Arabia,1,0.0909
+country,Morocco,Türkiye,1,0.0625
+country,Netherlands,Saudi Arabia,1,0.1111
+country,Netherlands,Sweden,1,0.0833
+country,Netherlands,Switzerland,1,0.0833
+country,Netherlands,Thailand,1,0.0625
+country,Netherlands,Ukraine,1,0.25
+country,New Zealand,United Kingdom,1,1.0
+country,Nigeria,United Kingdom,1,1.0
+country,Nigeria,United States,1,1.0
+country,Norway,Poland,1,0.2
+country,Norway,Slovenia,1,0.0833
+country,Norway,Switzerland,1,0.125
+country,Om,Oman,1,0.0714
+country,Om,Saudi Arabia,1,0.0714
+country,Om,U Arab Emirates,1,0.0714
+country,Om,United Arab Emirates,1,0.0714
+country,Om,United States,1,0.0714
+country,Oman,Saudi Arabia,1,0.0714
+country,Oman,U Arab Emirates,1,0.0714
+country,Oman,United Arab Emirates,1,0.0714
+country,Oman,United States,1,0.0714
+country,Pakistan,Ph,1,0.1429
+country,Pakistan,Switzerland,1,0.1429
+country,Palestine,Ps,1,1.0
+country,Pe,Spain,1,0.2
+country,Pe,United States,1,0.2
+country,Pe,Ve,1,0.0833
+country,Pe,Venezuela,1,0.0833
+country,Pe,and Information Engineering “Guglielmo Marconi” – DEI,1,0.2
+country,Peru,Spain,1,0.2
+country,Peru,United States,1,0.2
+country,Peru,Ve,1,0.0833
+country,Peru,Venezuela,1,0.0833
+country,Peru,and Information Engineering “Guglielmo Marconi” – DEI,1,0.2
+country,Ph,Switzerland,1,0.1429
+country,Poland,Slovenia,1,0.0833
+country,Poland,Sweden,1,0.25
+country,Poland,Switzerland,1,0.0833
+country,Poland,Türkiye,1,0.0625
+country,Poland,Ukraine,1,0.25
+country,Qa,United States,1,0.3333
+country,Qatar,United States,1,0.3333
+country,Russia,United States,1,1.0
+country,Saudi Arabia,Singapore,1,0.1111
+country,Saudi Arabia,Türkiye,1,0.1111
+country,Sd,Sudan,1,1.0
+country,Serbia,Slovenia,1,0.125
+country,Serbia,Spain,1,0.125
+country,Singapore,Spain,1,0.3333
+country,Singapore,Thailand,1,0.0769
+country,Singapore,Türkiye,1,0.1111
+country,Singapore,Ve,1,0.1111
+country,Singapore,Venezuela,1,0.1111
+country,Singapore,Viet Nam,1,0.2
+country,Singapore,Vietnam,1,0.2
+country,Slovenia,Sweden,1,0.0833
+country,Slovenia,Switzerland,1,0.0833
+country,Slovenia,United States,1,0.0833
+country,Spain,Sweden,1,0.0833
+country,Spain,and Information Engineering “Guglielmo Marconi” – DEI,1,0.2
+country,Sri Lanka,Viet Nam,1,0.2
+country,Sri Lanka,Vietnam,1,0.2
+country,Sweden,Switzerland,1,0.125
+country,Switzerland,Thailand,1,1.0
+country,Thailand,Türkiye,1,0.0625
+country,Thailand,U Arab Emirates,1,0.0625
+country,Thailand,United Arab Emirates,1,0.0625
+country,The Warren Alpert Medical School of Brown University,United States,1,0.25
+country,The Warren Alpert Medical School of Brown University,Women & Infants Hospital,1,0.25
+country,Türkiye,U Arab Emirates,1,0.0625
+country,Türkiye,United Arab Emirates,1,0.0625
+country,Türkiye,United Kingdom,1,0.0625
+country,U Arab Emirates,Viet Nam,1,0.1667
+country,U Arab Emirates,Vietnam,1,0.1667
+country,United Arab Emirates,Viet Nam,1,0.1667
+country,United Arab Emirates,Vietnam,1,0.1667
+country,United States,Ve,1,0.1111
+country,United States,Venezuela,1,0.1111
+country,United States,Women & Infants Hospital,1,0.25
+country,United States,and Information Engineering “Guglielmo Marconi” – DEI,1,0.2

@@ -1,0 +1,3644 @@
+{
+  "fixed_denominator_n": 728,
+  "nonparametric_citation_tests": {
+    "fixed_denominator_n": 728,
+    "mature_2006_2024": {
+      "primary_citations": {
+        "metric": "primary_citations",
+        "n": 632,
+        "kruskal_h": 22.0243,
+        "kruskal_p": 0.00019819845653411633,
+        "group_stats": [
+          {
+            "disorder_group": "Colic_Only",
+            "n": 496,
+            "median": 9.0,
+            "q25": 2.0,
+            "q75": 28.0,
+            "iqr": 26.0,
+            "mean": 22.8851,
+            "sd": 36.2907,
+            "zero_n": 47,
+            "zero_pct": 9.48
+          },
+          {
+            "disorder_group": "Regurgitation_Only",
+            "n": 42,
+            "median": 18.5,
+            "q25": 9.25,
+            "q75": 32.25,
+            "iqr": 23.0,
+            "mean": 27.5714,
+            "sd": 28.7089,
+            "zero_n": 2,
+            "zero_pct": 4.76
+          },
+          {
+            "disorder_group": "Dyschezia_Only",
+            "n": 5,
+            "median": 3.0,
+            "q25": 2.0,
+            "q75": 7.0,
+            "iqr": 5.0,
+            "mean": 6.8,
+            "sd": 8.2583,
+            "zero_n": 0,
+            "zero_pct": 0.0
+          },
+          {
+            "disorder_group": "FuncDiarrhea_Only",
+            "n": 5,
+            "median": 4.0,
+            "q25": 2.0,
+            "q75": 5.0,
+            "iqr": 3.0,
+            "mean": 3.6,
+            "sd": 2.7019,
+            "zero_n": 1,
+            "zero_pct": 20.0
+          },
+          {
+            "disorder_group": "Multi_Disorder_Overlap",
+            "n": 84,
+            "median": 18.0,
+            "q25": 5.75,
+            "q75": 47.25,
+            "iqr": 41.5,
+            "mean": 42.8929,
+            "sd": 78.9624,
+            "zero_n": 2,
+            "zero_pct": 2.38
+          }
+        ],
+        "dunn_pairwise_fdr": [
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Regurgitation_Only",
+            "q_value_dunn_fdr": 0.02895142971475471
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Dyschezia_Only",
+            "q_value_dunn_fdr": 0.28990637675250547
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.11347258030162193
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.006331999737854044
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "Dyschezia_Only",
+            "q_value_dunn_fdr": 0.07692328106263696
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.02895142971475471
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.9878775176603323
+          },
+          {
+            "group_1": "Dyschezia_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.7682154436604962
+          },
+          {
+            "group_1": "Dyschezia_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.07692328106263696
+          },
+          {
+            "group_1": "FuncDiarrhea_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.02895142971475471
+          }
+        ]
+      },
+      "nci": {
+        "metric": "nci",
+        "n": 632,
+        "kruskal_h": 23.6016,
+        "kruskal_p": 9.598794145552786e-05,
+        "group_stats": [
+          {
+            "disorder_group": "Colic_Only",
+            "n": 496,
+            "median": 0.6113,
+            "q25": 0.1948,
+            "q75": 1.3687,
+            "iqr": 1.1739,
+            "mean": 0.9285,
+            "sd": 1.0099,
+            "zero_n": 47,
+            "zero_pct": 9.48
+          },
+          {
+            "disorder_group": "Regurgitation_Only",
+            "n": 42,
+            "median": 0.6224,
+            "q25": 0.2872,
+            "q75": 1.094,
+            "iqr": 0.8069,
+            "mean": 0.7927,
+            "sd": 0.6443,
+            "zero_n": 2,
+            "zero_pct": 4.76
+          },
+          {
+            "disorder_group": "Dyschezia_Only",
+            "n": 5,
+            "median": 0.233,
+            "q25": 0.1146,
+            "q75": 0.4101,
+            "iqr": 0.2955,
+            "mean": 0.3023,
+            "sd": 0.2252,
+            "zero_n": 0,
+            "zero_pct": 0.0
+          },
+          {
+            "disorder_group": "FuncDiarrhea_Only",
+            "n": 5,
+            "median": 0.1185,
+            "q25": 0.1048,
+            "q75": 0.2439,
+            "iqr": 0.1391,
+            "mean": 0.1952,
+            "sd": 0.1955,
+            "zero_n": 1,
+            "zero_pct": 20.0
+          },
+          {
+            "disorder_group": "Multi_Disorder_Overlap",
+            "n": 84,
+            "median": 1.004,
+            "q25": 0.4886,
+            "q75": 1.944,
+            "iqr": 1.4554,
+            "mean": 1.6152,
+            "sd": 1.7191,
+            "zero_n": 2,
+            "zero_pct": 2.38
+          }
+        ],
+        "dunn_pairwise_fdr": [
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Regurgitation_Only",
+            "q_value_dunn_fdr": 0.839657973614551
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Dyschezia_Only",
+            "q_value_dunn_fdr": 0.17911313165672801
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.06752757877627662
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.0006301736720292548
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "Dyschezia_Only",
+            "q_value_dunn_fdr": 0.17911313165672801
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.06752757877627662
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.05004428789750934
+          },
+          {
+            "group_1": "Dyschezia_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.735328084724508
+          },
+          {
+            "group_1": "Dyschezia_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.046427258923451384
+          },
+          {
+            "group_1": "FuncDiarrhea_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.011062793223156328
+          }
+        ]
+      }
+    },
+    "full_corpus_2006_2026": {
+      "primary_citations": {
+        "metric": "primary_citations",
+        "n": 728,
+        "kruskal_h": 21.0612,
+        "kruskal_p": 0.00030794194435307615,
+        "group_stats": [
+          {
+            "disorder_group": "Colic_Only",
+            "n": 575,
+            "median": 7.0,
+            "q25": 1.0,
+            "q75": 23.0,
+            "iqr": 22.0,
+            "mean": 19.9252,
+            "sd": 34.5236,
+            "zero_n": 90,
+            "zero_pct": 15.65
+          },
+          {
+            "disorder_group": "Regurgitation_Only",
+            "n": 46,
+            "median": 16.0,
+            "q25": 6.25,
+            "q75": 29.5,
+            "iqr": 23.25,
+            "mean": 25.1739,
+            "sd": 28.5068,
+            "zero_n": 6,
+            "zero_pct": 13.04
+          },
+          {
+            "disorder_group": "Dyschezia_Only",
+            "n": 8,
+            "median": 2.5,
+            "q25": 1.0,
+            "q75": 10.0,
+            "iqr": 9.0,
+            "mean": 6.75,
+            "sd": 8.4642,
+            "zero_n": 1,
+            "zero_pct": 12.5
+          },
+          {
+            "disorder_group": "FuncDiarrhea_Only",
+            "n": 5,
+            "median": 4.0,
+            "q25": 2.0,
+            "q75": 5.0,
+            "iqr": 3.0,
+            "mean": 3.6,
+            "sd": 2.7019,
+            "zero_n": 1,
+            "zero_pct": 20.0
+          },
+          {
+            "disorder_group": "Multi_Disorder_Overlap",
+            "n": 94,
+            "median": 16.0,
+            "q25": 4.0,
+            "q75": 42.25,
+            "iqr": 38.25,
+            "mean": 38.5106,
+            "sd": 75.6865,
+            "zero_n": 6,
+            "zero_pct": 6.38
+          }
+        ],
+        "dunn_pairwise_fdr": [
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Regurgitation_Only",
+            "q_value_dunn_fdr": 0.05944944531889332
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Dyschezia_Only",
+            "q_value_dunn_fdr": 0.32126235788964924
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.3090331257462645
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.0038555989041438553
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "Dyschezia_Only",
+            "q_value_dunn_fdr": 0.07623272020703924
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.07623272020703924
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.9578859657323089
+          },
+          {
+            "group_1": "Dyschezia_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.8778212781671094
+          },
+          {
+            "group_1": "Dyschezia_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.07623272020703924
+          },
+          {
+            "group_1": "FuncDiarrhea_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.07623272020703924
+          }
+        ]
+      },
+      "nci": {
+        "metric": "nci",
+        "n": 728,
+        "kruskal_h": 20.5242,
+        "kruskal_p": 0.0003934155164338425,
+        "group_stats": [
+          {
+            "disorder_group": "Colic_Only",
+            "n": 575,
+            "median": 0.5813,
+            "q25": 0.1314,
+            "q75": 1.3777,
+            "iqr": 1.2463,
+            "mean": 0.9355,
+            "sd": 1.1564,
+            "zero_n": 90,
+            "zero_pct": 15.65
+          },
+          {
+            "disorder_group": "Regurgitation_Only",
+            "n": 46,
+            "median": 0.5892,
+            "q25": 0.2265,
+            "q75": 1.0662,
+            "iqr": 0.8398,
+            "mean": 0.7238,
+            "sd": 0.6552,
+            "zero_n": 6,
+            "zero_pct": 13.04
+          },
+          {
+            "disorder_group": "Dyschezia_Only",
+            "n": 8,
+            "median": 0.3216,
+            "q25": 0.114,
+            "q75": 0.5354,
+            "iqr": 0.4213,
+            "mean": 0.9705,
+            "sd": 1.9444,
+            "zero_n": 1,
+            "zero_pct": 12.5
+          },
+          {
+            "disorder_group": "FuncDiarrhea_Only",
+            "n": 5,
+            "median": 0.1185,
+            "q25": 0.1048,
+            "q75": 0.2439,
+            "iqr": 0.1391,
+            "mean": 0.1952,
+            "sd": 0.1955,
+            "zero_n": 1,
+            "zero_pct": 20.0
+          },
+          {
+            "disorder_group": "Multi_Disorder_Overlap",
+            "n": 94,
+            "median": 0.9794,
+            "q25": 0.4222,
+            "q75": 1.9194,
+            "iqr": 1.4972,
+            "mean": 1.554,
+            "sd": 1.6911,
+            "zero_n": 6,
+            "zero_pct": 6.38
+          }
+        ],
+        "dunn_pairwise_fdr": [
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Regurgitation_Only",
+            "q_value_dunn_fdr": 0.7508101665760553
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Dyschezia_Only",
+            "q_value_dunn_fdr": 0.4724756177585243
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.1380892137934415
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.0009624950606357363
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "Dyschezia_Only",
+            "q_value_dunn_fdr": 0.543044603808061
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.1715330487593877
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.02441772165401142
+          },
+          {
+            "group_1": "Dyschezia_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.4724756177585243
+          },
+          {
+            "group_1": "Dyschezia_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.10581875004230301
+          },
+          {
+            "group_1": "FuncDiarrhea_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.02441772165401142
+          }
+        ]
+      }
+    }
+  },
+  "nb2_and_sensitivity_suite": {
+    "fixed_denominator_n": 728,
+    "overdispersion_and_zinb_diagnostics": {
+      "n": 632,
+      "mean_citations": 25.576,
+      "var_citations": 1959.829,
+      "var_to_mean_ratio": 76.628,
+      "poisson_pearson_dispersion": 33.24,
+      "cameron_trivedi_t": 7.9786,
+      "cameron_trivedi_p": 6.990761508179234e-15,
+      "observed_zero_pct": 8.23,
+      "poisson_predicted_zero_pct": 1.36,
+      "nb2_predicted_zero_pct": 9.35,
+      "poisson_aic": 18704.775,
+      "nb2_aic": 4966.269,
+      "zinb_converged": false,
+      "zinb_aic": null,
+      "selected_model": "NB2"
+    },
+    "primary_mature_2006_2024": {
+      "label": "Primary_Mature_2006_2024",
+      "y_col": "primary_citations",
+      "group_col": "disorder_group_reg",
+      "ref_group": "Colic_Only",
+      "ref_year": 2006,
+      "model_1_total": {
+        "n": 632,
+        "effective_weight_sum": 632.0,
+        "estimator": "NB2_MLE_bfgs",
+        "converged": true,
+        "alpha": 1.10848,
+        "aic": 4966.269,
+        "llf": -2456.135,
+        "main_terms": [
+          {
+            "term": "Intercept",
+            "coef": 3.8446,
+            "se": 0.2355,
+            "irr": 46.7383,
+            "ci_low": 29.46,
+            "ci_high": 74.1505,
+            "z": 16.3265,
+            "p_value": 6.39470975268291e-60,
+            "q_value_fdr": null
+          },
+          {
+            "term": "disorder_group_reg[Regurgitation_Only]",
+            "coef": -0.0324,
+            "se": 0.181,
+            "irr": 0.9681,
+            "ci_low": 0.679,
+            "ci_high": 1.3803,
+            "z": -0.1791,
+            "p_value": 0.8578285390679141,
+            "q_value_fdr": 0.8578285390679141
+          },
+          {
+            "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+            "coef": -1.1164,
+            "se": 0.3884,
+            "irr": 0.3274,
+            "ci_low": 0.1529,
+            "ci_high": 0.7011,
+            "z": -2.8742,
+            "p_value": 0.004049943887713586,
+            "q_value_fdr": 0.00566992144279902
+          },
+          {
+            "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+            "coef": 0.5237,
+            "se": 0.1365,
+            "irr": 1.6883,
+            "ci_low": 1.2919,
+            "ci_high": 2.2063,
+            "z": 3.8357,
+            "p_value": 0.00012522808046549417,
+            "q_value_fdr": 0.00021914914081461482
+          },
+          {
+            "term": "source_origin[scopus_only]",
+            "coef": -0.9573,
+            "se": 0.1274,
+            "irr": 0.3839,
+            "ci_low": 0.2991,
+            "ci_high": 0.4929,
+            "z": -7.512,
+            "p_value": 5.823460504841251e-14,
+            "q_value_fdr": 2.038211176694438e-13
+          },
+          {
+            "term": "source_origin[wos_only]",
+            "coef": -1.5809,
+            "se": 0.2,
+            "irr": 0.2058,
+            "ci_low": 0.1391,
+            "ci_high": 0.3045,
+            "z": -7.9052,
+            "p_value": 2.674539660928181e-15,
+            "q_value_fdr": 1.872177762649727e-14
+          },
+          {
+            "term": "is_review_all",
+            "coef": 0.6119,
+            "se": 0.102,
+            "irr": 1.844,
+            "ci_low": 1.5099,
+            "ci_high": 2.2519,
+            "z": 6.0009,
+            "p_value": 1.9626195124268454e-09,
+            "q_value_fdr": 4.579445528995973e-09
+          },
+          {
+            "term": "is_guideline_consensus",
+            "coef": 1.158,
+            "se": 0.4636,
+            "irr": 3.1835,
+            "ci_low": 1.2832,
+            "ci_high": 7.898,
+            "z": 2.4978,
+            "p_value": 0.012497144696696686,
+            "q_value_fdr": 0.014580002146146135
+          }
+        ],
+        "year_terms_count": 18
+      },
+      "model_2_adjusted": {
+        "n": 632,
+        "effective_weight_sum": 632.0,
+        "estimator": "NB2_MLE_bfgs",
+        "converged": true,
+        "alpha": 1.02123,
+        "aic": 4920.984,
+        "llf": -2429.492,
+        "main_terms": [
+          {
+            "term": "Intercept",
+            "coef": 3.6679,
+            "se": 0.2293,
+            "irr": 39.1691,
+            "ci_low": 24.9884,
+            "ci_high": 61.3972,
+            "z": 15.994,
+            "p_value": 1.4076101765013354e-57,
+            "q_value_fdr": null
+          },
+          {
+            "term": "disorder_group_reg[Regurgitation_Only]",
+            "coef": -0.1501,
+            "se": 0.1762,
+            "irr": 0.8606,
+            "ci_low": 0.6093,
+            "ci_high": 1.2155,
+            "z": -0.8521,
+            "p_value": 0.3941454682769052,
+            "q_value_fdr": 0.3941454682769052
+          },
+          {
+            "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+            "coef": -1.0554,
+            "se": 0.3823,
+            "irr": 0.3481,
+            "ci_low": 0.1645,
+            "ci_high": 0.7363,
+            "z": -2.7609,
+            "p_value": 0.005763415332092862,
+            "q_value_fdr": 0.007924696081627686
+          },
+          {
+            "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+            "coef": 0.5426,
+            "se": 0.136,
+            "irr": 1.7205,
+            "ci_low": 1.318,
+            "ci_high": 2.2461,
+            "z": 3.9899,
+            "p_value": 6.609728149452783e-05,
+            "q_value_fdr": 0.00014541401928796122
+          },
+          {
+            "term": "source_origin[scopus_only]",
+            "coef": -0.891,
+            "se": 0.1235,
+            "irr": 0.4103,
+            "ci_low": 0.3221,
+            "ci_high": 0.5226,
+            "z": -7.2134,
+            "p_value": 5.458130032131506e-13,
+            "q_value_fdr": 3.001971517672328e-12
+          },
+          {
+            "term": "source_origin[wos_only]",
+            "coef": -1.5194,
+            "se": 0.1954,
+            "irr": 0.2188,
+            "ci_low": 0.1492,
+            "ci_high": 0.3209,
+            "z": -7.7773,
+            "p_value": 7.410311275139816e-15,
+            "q_value_fdr": 8.151342402653798e-14
+          },
+          {
+            "term": "is_review_all",
+            "coef": 0.496,
+            "se": 0.1005,
+            "irr": 1.6421,
+            "ci_low": 1.3485,
+            "ci_high": 1.9997,
+            "z": 4.9345,
+            "p_value": 8.036223044446102e-07,
+            "q_value_fdr": 2.946615116296904e-06
+          },
+          {
+            "term": "is_guideline_consensus",
+            "coef": 0.8578,
+            "se": 0.4519,
+            "irr": 2.3579,
+            "ci_low": 0.9725,
+            "ci_high": 5.7169,
+            "z": 1.8982,
+            "p_value": 0.057671500092806936,
+            "q_value_fdr": 0.07048738900231959
+          },
+          {
+            "term": "theme_biotic_formula",
+            "coef": 0.4105,
+            "se": 0.0972,
+            "irr": 1.5076,
+            "ci_low": 1.2462,
+            "ci_high": 1.8239,
+            "z": 4.2252,
+            "p_value": 2.38730646350203e-05,
+            "q_value_fdr": 6.565092774630583e-05
+          },
+          {
+            "term": "is_industry_funded",
+            "coef": 0.2255,
+            "se": 0.1459,
+            "irr": 1.253,
+            "ci_low": 0.9414,
+            "ci_high": 1.6678,
+            "z": 1.5459,
+            "p_value": 0.1221305708156979,
+            "q_value_fdr": 0.1343436278972677
+          },
+          {
+            "term": "international_collab",
+            "coef": 0.3475,
+            "se": 0.1086,
+            "irr": 1.4155,
+            "ci_low": 1.1443,
+            "ci_high": 1.7512,
+            "z": 3.2013,
+            "p_value": 0.0013678955621746428,
+            "q_value_fdr": 0.0021495501691315816
+          },
+          {
+            "term": "is_open_access",
+            "coef": 0.355,
+            "se": 0.0981,
+            "irr": 1.4261,
+            "ci_low": 1.1767,
+            "ci_high": 1.7285,
+            "z": 3.6184,
+            "p_value": 0.00029646434730314287,
+            "q_value_fdr": 0.0005435179700557619
+          }
+        ],
+        "year_terms_count": 18
+      }
+    },
+    "s1_time_windows": {
+      "window_2006_2024": {
+        "label": "Primary_Mature_2006_2024",
+        "y_col": "primary_citations",
+        "group_col": "disorder_group_reg",
+        "ref_group": "Colic_Only",
+        "ref_year": 2006,
+        "model_1_total": {
+          "n": 632,
+          "effective_weight_sum": 632.0,
+          "estimator": "NB2_MLE_bfgs",
+          "converged": true,
+          "alpha": 1.10848,
+          "aic": 4966.269,
+          "llf": -2456.135,
+          "main_terms": [
+            {
+              "term": "Intercept",
+              "coef": 3.8446,
+              "se": 0.2355,
+              "irr": 46.7383,
+              "ci_low": 29.46,
+              "ci_high": 74.1505,
+              "z": 16.3265,
+              "p_value": 6.39470975268291e-60,
+              "q_value_fdr": null
+            },
+            {
+              "term": "disorder_group_reg[Regurgitation_Only]",
+              "coef": -0.0324,
+              "se": 0.181,
+              "irr": 0.9681,
+              "ci_low": 0.679,
+              "ci_high": 1.3803,
+              "z": -0.1791,
+              "p_value": 0.8578285390679141,
+              "q_value_fdr": 0.8578285390679141
+            },
+            {
+              "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+              "coef": -1.1164,
+              "se": 0.3884,
+              "irr": 0.3274,
+              "ci_low": 0.1529,
+              "ci_high": 0.7011,
+              "z": -2.8742,
+              "p_value": 0.004049943887713586,
+              "q_value_fdr": 0.00566992144279902
+            },
+            {
+              "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+              "coef": 0.5237,
+              "se": 0.1365,
+              "irr": 1.6883,
+              "ci_low": 1.2919,
+              "ci_high": 2.2063,
+              "z": 3.8357,
+              "p_value": 0.00012522808046549417,
+              "q_value_fdr": 0.00021914914081461482
+            },
+            {
+              "term": "source_origin[scopus_only]",
+              "coef": -0.9573,
+              "se": 0.1274,
+              "irr": 0.3839,
+              "ci_low": 0.2991,
+              "ci_high": 0.4929,
+              "z": -7.512,
+              "p_value": 5.823460504841251e-14,
+              "q_value_fdr": 2.038211176694438e-13
+            },
+            {
+              "term": "source_origin[wos_only]",
+              "coef": -1.5809,
+              "se": 0.2,
+              "irr": 0.2058,
+              "ci_low": 0.1391,
+              "ci_high": 0.3045,
+              "z": -7.9052,
+              "p_value": 2.674539660928181e-15,
+              "q_value_fdr": 1.872177762649727e-14
+            },
+            {
+              "term": "is_review_all",
+              "coef": 0.6119,
+              "se": 0.102,
+              "irr": 1.844,
+              "ci_low": 1.5099,
+              "ci_high": 2.2519,
+              "z": 6.0009,
+              "p_value": 1.9626195124268454e-09,
+              "q_value_fdr": 4.579445528995973e-09
+            },
+            {
+              "term": "is_guideline_consensus",
+              "coef": 1.158,
+              "se": 0.4636,
+              "irr": 3.1835,
+              "ci_low": 1.2832,
+              "ci_high": 7.898,
+              "z": 2.4978,
+              "p_value": 0.012497144696696686,
+              "q_value_fdr": 0.014580002146146135
+            }
+          ],
+          "year_terms_count": 18
+        },
+        "model_2_adjusted": {
+          "n": 632,
+          "effective_weight_sum": 632.0,
+          "estimator": "NB2_MLE_bfgs",
+          "converged": true,
+          "alpha": 1.02123,
+          "aic": 4920.984,
+          "llf": -2429.492,
+          "main_terms": [
+            {
+              "term": "Intercept",
+              "coef": 3.6679,
+              "se": 0.2293,
+              "irr": 39.1691,
+              "ci_low": 24.9884,
+              "ci_high": 61.3972,
+              "z": 15.994,
+              "p_value": 1.4076101765013354e-57,
+              "q_value_fdr": null
+            },
+            {
+              "term": "disorder_group_reg[Regurgitation_Only]",
+              "coef": -0.1501,
+              "se": 0.1762,
+              "irr": 0.8606,
+              "ci_low": 0.6093,
+              "ci_high": 1.2155,
+              "z": -0.8521,
+              "p_value": 0.3941454682769052,
+              "q_value_fdr": 0.3941454682769052
+            },
+            {
+              "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+              "coef": -1.0554,
+              "se": 0.3823,
+              "irr": 0.3481,
+              "ci_low": 0.1645,
+              "ci_high": 0.7363,
+              "z": -2.7609,
+              "p_value": 0.005763415332092862,
+              "q_value_fdr": 0.007924696081627686
+            },
+            {
+              "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+              "coef": 0.5426,
+              "se": 0.136,
+              "irr": 1.7205,
+              "ci_low": 1.318,
+              "ci_high": 2.2461,
+              "z": 3.9899,
+              "p_value": 6.609728149452783e-05,
+              "q_value_fdr": 0.00014541401928796122
+            },
+            {
+              "term": "source_origin[scopus_only]",
+              "coef": -0.891,
+              "se": 0.1235,
+              "irr": 0.4103,
+              "ci_low": 0.3221,
+              "ci_high": 0.5226,
+              "z": -7.2134,
+              "p_value": 5.458130032131506e-13,
+              "q_value_fdr": 3.001971517672328e-12
+            },
+            {
+              "term": "source_origin[wos_only]",
+              "coef": -1.5194,
+              "se": 0.1954,
+              "irr": 0.2188,
+              "ci_low": 0.1492,
+              "ci_high": 0.3209,
+              "z": -7.7773,
+              "p_value": 7.410311275139816e-15,
+              "q_value_fdr": 8.151342402653798e-14
+            },
+            {
+              "term": "is_review_all",
+              "coef": 0.496,
+              "se": 0.1005,
+              "irr": 1.6421,
+              "ci_low": 1.3485,
+              "ci_high": 1.9997,
+              "z": 4.9345,
+              "p_value": 8.036223044446102e-07,
+              "q_value_fdr": 2.946615116296904e-06
+            },
+            {
+              "term": "is_guideline_consensus",
+              "coef": 0.8578,
+              "se": 0.4519,
+              "irr": 2.3579,
+              "ci_low": 0.9725,
+              "ci_high": 5.7169,
+              "z": 1.8982,
+              "p_value": 0.057671500092806936,
+              "q_value_fdr": 0.07048738900231959
+            },
+            {
+              "term": "theme_biotic_formula",
+              "coef": 0.4105,
+              "se": 0.0972,
+              "irr": 1.5076,
+              "ci_low": 1.2462,
+              "ci_high": 1.8239,
+              "z": 4.2252,
+              "p_value": 2.38730646350203e-05,
+              "q_value_fdr": 6.565092774630583e-05
+            },
+            {
+              "term": "is_industry_funded",
+              "coef": 0.2255,
+              "se": 0.1459,
+              "irr": 1.253,
+              "ci_low": 0.9414,
+              "ci_high": 1.6678,
+              "z": 1.5459,
+              "p_value": 0.1221305708156979,
+              "q_value_fdr": 0.1343436278972677
+            },
+            {
+              "term": "international_collab",
+              "coef": 0.3475,
+              "se": 0.1086,
+              "irr": 1.4155,
+              "ci_low": 1.1443,
+              "ci_high": 1.7512,
+              "z": 3.2013,
+              "p_value": 0.0013678955621746428,
+              "q_value_fdr": 0.0021495501691315816
+            },
+            {
+              "term": "is_open_access",
+              "coef": 0.355,
+              "se": 0.0981,
+              "irr": 1.4261,
+              "ci_low": 1.1767,
+              "ci_high": 1.7285,
+              "z": 3.6184,
+              "p_value": 0.00029646434730314287,
+              "q_value_fdr": 0.0005435179700557619
+            }
+          ],
+          "year_terms_count": 18
+        }
+      },
+      "window_2006_2025": {
+        "label": "S1_CompleteYears_2006_2025",
+        "y_col": "primary_citations",
+        "group_col": "disorder_group_reg",
+        "ref_group": "Colic_Only",
+        "ref_year": 2006,
+        "model_1_total": {
+          "n": 677,
+          "effective_weight_sum": 677.0,
+          "estimator": "NB2_MLE_bfgs",
+          "converged": true,
+          "alpha": 1.1235,
+          "aic": 5152.066,
+          "llf": -2548.033,
+          "main_terms": [
+            {
+              "term": "Intercept",
+              "coef": 3.8556,
+              "se": 0.237,
+              "irr": 47.2588,
+              "ci_low": 29.6994,
+              "ci_high": 75.1999,
+              "z": 16.2685,
+              "p_value": 1.6518142248290106e-59,
+              "q_value_fdr": null
+            },
+            {
+              "term": "disorder_group_reg[Regurgitation_Only]",
+              "coef": -0.031,
+              "se": 0.1822,
+              "irr": 0.9695,
+              "ci_low": 0.6784,
+              "ci_high": 1.3856,
+              "z": -0.17,
+              "p_value": 0.8650075258002445,
+              "q_value_fdr": 0.8650075258002445
+            },
+            {
+              "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+              "coef": -0.5282,
+              "se": 0.3569,
+              "irr": 0.5897,
+              "ci_low": 0.293,
+              "ci_high": 1.1869,
+              "z": -1.48,
+              "p_value": 0.13888282701176577,
+              "q_value_fdr": 0.16202996484706006
+            },
+            {
+              "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+              "coef": 0.5192,
+              "se": 0.1342,
+              "irr": 1.6807,
+              "ci_low": 1.292,
+              "ci_high": 2.1863,
+              "z": 3.8692,
+              "p_value": 0.00010918720021710365,
+              "q_value_fdr": 0.0001910776003799314
+            },
+            {
+              "term": "source_origin[scopus_only]",
+              "coef": -1.0011,
+              "se": 0.1246,
+              "irr": 0.3675,
+              "ci_low": 0.2878,
+              "ci_high": 0.4692,
+              "z": -8.0318,
+              "p_value": 9.602429858750326e-16,
+              "q_value_fdr": 3.360850450562614e-15
+            },
+            {
+              "term": "source_origin[wos_only]",
+              "coef": -1.6249,
+              "se": 0.1982,
+              "irr": 0.1969,
+              "ci_low": 0.1335,
+              "ci_high": 0.2904,
+              "z": -8.2003,
+              "p_value": 2.398455828473111e-16,
+              "q_value_fdr": 1.6789190799311778e-15
+            },
+            {
+              "term": "is_review_all",
+              "coef": 0.635,
+              "se": 0.1007,
+              "irr": 1.887,
+              "ci_low": 1.5489,
+              "ci_high": 2.2989,
+              "z": 6.303,
+              "p_value": 2.9199886284957457e-10,
+              "q_value_fdr": 6.813306799823407e-10
+            },
+            {
+              "term": "is_guideline_consensus",
+              "coef": 1.1574,
+              "se": 0.4661,
+              "irr": 3.1816,
+              "ci_low": 1.2761,
+              "ci_high": 7.9326,
+              "z": 2.483,
+              "p_value": 0.01302798801774452,
+              "q_value_fdr": 0.018239183224842328
+            }
+          ],
+          "year_terms_count": 19
+        },
+        "model_2_adjusted": {
+          "n": 677,
+          "effective_weight_sum": 677.0,
+          "estimator": "NB2_MLE_bfgs",
+          "converged": true,
+          "alpha": 1.03214,
+          "aic": 5102.45,
+          "llf": -2519.225,
+          "main_terms": [
+            {
+              "term": "Intercept",
+              "coef": 3.6801,
+              "se": 0.2303,
+              "irr": 39.6486,
+              "ci_low": 25.2451,
+              "ci_high": 62.2698,
+              "z": 15.9779,
+              "p_value": 1.821242220928838e-57,
+              "q_value_fdr": null
+            },
+            {
+              "term": "disorder_group_reg[Regurgitation_Only]",
+              "coef": -0.1565,
+              "se": 0.1772,
+              "irr": 0.8551,
+              "ci_low": 0.6043,
+              "ci_high": 1.2101,
+              "z": -0.8833,
+              "p_value": 0.37707020027139615,
+              "q_value_fdr": 0.37707020027139615
+            },
+            {
+              "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+              "coef": -0.6076,
+              "se": 0.3513,
+              "irr": 0.5447,
+              "ci_low": 0.2736,
+              "ci_high": 1.0842,
+              "z": -1.7298,
+              "p_value": 0.08366895968487373,
+              "q_value_fdr": 0.0920358556533611
+            },
+            {
+              "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+              "coef": 0.5278,
+              "se": 0.1335,
+              "irr": 1.6953,
+              "ci_low": 1.305,
+              "ci_high": 2.2023,
+              "z": 3.9538,
+              "p_value": 7.691672238663958e-05,
+              "q_value_fdr": 0.0001692167892506071
+            },
+            {
+              "term": "source_origin[scopus_only]",
+              "coef": -0.9265,
+              "se": 0.1208,
+              "irr": 0.3959,
+              "ci_low": 0.3125,
+              "ci_high": 0.5017,
+              "z": -7.6704,
+              "p_value": 1.7151379814299513e-14,
+              "q_value_fdr": 9.433258897864732e-14
+            },
+            {
+              "term": "source_origin[wos_only]",
+              "coef": -1.5543,
+              "se": 0.1932,
+              "irr": 0.2113,
+              "ci_low": 0.1447,
+              "ci_high": 0.3087,
+              "z": -8.0435,
+              "p_value": 8.728746203255002e-16,
+              "q_value_fdr": 9.601620823580502e-15
+            },
+            {
+              "term": "is_review_all",
+              "coef": 0.5171,
+              "se": 0.099,
+              "irr": 1.6772,
+              "ci_low": 1.3815,
+              "ci_high": 2.0362,
+              "z": 5.2257,
+              "p_value": 1.734596110713051e-07,
+              "q_value_fdr": 6.360185739281187e-07
+            },
+            {
+              "term": "is_guideline_consensus",
+              "coef": 0.8751,
+              "se": 0.4533,
+              "irr": 2.3991,
+              "ci_low": 0.9868,
+              "ci_high": 5.8328,
+              "z": 1.9307,
+              "p_value": 0.05352343150745844,
+              "q_value_fdr": 0.06541752739800476
+            },
+            {
+              "term": "theme_biotic_formula",
+              "coef": 0.4096,
+              "se": 0.0946,
+              "irr": 1.5062,
+              "ci_low": 1.2514,
+              "ci_high": 1.813,
+              "z": 4.3313,
+              "p_value": 1.4824550726320478e-05,
+              "q_value_fdr": 4.0767514497381315e-05
+            },
+            {
+              "term": "is_industry_funded",
+              "coef": 0.302,
+              "se": 0.1437,
+              "irr": 1.3525,
+              "ci_low": 1.0205,
+              "ci_high": 1.7925,
+              "z": 2.1014,
+              "p_value": 0.03560791621090696,
+              "q_value_fdr": 0.04896088478999707
+            },
+            {
+              "term": "international_collab",
+              "coef": 0.3378,
+              "se": 0.1057,
+              "irr": 1.4019,
+              "ci_low": 1.1396,
+              "ci_high": 1.7245,
+              "z": 3.197,
+              "p_value": 0.0013885446451390546,
+              "q_value_fdr": 0.002181998728075657
+            },
+            {
+              "term": "is_open_access",
+              "coef": 0.3462,
+              "se": 0.0963,
+              "irr": 1.4136,
+              "ci_low": 1.1704,
+              "ci_high": 1.7074,
+              "z": 3.5933,
+              "p_value": 0.0003265337675338121,
+              "q_value_fdr": 0.0005986452404786556
+            }
+          ],
+          "year_terms_count": 19
+        }
+      },
+      "window_2006_2026": {
+        "label": "S1_FullCorpus_2006_2026",
+        "y_col": "primary_citations",
+        "group_col": "disorder_group_reg",
+        "ref_group": "Colic_Only",
+        "ref_year": 2006,
+        "model_1_total": {
+          "n": 728,
+          "effective_weight_sum": 728.0,
+          "estimator": "NB2_MLE_bfgs",
+          "converged": true,
+          "alpha": 1.1255,
+          "aic": 5246.114,
+          "llf": -2594.057,
+          "main_terms": [
+            {
+              "term": "Intercept",
+              "coef": 3.8612,
+              "se": 0.2372,
+              "irr": 47.5235,
+              "ci_low": 29.8547,
+              "ci_high": 75.6493,
+              "z": 16.2791,
+              "p_value": 1.3896823319755958e-59,
+              "q_value_fdr": null
+            },
+            {
+              "term": "disorder_group_reg[Regurgitation_Only]",
+              "coef": -0.0714,
+              "se": 0.1782,
+              "irr": 0.9311,
+              "ci_low": 0.6566,
+              "ci_high": 1.3203,
+              "z": -0.4006,
+              "p_value": 0.6887042210439188,
+              "q_value_fdr": 0.6887042210439188
+            },
+            {
+              "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+              "coef": -0.5625,
+              "se": 0.3513,
+              "irr": 0.5698,
+              "ci_low": 0.2862,
+              "ci_high": 1.1344,
+              "z": -1.6011,
+              "p_value": 0.10936535895857125,
+              "q_value_fdr": 0.1275929187849998
+            },
+            {
+              "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+              "coef": 0.4928,
+              "se": 0.1316,
+              "irr": 1.6369,
+              "ci_low": 1.2647,
+              "ci_high": 2.1185,
+              "z": 3.7447,
+              "p_value": 0.00018059967910722812,
+              "q_value_fdr": 0.00031604943843764925
+            },
+            {
+              "term": "source_origin[scopus_only]",
+              "coef": -1.0115,
+              "se": 0.1237,
+              "irr": 0.3637,
+              "ci_low": 0.2854,
+              "ci_high": 0.4635,
+              "z": -8.1743,
+              "p_value": 2.9769894239737095e-16,
+              "q_value_fdr": 2.083892596781597e-15
+            },
+            {
+              "term": "source_origin[wos_only]",
+              "coef": -1.6009,
+              "se": 0.1986,
+              "irr": 0.2017,
+              "ci_low": 0.1367,
+              "ci_high": 0.2977,
+              "z": -8.0624,
+              "p_value": 7.480945823349814e-16,
+              "q_value_fdr": 2.618331038172435e-15
+            },
+            {
+              "term": "is_review_all",
+              "coef": 0.6472,
+              "se": 0.0994,
+              "irr": 1.9103,
+              "ci_low": 1.5722,
+              "ci_high": 2.321,
+              "z": 6.5131,
+              "p_value": 7.360781261145766e-11,
+              "q_value_fdr": 1.7175156276006787e-10
+            },
+            {
+              "term": "is_guideline_consensus",
+              "coef": 1.1753,
+              "se": 0.4661,
+              "irr": 3.239,
+              "ci_low": 1.2992,
+              "ci_high": 8.0751,
+              "z": 2.5216,
+              "p_value": 0.011683039866797218,
+              "q_value_fdr": 0.016356255813516105
+            }
+          ],
+          "year_terms_count": 20
+        },
+        "model_2_adjusted": {
+          "n": 728,
+          "effective_weight_sum": 728.0,
+          "estimator": "NB2_MLE_bfgs",
+          "converged": true,
+          "alpha": 1.03454,
+          "aic": 5196.096,
+          "llf": -2565.048,
+          "main_terms": [
+            {
+              "term": "Intercept",
+              "coef": 3.689,
+              "se": 0.2305,
+              "irr": 40.0068,
+              "ci_low": 25.4665,
+              "ci_high": 62.8492,
+              "z": 16.0075,
+              "p_value": 1.1320187860119422e-57,
+              "q_value_fdr": null
+            },
+            {
+              "term": "disorder_group_reg[Regurgitation_Only]",
+              "coef": -0.2005,
+              "se": 0.1736,
+              "irr": 0.8183,
+              "ci_low": 0.5823,
+              "ci_high": 1.15,
+              "z": -1.1549,
+              "p_value": 0.2481191764401688,
+              "q_value_fdr": 0.2481191764401688
+            },
+            {
+              "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+              "coef": -0.6257,
+              "se": 0.3467,
+              "irr": 0.5349,
+              "ci_low": 0.2711,
+              "ci_high": 1.0552,
+              "z": -1.8049,
+              "p_value": 0.07109036104029923,
+              "q_value_fdr": 0.07819939714432915
+            },
+            {
+              "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+              "coef": 0.5025,
+              "se": 0.1308,
+              "irr": 1.6528,
+              "ci_low": 1.2791,
+              "ci_high": 2.1357,
+              "z": 3.8422,
+              "p_value": 0.00012191747649846207,
+              "q_value_fdr": 0.00026821844829661654
+            },
+            {
+              "term": "source_origin[scopus_only]",
+              "coef": -0.9446,
+              "se": 0.1199,
+              "irr": 0.3888,
+              "ci_low": 0.3074,
+              "ci_high": 0.4919,
+              "z": -7.8751,
+              "p_value": 3.404496286789402e-15,
+              "q_value_fdr": 1.872472957734171e-14
+            },
+            {
+              "term": "source_origin[wos_only]",
+              "coef": -1.5374,
+              "se": 0.1935,
+              "irr": 0.2149,
+              "ci_low": 0.1471,
+              "ci_high": 0.3141,
+              "z": -7.9437,
+              "p_value": 1.9622250260332138e-15,
+              "q_value_fdr": 1.872472957734171e-14
+            },
+            {
+              "term": "is_review_all",
+              "coef": 0.5297,
+              "se": 0.0977,
+              "irr": 1.6985,
+              "ci_low": 1.4025,
+              "ci_high": 2.057,
+              "z": 5.4217,
+              "p_value": 5.902660951574581e-08,
+              "q_value_fdr": 2.1643090155773464e-07
+            },
+            {
+              "term": "is_guideline_consensus",
+              "coef": 0.8874,
+              "se": 0.4533,
+              "irr": 2.4289,
+              "ci_low": 0.9991,
+              "ci_high": 5.905,
+              "z": 1.9579,
+              "p_value": 0.05024429330355185,
+              "q_value_fdr": 0.061409691815452264
+            },
+            {
+              "term": "theme_biotic_formula",
+              "coef": 0.4204,
+              "se": 0.0934,
+              "irr": 1.5226,
+              "ci_low": 1.2679,
+              "ci_high": 1.8285,
+              "z": 4.5013,
+              "p_value": 6.753102950372762e-06,
+              "q_value_fdr": 1.8571033113525094e-05
+            },
+            {
+              "term": "is_industry_funded",
+              "coef": 0.2809,
+              "se": 0.1421,
+              "irr": 1.3243,
+              "ci_low": 1.0024,
+              "ci_high": 1.7496,
+              "z": 1.9769,
+              "p_value": 0.04804848611053263,
+              "q_value_fdr": 0.061409691815452264
+            },
+            {
+              "term": "international_collab",
+              "coef": 0.3476,
+              "se": 0.1039,
+              "irr": 1.4157,
+              "ci_low": 1.1549,
+              "ci_high": 1.7354,
+              "z": 3.3459,
+              "p_value": 0.0008200539328391278,
+              "q_value_fdr": 0.0012886561801757723
+            },
+            {
+              "term": "is_open_access",
+              "coef": 0.3276,
+              "se": 0.0952,
+              "irr": 1.3876,
+              "ci_low": 1.1515,
+              "ci_high": 1.6722,
+              "z": 3.4417,
+              "p_value": 0.0005781012278068695,
+              "q_value_fdr": 0.0010598522509792608
+            }
+          ],
+          "year_terms_count": 20
+        }
+      }
+    },
+    "s2_excluding_guidelines": {
+      "label": "S2_Excl_Guidelines_2006_2024",
+      "y_col": "primary_citations",
+      "group_col": "disorder_group_reg",
+      "ref_group": "Colic_Only",
+      "ref_year": 2006,
+      "model_1_total": {
+        "n": 626,
+        "effective_weight_sum": 626.0,
+        "estimator": "NB2_MLE_bfgs",
+        "converged": true,
+        "alpha": 1.10755,
+        "aic": 4902.553,
+        "llf": -2425.277,
+        "main_terms": [
+          {
+            "term": "Intercept",
+            "coef": 3.7873,
+            "se": 0.2367,
+            "irr": 44.1386,
+            "ci_low": 27.7555,
+            "ci_high": 70.1919,
+            "z": 16.0014,
+            "p_value": 1.2491420952551695e-57,
+            "q_value_fdr": null
+          },
+          {
+            "term": "disorder_group_reg[Regurgitation_Only]",
+            "coef": -0.032,
+            "se": 0.1809,
+            "irr": 0.9685,
+            "ci_low": 0.6794,
+            "ci_high": 1.3806,
+            "z": -0.177,
+            "p_value": 0.8594994341928692,
+            "q_value_fdr": 0.8594994341928692
+          },
+          {
+            "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+            "coef": -1.1186,
+            "se": 0.3882,
+            "irr": 0.3267,
+            "ci_low": 0.1527,
+            "ci_high": 0.6992,
+            "z": -2.8816,
+            "p_value": 0.00395698484990644,
+            "q_value_fdr": 0.0047483818198877275
+          },
+          {
+            "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+            "coef": 0.5168,
+            "se": 0.1371,
+            "irr": 1.6767,
+            "ci_low": 1.2817,
+            "ci_high": 2.1933,
+            "z": 3.7709,
+            "p_value": 0.0001626902440747726,
+            "q_value_fdr": 0.0002440353661121589
+          },
+          {
+            "term": "source_origin[scopus_only]",
+            "coef": -0.9528,
+            "se": 0.1274,
+            "irr": 0.3857,
+            "ci_low": 0.3005,
+            "ci_high": 0.495,
+            "z": -7.4812,
+            "p_value": 7.366354394857924e-14,
+            "q_value_fdr": 2.2099063184573772e-13
+          },
+          {
+            "term": "source_origin[wos_only]",
+            "coef": -1.5719,
+            "se": 0.2019,
+            "irr": 0.2076,
+            "ci_low": 0.1398,
+            "ci_high": 0.3084,
+            "z": -7.7858,
+            "p_value": 6.928454324348377e-15,
+            "q_value_fdr": 4.1570725946090263e-14
+          },
+          {
+            "term": "is_review_all",
+            "coef": 0.6093,
+            "se": 0.102,
+            "irr": 1.8392,
+            "ci_low": 1.5059,
+            "ci_high": 2.2464,
+            "z": 5.9721,
+            "p_value": 2.3418579879971145e-09,
+            "q_value_fdr": 4.683715975994229e-09
+          }
+        ],
+        "year_terms_count": 18
+      },
+      "model_2_adjusted": {
+        "n": 626,
+        "effective_weight_sum": 626.0,
+        "estimator": "NB2_MLE_bfgs",
+        "converged": true,
+        "alpha": 1.01461,
+        "aic": 4854.566,
+        "llf": -2397.283,
+        "main_terms": [
+          {
+            "term": "Intercept",
+            "coef": 3.5908,
+            "se": 0.2295,
+            "irr": 36.262,
+            "ci_low": 23.1246,
+            "ci_high": 56.863,
+            "z": 15.6439,
+            "p_value": 3.6562920339750165e-55,
+            "q_value_fdr": null
+          },
+          {
+            "term": "disorder_group_reg[Regurgitation_Only]",
+            "coef": -0.1501,
+            "se": 0.1757,
+            "irr": 0.8606,
+            "ci_low": 0.6099,
+            "ci_high": 1.2144,
+            "z": -0.8544,
+            "p_value": 0.3928894959621596,
+            "q_value_fdr": 0.3928894959621596
+          },
+          {
+            "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+            "coef": -1.0603,
+            "se": 0.3816,
+            "irr": 0.3464,
+            "ci_low": 0.164,
+            "ci_high": 0.7317,
+            "z": -2.7786,
+            "p_value": 0.005458923903290497,
+            "q_value_fdr": 0.006823654879113121
+          },
+          {
+            "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+            "coef": 0.5404,
+            "se": 0.136,
+            "irr": 1.7167,
+            "ci_low": 1.315,
+            "ci_high": 2.2412,
+            "z": 3.9731,
+            "p_value": 7.094661535532519e-05,
+            "q_value_fdr": 0.00014189323071065038
+          },
+          {
+            "term": "source_origin[scopus_only]",
+            "coef": -0.8812,
+            "se": 0.1231,
+            "irr": 0.4143,
+            "ci_low": 0.3255,
+            "ci_high": 0.5273,
+            "z": -7.1604,
+            "p_value": 8.04432902950268e-13,
+            "q_value_fdr": 4.02216451475134e-12
+          },
+          {
+            "term": "source_origin[wos_only]",
+            "coef": -1.5074,
+            "se": 0.1967,
+            "irr": 0.2215,
+            "ci_low": 0.1506,
+            "ci_high": 0.3257,
+            "z": -7.6637,
+            "p_value": 1.8062647797180864e-14,
+            "q_value_fdr": 1.8062647797180863e-13
+          },
+          {
+            "term": "is_review_all",
+            "coef": 0.4924,
+            "se": 0.1003,
+            "irr": 1.6363,
+            "ci_low": 1.3442,
+            "ci_high": 1.9917,
+            "z": 4.9089,
+            "p_value": 9.159502638466134e-07,
+            "q_value_fdr": 3.053167546155378e-06
+          },
+          {
+            "term": "theme_biotic_formula",
+            "coef": 0.4272,
+            "se": 0.0972,
+            "irr": 1.533,
+            "ci_low": 1.267,
+            "ci_high": 1.8548,
+            "z": 4.3932,
+            "p_value": 1.1166921851676088e-05,
+            "q_value_fdr": 2.7917304629190217e-05
+          },
+          {
+            "term": "is_industry_funded",
+            "coef": 0.256,
+            "se": 0.1471,
+            "irr": 1.2918,
+            "ci_low": 0.9682,
+            "ci_high": 1.7235,
+            "z": 1.7406,
+            "p_value": 0.08175144893596606,
+            "q_value_fdr": 0.09083494326218451
+          },
+          {
+            "term": "international_collab",
+            "coef": 0.3349,
+            "se": 0.1084,
+            "irr": 1.3979,
+            "ci_low": 1.1302,
+            "ci_high": 1.7288,
+            "z": 3.0892,
+            "p_value": 0.002007049799725874,
+            "q_value_fdr": 0.0028672139996083917
+          },
+          {
+            "term": "is_open_access",
+            "coef": 0.361,
+            "se": 0.0981,
+            "irr": 1.4347,
+            "ci_low": 1.1837,
+            "ci_high": 1.739,
+            "z": 3.6785,
+            "p_value": 0.0002345722050486281,
+            "q_value_fdr": 0.0003909536750810468
+          }
+        ],
+        "year_terms_count": 18
+      }
+    },
+    "s3_risk_a_single_db": {
+      "wos_only_nb2": {
+        "label": "S3_RiskA_WoS_Only_2006_2024",
+        "y_col": "tc_wos",
+        "group_col": "disorder_group_reg",
+        "ref_group": "Colic_Only",
+        "ref_year": 2006,
+        "model_1_total": {
+          "n": 522,
+          "effective_weight_sum": 522.0,
+          "estimator": "NB2_MLE_bfgs",
+          "converged": true,
+          "alpha": 1.04007,
+          "aic": 4254.818,
+          "llf": -2102.409,
+          "main_terms": [
+            {
+              "term": "Intercept",
+              "coef": 3.8034,
+              "se": 0.2634,
+              "irr": 44.8515,
+              "ci_low": 26.7637,
+              "ci_high": 75.1638,
+              "z": 14.4379,
+              "p_value": 2.989266950481731e-47,
+              "q_value_fdr": null
+            },
+            {
+              "term": "disorder_group_reg[Regurgitation_Only]",
+              "coef": -0.1026,
+              "se": 0.1842,
+              "irr": 0.9024,
+              "ci_low": 0.629,
+              "ci_high": 1.2947,
+              "z": -0.5574,
+              "p_value": 0.5772561251235766,
+              "q_value_fdr": 0.5772561251235766
+            },
+            {
+              "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+              "coef": -1.272,
+              "se": 0.376,
+              "irr": 0.2803,
+              "ci_low": 0.1341,
+              "ci_high": 0.5857,
+              "z": -3.3827,
+              "p_value": 0.0007178516702592713,
+              "q_value_fdr": 0.001196419450432119
+            },
+            {
+              "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+              "coef": 0.6296,
+              "se": 0.1376,
+              "irr": 1.8769,
+              "ci_low": 1.4332,
+              "ci_high": 2.4578,
+              "z": 4.5759,
+              "p_value": 4.742468364847823e-06,
+              "q_value_fdr": 2.3712341824239113e-05
+            },
+            {
+              "term": "is_review_all",
+              "coef": 0.4545,
+              "se": 0.1078,
+              "irr": 1.5754,
+              "ci_low": 1.2754,
+              "ci_high": 1.946,
+              "z": 4.2164,
+              "p_value": 2.482397680187182e-05,
+              "q_value_fdr": 6.205994200467954e-05
+            },
+            {
+              "term": "is_guideline_consensus",
+              "coef": 1.2279,
+              "se": 0.4542,
+              "irr": 3.4139,
+              "ci_low": 1.4016,
+              "ci_high": 8.3154,
+              "z": 2.7033,
+              "p_value": 0.006865612714808888,
+              "q_value_fdr": 0.00858201589351111
+            }
+          ],
+          "year_terms_count": 18
+        },
+        "model_2_adjusted": {
+          "n": 522,
+          "effective_weight_sum": 522.0,
+          "estimator": "NB2_MLE_bfgs",
+          "converged": true,
+          "alpha": 0.96064,
+          "aic": 4219.519,
+          "llf": -2080.759,
+          "main_terms": [
+            {
+              "term": "Intercept",
+              "coef": 3.618,
+              "se": 0.2571,
+              "irr": 37.2638,
+              "ci_low": 22.5135,
+              "ci_high": 61.6782,
+              "z": 14.0724,
+              "p_value": 5.612590685452195e-45,
+              "q_value_fdr": null
+            },
+            {
+              "term": "disorder_group_reg[Regurgitation_Only]",
+              "coef": -0.2046,
+              "se": 0.1791,
+              "irr": 0.8149,
+              "ci_low": 0.5737,
+              "ci_high": 1.1577,
+              "z": -1.1425,
+              "p_value": 0.253266348057093,
+              "q_value_fdr": 0.253266348057093
+            },
+            {
+              "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+              "coef": -1.2355,
+              "se": 0.3696,
+              "irr": 0.2907,
+              "ci_low": 0.1409,
+              "ci_high": 0.5999,
+              "z": -3.3427,
+              "p_value": 0.0008297046714336691,
+              "q_value_fdr": 0.0018668355107257556
+            },
+            {
+              "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+              "coef": 0.6697,
+              "se": 0.1369,
+              "irr": 1.9536,
+              "ci_low": 1.4939,
+              "ci_high": 2.5546,
+              "z": 4.8928,
+              "p_value": 9.939367045331501e-07,
+              "q_value_fdr": 8.945430340798353e-06
+            },
+            {
+              "term": "is_review_all",
+              "coef": 0.422,
+              "se": 0.1061,
+              "irr": 1.5249,
+              "ci_low": 1.2386,
+              "ci_high": 1.8774,
+              "z": 3.9771,
+              "p_value": 6.976757634676064e-05,
+              "q_value_fdr": 0.0003139540935604229
+            },
+            {
+              "term": "is_guideline_consensus",
+              "coef": 1.0567,
+              "se": 0.4446,
+              "irr": 2.877,
+              "ci_low": 1.2037,
+              "ci_high": 6.8761,
+              "z": 2.377,
+              "p_value": 0.01745264022031354,
+              "q_value_fdr": 0.022439108854688836
+            },
+            {
+              "term": "theme_biotic_formula",
+              "coef": 0.3745,
+              "se": 0.1022,
+              "irr": 1.4542,
+              "ci_low": 1.1903,
+              "ci_high": 1.7766,
+              "z": 3.6655,
+              "p_value": 0.00024687336881733566,
+              "q_value_fdr": 0.000740620106452007
+            },
+            {
+              "term": "is_industry_funded",
+              "coef": 0.3419,
+              "se": 0.1427,
+              "irr": 1.4076,
+              "ci_low": 1.0641,
+              "ci_high": 1.862,
+              "z": 2.3953,
+              "p_value": 0.01660607523468236,
+              "q_value_fdr": 0.022439108854688836
+            },
+            {
+              "term": "international_collab",
+              "coef": 0.2226,
+              "se": 0.1114,
+              "irr": 1.2494,
+              "ci_low": 1.0042,
+              "ci_high": 1.5544,
+              "z": 1.9977,
+              "p_value": 0.045751744339439356,
+              "q_value_fdr": 0.05147071238186928
+            },
+            {
+              "term": "is_open_access",
+              "coef": 0.2885,
+              "se": 0.1056,
+              "irr": 1.3345,
+              "ci_low": 1.085,
+              "ci_high": 1.6414,
+              "z": 2.732,
+              "p_value": 0.006295975720139282,
+              "q_value_fdr": 0.011332756296250707
+            }
+          ],
+          "year_terms_count": 18
+        }
+      },
+      "scopus_only_nb2": {
+        "label": "S3_RiskA_Scopus_Only_2006_2024",
+        "y_col": "tc_scopus",
+        "group_col": "disorder_group_reg",
+        "ref_group": "Colic_Only",
+        "ref_year": 2006,
+        "model_1_total": {
+          "n": 589,
+          "effective_weight_sum": 589.0,
+          "estimator": "NB2_MLE_bfgs",
+          "converged": true,
+          "alpha": 1.20601,
+          "aic": 5022.614,
+          "llf": -2486.307,
+          "main_terms": [
+            {
+              "term": "Intercept",
+              "coef": 3.7978,
+              "se": 0.2385,
+              "irr": 44.6041,
+              "ci_low": 27.9515,
+              "ci_high": 71.1778,
+              "z": 15.9271,
+              "p_value": 4.111156062431376e-57,
+              "q_value_fdr": null
+            },
+            {
+              "term": "disorder_group_reg[Regurgitation_Only]",
+              "coef": 0.0647,
+              "se": 0.1915,
+              "irr": 1.0668,
+              "ci_low": 0.7329,
+              "ci_high": 1.5529,
+              "z": 0.3378,
+              "p_value": 0.735476626555045,
+              "q_value_fdr": 0.735476626555045
+            },
+            {
+              "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+              "coef": -1.0397,
+              "se": 0.4071,
+              "irr": 0.3536,
+              "ci_low": 0.1592,
+              "ci_high": 0.7853,
+              "z": -2.5536,
+              "p_value": 0.010661653090433286,
+              "q_value_fdr": 0.013327066363041607
+            },
+            {
+              "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+              "coef": 0.6989,
+              "se": 0.1439,
+              "irr": 2.0115,
+              "ci_low": 1.5172,
+              "ci_high": 2.6668,
+              "z": 4.8569,
+              "p_value": 1.1926181698130063e-06,
+              "q_value_fdr": 5.963090849065032e-06
+            },
+            {
+              "term": "is_review_all",
+              "coef": 0.4381,
+              "se": 0.1051,
+              "irr": 1.5497,
+              "ci_low": 1.2611,
+              "ci_high": 1.9043,
+              "z": 4.1666,
+              "p_value": 3.091539133088624e-05,
+              "q_value_fdr": 7.728847832721559e-05
+            },
+            {
+              "term": "is_guideline_consensus",
+              "coef": 1.6346,
+              "se": 0.5239,
+              "irr": 5.1275,
+              "ci_low": 1.8363,
+              "ci_high": 14.3174,
+              "z": 3.12,
+              "p_value": 0.0018085394119633973,
+              "q_value_fdr": 0.003014232353272329
+            }
+          ],
+          "year_terms_count": 18
+        },
+        "model_2_adjusted": {
+          "n": 589,
+          "effective_weight_sum": 589.0,
+          "estimator": "NB2_MLE_bfgs",
+          "converged": true,
+          "alpha": 1.11605,
+          "aic": 4982.166,
+          "llf": -2462.083,
+          "main_terms": [
+            {
+              "term": "Intercept",
+              "coef": 3.6047,
+              "se": 0.233,
+              "irr": 36.7697,
+              "ci_low": 23.29,
+              "ci_high": 58.0512,
+              "z": 15.4714,
+              "p_value": 5.407778742649804e-54,
+              "q_value_fdr": null
+            },
+            {
+              "term": "disorder_group_reg[Regurgitation_Only]",
+              "coef": -0.0031,
+              "se": 0.1863,
+              "irr": 0.9969,
+              "ci_low": 0.6919,
+              "ci_high": 1.4364,
+              "z": -0.0165,
+              "p_value": 0.9868150784963307,
+              "q_value_fdr": 0.9868150784963307
+            },
+            {
+              "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+              "coef": -1.0208,
+              "se": 0.3984,
+              "irr": 0.3603,
+              "ci_low": 0.165,
+              "ci_high": 0.7867,
+              "z": -2.562,
+              "p_value": 0.010406388902788737,
+              "q_value_fdr": 0.011707187515637329
+            },
+            {
+              "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+              "coef": 0.7091,
+              "se": 0.1431,
+              "irr": 2.0321,
+              "ci_low": 1.5351,
+              "ci_high": 2.69,
+              "z": 4.9548,
+              "p_value": 7.238914140289185e-07,
+              "q_value_fdr": 6.515022726260267e-06
+            },
+            {
+              "term": "is_review_all",
+              "coef": 0.4029,
+              "se": 0.1041,
+              "irr": 1.4962,
+              "ci_low": 1.2199,
+              "ci_high": 1.8349,
+              "z": 3.869,
+              "p_value": 0.00010930240694477198,
+              "q_value_fdr": 0.0004918608312514739
+            },
+            {
+              "term": "is_guideline_consensus",
+              "coef": 1.3733,
+              "se": 0.5104,
+              "irr": 3.9482,
+              "ci_low": 1.4519,
+              "ci_high": 10.7363,
+              "z": 2.6905,
+              "p_value": 0.007133623115774268,
+              "q_value_fdr": 0.011630775305339219
+            },
+            {
+              "term": "theme_biotic_formula",
+              "coef": 0.3203,
+              "se": 0.1028,
+              "irr": 1.3775,
+              "ci_low": 1.1261,
+              "ci_high": 1.6851,
+              "z": 3.1152,
+              "p_value": 0.0018384007175234886,
+              "q_value_fdr": 0.004136401614427849
+            },
+            {
+              "term": "is_industry_funded",
+              "coef": 0.3927,
+              "se": 0.1504,
+              "irr": 1.4809,
+              "ci_low": 1.1028,
+              "ci_high": 1.9888,
+              "z": 2.6103,
+              "p_value": 0.009046158570819392,
+              "q_value_fdr": 0.011630775305339219
+            },
+            {
+              "term": "international_collab",
+              "coef": 0.2969,
+              "se": 0.1135,
+              "irr": 1.3457,
+              "ci_low": 1.0772,
+              "ci_high": 1.681,
+              "z": 2.6153,
+              "p_value": 0.008914322978448781,
+              "q_value_fdr": 0.011630775305339219
+            },
+            {
+              "term": "is_open_access",
+              "coef": 0.3648,
+              "se": 0.1045,
+              "irr": 1.4403,
+              "ci_low": 1.1735,
+              "ci_high": 1.7677,
+              "z": 3.4907,
+              "p_value": 0.00048182268399579877,
+              "q_value_fdr": 0.0014454680519873965
+            }
+          ],
+          "year_terms_count": 18
+        }
+      },
+      "wos_only_nci_kruskal": {
+        "metric": "nci_wos_only",
+        "n": 522,
+        "kruskal_h": 24.775,
+        "kruskal_p": 5.58300360307187e-05,
+        "group_stats": [
+          {
+            "disorder_group": "Colic_Only",
+            "n": 394,
+            "median": 0.5813,
+            "q25": 0.2096,
+            "q75": 1.2784,
+            "iqr": 1.0688,
+            "mean": 0.9072,
+            "sd": 1.0081,
+            "zero_n": 26,
+            "zero_pct": 6.6
+          },
+          {
+            "disorder_group": "Regurgitation_Only",
+            "n": 39,
+            "median": 0.61,
+            "q25": 0.3009,
+            "q75": 1.108,
+            "iqr": 0.8071,
+            "mean": 0.8144,
+            "sd": 0.6564,
+            "zero_n": 1,
+            "zero_pct": 2.56
+          },
+          {
+            "disorder_group": "Dyschezia_Only",
+            "n": 5,
+            "median": 0.233,
+            "q25": 0.1146,
+            "q75": 0.4101,
+            "iqr": 0.2955,
+            "mean": 0.3023,
+            "sd": 0.2252,
+            "zero_n": 0,
+            "zero_pct": 0.0
+          },
+          {
+            "disorder_group": "FuncDiarrhea_Only",
+            "n": 5,
+            "median": 0.1185,
+            "q25": 0.1048,
+            "q75": 0.2439,
+            "iqr": 0.1391,
+            "mean": 0.1952,
+            "sd": 0.1955,
+            "zero_n": 1,
+            "zero_pct": 20.0
+          },
+          {
+            "disorder_group": "Multi_Disorder_Overlap",
+            "n": 79,
+            "median": 1.008,
+            "q25": 0.5019,
+            "q75": 1.9478,
+            "iqr": 1.4459,
+            "mean": 1.6498,
+            "sd": 1.7564,
+            "zero_n": 2,
+            "zero_pct": 2.53
+          }
+        ],
+        "dunn_pairwise_fdr": [
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Regurgitation_Only",
+            "q_value_dunn_fdr": 0.6453451954889831
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Dyschezia_Only",
+            "q_value_dunn_fdr": 0.17252306832407224
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.056427683732487646
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.0004462502589719268
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "Dyschezia_Only",
+            "q_value_dunn_fdr": 0.15961999387799083
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.056427683732487646
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.056427683732487646
+          },
+          {
+            "group_1": "Dyschezia_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.6453451954889831
+          },
+          {
+            "group_1": "Dyschezia_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.03708692100035747
+          },
+          {
+            "group_1": "FuncDiarrhea_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.007624028055412723
+          }
+        ]
+      },
+      "scopus_only_nci_kruskal": {
+        "metric": "nci_scopus_only",
+        "n": 589,
+        "kruskal_h": 34.8731,
+        "kruskal_p": 4.932717987301813e-07,
+        "group_stats": [
+          {
+            "disorder_group": "Colic_Only",
+            "n": 459,
+            "median": 0.548,
+            "q25": 0.1812,
+            "q75": 1.2339,
+            "iqr": 1.0528,
+            "mean": 0.8844,
+            "sd": 1.046,
+            "zero_n": 36,
+            "zero_pct": 7.84
+          },
+          {
+            "disorder_group": "Regurgitation_Only",
+            "n": 40,
+            "median": 0.8047,
+            "q25": 0.3155,
+            "q75": 1.1676,
+            "iqr": 0.8521,
+            "mean": 0.9213,
+            "sd": 0.7748,
+            "zero_n": 1,
+            "zero_pct": 2.5
+          },
+          {
+            "disorder_group": "Dyschezia_Only",
+            "n": 4,
+            "median": 0.3565,
+            "q25": 0.3075,
+            "q75": 0.5062,
+            "iqr": 0.1987,
+            "mean": 0.4572,
+            "sd": 0.3157,
+            "zero_n": 0,
+            "zero_pct": 0.0
+          },
+          {
+            "disorder_group": "FuncDiarrhea_Only",
+            "n": 5,
+            "median": 0.1552,
+            "q25": 0.1369,
+            "q75": 0.2128,
+            "iqr": 0.0759,
+            "mean": 0.1861,
+            "sd": 0.1551,
+            "zero_n": 1,
+            "zero_pct": 20.0
+          },
+          {
+            "disorder_group": "Multi_Disorder_Overlap",
+            "n": 81,
+            "median": 1.1312,
+            "q25": 0.5335,
+            "q75": 2.0054,
+            "iqr": 1.4719,
+            "mean": 1.7712,
+            "sd": 1.8761,
+            "zero_n": 1,
+            "zero_pct": 1.23
+          }
+        ],
+        "dunn_pairwise_fdr": [
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Regurgitation_Only",
+            "q_value_dunn_fdr": 0.2514260845216516
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Dyschezia_Only",
+            "q_value_dunn_fdr": 0.6340026498159157
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.09741307415381854
+          },
+          {
+            "group_1": "Colic_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 7.416547101630102e-07
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "Dyschezia_Only",
+            "q_value_dunn_fdr": 0.42015873013804655
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.06448290884125679
+          },
+          {
+            "group_1": "Regurgitation_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.06929781340576978
+          },
+          {
+            "group_1": "Dyschezia_Only",
+            "group_2": "FuncDiarrhea_Only",
+            "q_value_dunn_fdr": 0.4182863909995808
+          },
+          {
+            "group_1": "Dyschezia_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.13853752818658982
+          },
+          {
+            "group_1": "FuncDiarrhea_Only",
+            "group_2": "Multi_Disorder_Overlap",
+            "q_value_dunn_fdr": 0.004332426980422941
+          }
+        ]
+      }
+    },
+    "s4_fractional_weighting": {
+      "fractional_weight_sum_full": 728.0,
+      "fractional_weight_sum_mature": 632.0,
+      "fractional_descriptive": [
+        {
+          "disorder": "Colic",
+          "fractional_n": 619.58,
+          "fractional_share_pct": 85.11,
+          "fractional_primary_original": 448.42,
+          "fractional_all_reviews": 167.83,
+          "fractional_rct": 115.5,
+          "fractional_ror": 0.374,
+          "fractional_review_to_rct": 1.453
+        },
+        {
+          "disorder": "Regurgitation",
+          "fractional_n": 81.58,
+          "fractional_share_pct": 11.21,
+          "fractional_primary_original": 54.42,
+          "fractional_all_reviews": 24.83,
+          "fractional_rct": 19.0,
+          "fractional_ror": 0.456,
+          "fractional_review_to_rct": 1.307
+        },
+        {
+          "disorder": "Dyschezia",
+          "fractional_n": 17.75,
+          "fractional_share_pct": 2.44,
+          "fractional_primary_original": 13.58,
+          "fractional_all_reviews": 3.83,
+          "fractional_rct": 0.5,
+          "fractional_ror": 0.282,
+          "fractional_review_to_rct": 7.667
+        },
+        {
+          "disorder": "FuncDiarrhea",
+          "fractional_n": 9.08,
+          "fractional_share_pct": 1.25,
+          "fractional_primary_original": 5.58,
+          "fractional_all_reviews": 3.5,
+          "fractional_rct": 1.0,
+          "fractional_ror": 0.627,
+          "fractional_review_to_rct": 3.5
+        }
+      ],
+      "fractional_nb2_clustered": {
+        "label": "S4_Fractional_Weighted_2006_2024",
+        "y_col": "primary_citations",
+        "group_col": "fractional_disorder",
+        "ref_group": "Colic",
+        "ref_year": 2006,
+        "model_1_total": {
+          "n": 716,
+          "effective_weight_sum": 632.0,
+          "estimator": "NB2_GLM_Weighted_ClusterSandwich",
+          "converged": true,
+          "alpha": 1.29319,
+          "aic": 4987.905,
+          "llf": -2467.952,
+          "main_terms": [
+            {
+              "term": "Intercept",
+              "coef": 3.8534,
+              "se": 0.2391,
+              "irr": 47.1544,
+              "ci_low": 29.514,
+              "ci_high": 75.3382,
+              "z": 16.1187,
+              "p_value": 1.8858092845673986e-58,
+              "q_value_fdr": null
+            },
+            {
+              "term": "fractional_disorder[Regurgitation]",
+              "coef": 0.2681,
+              "se": 0.1323,
+              "irr": 1.3075,
+              "ci_low": 1.0088,
+              "ci_high": 1.6945,
+              "z": 2.0264,
+              "p_value": 0.04272252216474297,
+              "q_value_fdr": 0.05981153103064015
+            },
+            {
+              "term": "fractional_disorder[Dyschezia]",
+              "coef": 0.2582,
+              "se": 0.26,
+              "irr": 1.2946,
+              "ci_low": 0.7778,
+              "ci_high": 2.1547,
+              "z": 0.9931,
+              "p_value": 0.32065526228462626,
+              "q_value_fdr": 0.37409780599873066
+            },
+            {
+              "term": "fractional_disorder[FuncDiarrhea]",
+              "coef": -0.196,
+              "se": 0.3315,
+              "irr": 0.822,
+              "ci_low": 0.4293,
+              "ci_high": 1.574,
+              "z": -0.5914,
+              "p_value": 0.5542207141805782,
+              "q_value_fdr": 0.5542207141805782
+            },
+            {
+              "term": "source_origin[scopus_only]",
+              "coef": -0.9811,
+              "se": 0.1405,
+              "irr": 0.3749,
+              "ci_low": 0.2846,
+              "ci_high": 0.4937,
+              "z": -6.9821,
+              "p_value": 2.9073746804833825e-12,
+              "q_value_fdr": 1.017581138169184e-11
+            },
+            {
+              "term": "source_origin[wos_only]",
+              "coef": -1.6936,
+              "se": 0.2047,
+              "irr": 0.1839,
+              "ci_low": 0.1231,
+              "ci_high": 0.2746,
+              "z": -8.2737,
+              "p_value": 1.2981496238754354e-16,
+              "q_value_fdr": 9.087047367128049e-16
+            },
+            {
+              "term": "is_review_all",
+              "coef": 0.623,
+              "se": 0.108,
+              "irr": 1.8646,
+              "ci_low": 1.5088,
+              "ci_high": 2.3042,
+              "z": 5.7682,
+              "p_value": 8.012578919905582e-09,
+              "q_value_fdr": 1.8696017479779694e-08
+            },
+            {
+              "term": "is_guideline_consensus",
+              "coef": 1.44,
+              "se": 0.3975,
+              "irr": 4.2208,
+              "ci_low": 1.9366,
+              "ci_high": 9.1992,
+              "z": 3.6228,
+              "p_value": 0.00029147196764192624,
+              "q_value_fdr": 0.000510075943373371
+            }
+          ],
+          "year_terms_count": 18
+        },
+        "model_2_adjusted": {
+          "n": 716,
+          "effective_weight_sum": 632.0,
+          "estimator": "NB2_GLM_Weighted_ClusterSandwich",
+          "converged": true,
+          "alpha": 1.20026,
+          "aic": 4944.488,
+          "llf": -2442.244,
+          "main_terms": [
+            {
+              "term": "Intercept",
+              "coef": 3.6783,
+              "se": 0.2702,
+              "irr": 39.5795,
+              "ci_low": 23.3046,
+              "ci_high": 67.22,
+              "z": 13.6113,
+              "p_value": 3.4301609265937976e-42,
+              "q_value_fdr": null
+            },
+            {
+              "term": "fractional_disorder[Regurgitation]",
+              "coef": 0.2672,
+              "se": 0.1589,
+              "irr": 1.3062,
+              "ci_low": 0.9566,
+              "ci_high": 1.7836,
+              "z": 1.681,
+              "p_value": 0.09276384190311755,
+              "q_value_fdr": 0.12755028261678664
+            },
+            {
+              "term": "fractional_disorder[Dyschezia]",
+              "coef": 0.321,
+              "se": 0.244,
+              "irr": 1.3785,
+              "ci_low": 0.8544,
+              "ci_high": 2.2239,
+              "z": 1.3153,
+              "p_value": 0.18841891213729278,
+              "q_value_fdr": 0.21284796029516037
+            },
+            {
+              "term": "fractional_disorder[FuncDiarrhea]",
+              "coef": -0.1111,
+              "se": 0.3262,
+              "irr": 0.8948,
+              "ci_low": 0.4722,
+              "ci_high": 1.6958,
+              "z": -0.3407,
+              "p_value": 0.7333331562939196,
+              "q_value_fdr": 0.7333331562939196
+            },
+            {
+              "term": "source_origin[scopus_only]",
+              "coef": -0.911,
+              "se": 0.1447,
+              "irr": 0.4021,
+              "ci_low": 0.3028,
+              "ci_high": 0.534,
+              "z": -6.2952,
+              "p_value": 3.0706824692515156e-10,
+              "q_value_fdr": 1.6888753580883336e-09
+            },
+            {
+              "term": "source_origin[wos_only]",
+              "coef": -1.604,
+              "se": 0.179,
+              "irr": 0.2011,
+              "ci_low": 0.1416,
+              "ci_high": 0.2856,
+              "z": -8.9629,
+              "p_value": 3.1629507889597337e-19,
+              "q_value_fdr": 3.479245867855707e-18
+            },
+            {
+              "term": "is_review_all",
+              "coef": 0.4911,
+              "se": 0.1054,
+              "irr": 1.634,
+              "ci_low": 1.3291,
+              "ci_high": 2.0089,
+              "z": 4.6598,
+              "p_value": 3.1650637524252446e-06,
+              "q_value_fdr": 1.1605233758892564e-05
+            },
+            {
+              "term": "is_guideline_consensus",
+              "coef": 1.0951,
+              "se": 0.431,
+              "irr": 2.9893,
+              "ci_low": 1.2845,
+              "ci_high": 6.9567,
+              "z": 2.541,
+              "p_value": 0.011052987882278428,
+              "q_value_fdr": 0.0173689809578661
+            },
+            {
+              "term": "theme_biotic_formula",
+              "coef": 0.3702,
+              "se": 0.1099,
+              "irr": 1.448,
+              "ci_low": 1.1675,
+              "ci_high": 1.7959,
+              "z": 3.3695,
+              "p_value": 0.0007530825371404243,
+              "q_value_fdr": 0.0016567815817089336
+            },
+            {
+              "term": "is_industry_funded",
+              "coef": 0.2095,
+              "se": 0.1611,
+              "irr": 1.233,
+              "ci_low": 0.8992,
+              "ci_high": 1.6909,
+              "z": 1.3003,
+              "p_value": 0.19349814572287305,
+              "q_value_fdr": 0.21284796029516037
+            },
+            {
+              "term": "international_collab",
+              "coef": 0.4077,
+              "se": 0.1159,
+              "irr": 1.5034,
+              "ci_low": 1.1979,
+              "ci_high": 1.8867,
+              "z": 3.5183,
+              "p_value": 0.0004343374314073129,
+              "q_value_fdr": 0.0011944279363701104
+            },
+            {
+              "term": "is_open_access",
+              "coef": 0.3641,
+              "se": 0.1107,
+              "irr": 1.4392,
+              "ci_low": 1.1585,
+              "ci_high": 1.7879,
+              "z": 3.2894,
+              "p_value": 0.0010041571230963778,
+              "q_value_fdr": 0.0018409547256766927
+            }
+          ],
+          "year_terms_count": 18
+        }
+      }
+    },
+    "s5_coi_2017_2024": {
+      "label": "S5_CoI_Window_2017_2024",
+      "y_col": "primary_citations",
+      "group_col": "disorder_group_reg",
+      "ref_group": "Colic_Only",
+      "ref_year": 2017,
+      "model_1_total": {
+        "n": 346,
+        "effective_weight_sum": 346.0,
+        "estimator": "NB2_MLE_bfgs",
+        "converged": true,
+        "alpha": 0.97023,
+        "aic": 2433.299,
+        "llf": -1200.65,
+        "main_terms": [
+          {
+            "term": "Intercept",
+            "coef": 3.2964,
+            "se": 0.1691,
+            "irr": 27.0156,
+            "ci_low": 19.3949,
+            "ci_high": 37.6306,
+            "z": 19.4955,
+            "p_value": 1.1987240363862034e-84,
+            "q_value_fdr": null
+          },
+          {
+            "term": "disorder_group_reg[Regurgitation_Only]",
+            "coef": 0.1073,
+            "se": 0.2827,
+            "irr": 1.1132,
+            "ci_low": 0.6396,
+            "ci_high": 1.9376,
+            "z": 0.3794,
+            "p_value": 0.7043640607685525,
+            "q_value_fdr": 0.7439784967434092
+          },
+          {
+            "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+            "coef": -1.1118,
+            "se": 0.5043,
+            "irr": 0.329,
+            "ci_low": 0.1224,
+            "ci_high": 0.884,
+            "z": -2.2044,
+            "p_value": 0.027496850212881823,
+            "q_value_fdr": 0.03849559029803455
+          },
+          {
+            "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+            "coef": 0.5247,
+            "se": 0.1541,
+            "irr": 1.6899,
+            "ci_low": 1.2494,
+            "ci_high": 2.2856,
+            "z": 3.4053,
+            "p_value": 0.0006607977077892923,
+            "q_value_fdr": 0.0011563959886312617
+          },
+          {
+            "term": "source_origin[scopus_only]",
+            "coef": -0.8322,
+            "se": 0.1793,
+            "irr": 0.4351,
+            "ci_low": 0.3062,
+            "ci_high": 0.6182,
+            "z": -4.6426,
+            "p_value": 3.439836826061004e-06,
+            "q_value_fdr": 8.026285927475677e-06
+          },
+          {
+            "term": "source_origin[wos_only]",
+            "coef": -1.4516,
+            "se": 0.2466,
+            "irr": 0.2342,
+            "ci_low": 0.1444,
+            "ci_high": 0.3797,
+            "z": -5.8859,
+            "p_value": 3.9579519965074335e-09,
+            "q_value_fdr": 1.3852831987776019e-08
+          },
+          {
+            "term": "is_review_all",
+            "coef": 0.775,
+            "se": 0.1287,
+            "irr": 2.1705,
+            "ci_low": 1.6865,
+            "ci_high": 2.7936,
+            "z": 6.0193,
+            "p_value": 1.7513687870326857e-09,
+            "q_value_fdr": 1.22595815092288e-08
+          },
+          {
+            "term": "is_guideline_consensus",
+            "coef": 0.2539,
+            "se": 0.7774,
+            "irr": 1.289,
+            "ci_low": 0.2809,
+            "ci_high": 5.9154,
+            "z": 0.3266,
+            "p_value": 0.7439784967434092,
+            "q_value_fdr": 0.7439784967434092
+          }
+        ],
+        "year_terms_count": 7
+      },
+      "model_2_adjusted": {
+        "n": 346,
+        "effective_weight_sum": 346.0,
+        "estimator": "NB2_MLE_bfgs",
+        "converged": true,
+        "alpha": 0.9095,
+        "aic": 2421.921,
+        "llf": -1189.96,
+        "main_terms": [
+          {
+            "term": "Intercept",
+            "coef": 2.8484,
+            "se": 0.1905,
+            "irr": 17.2609,
+            "ci_low": 11.8833,
+            "ci_high": 25.072,
+            "z": 14.955,
+            "p_value": 1.44379575626693e-50,
+            "q_value_fdr": null
+          },
+          {
+            "term": "disorder_group_reg[Regurgitation_Only]",
+            "coef": -0.0082,
+            "se": 0.2803,
+            "irr": 0.9918,
+            "ci_low": 0.5725,
+            "ci_high": 1.7182,
+            "z": -0.0293,
+            "p_value": 0.9766517939294611,
+            "q_value_fdr": 0.9766517939294611
+          },
+          {
+            "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+            "coef": -1.0851,
+            "se": 0.5039,
+            "irr": 0.3379,
+            "ci_low": 0.1258,
+            "ci_high": 0.907,
+            "z": -2.1536,
+            "p_value": 0.03127290886395957,
+            "q_value_fdr": 0.05361070090964498
+          },
+          {
+            "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+            "coef": 0.5191,
+            "se": 0.1571,
+            "irr": 1.6806,
+            "ci_low": 1.2352,
+            "ci_high": 2.2865,
+            "z": 3.3048,
+            "p_value": 0.0009504549433210255,
+            "q_value_fdr": 0.0028513648299630765
+          },
+          {
+            "term": "source_origin[scopus_only]",
+            "coef": -0.7852,
+            "se": 0.1771,
+            "irr": 0.456,
+            "ci_low": 0.3223,
+            "ci_high": 0.6453,
+            "z": -4.4332,
+            "p_value": 9.283208558756478e-06,
+            "q_value_fdr": 3.713283423502591e-05
+          },
+          {
+            "term": "source_origin[wos_only]",
+            "coef": -1.4219,
+            "se": 0.2454,
+            "irr": 0.2413,
+            "ci_low": 0.1491,
+            "ci_high": 0.3903,
+            "z": -5.7931,
+            "p_value": 6.910157357263339e-09,
+            "q_value_fdr": 8.292188828716007e-08
+          },
+          {
+            "term": "is_review_all",
+            "coef": 0.7055,
+            "se": 0.1304,
+            "irr": 2.0248,
+            "ci_low": 1.5681,
+            "ci_high": 2.6146,
+            "z": 5.4088,
+            "p_value": 6.343364017425195e-08,
+            "q_value_fdr": 3.8060184104551173e-07
+          },
+          {
+            "term": "is_guideline_consensus",
+            "coef": -0.1903,
+            "se": 0.767,
+            "irr": 0.8267,
+            "ci_low": 0.1838,
+            "ci_high": 3.7173,
+            "z": -0.2482,
+            "p_value": 0.8040137360730317,
+            "q_value_fdr": 0.964816483287638
+          },
+          {
+            "term": "theme_biotic_formula",
+            "coef": 0.2844,
+            "se": 0.124,
+            "irr": 1.329,
+            "ci_low": 1.0423,
+            "ci_high": 1.6945,
+            "z": 2.2942,
+            "p_value": 0.021780992786801134,
+            "q_value_fdr": 0.04356198557360227
+          },
+          {
+            "term": "is_industry_funded",
+            "coef": 0.0578,
+            "se": 0.1872,
+            "irr": 1.0595,
+            "ci_low": 0.7341,
+            "ci_high": 1.5292,
+            "z": 0.3089,
+            "p_value": 0.7573731890088864,
+            "q_value_fdr": 0.964816483287638
+          },
+          {
+            "term": "international_collab",
+            "coef": 0.2741,
+            "se": 0.1412,
+            "irr": 1.3153,
+            "ci_low": 0.9974,
+            "ci_high": 1.7347,
+            "z": 1.9413,
+            "p_value": 0.05222112858532201,
+            "q_value_fdr": 0.07833169287798303
+          },
+          {
+            "term": "is_open_access",
+            "coef": 0.409,
+            "se": 0.1333,
+            "irr": 1.5053,
+            "ci_low": 1.1592,
+            "ci_high": 1.9548,
+            "z": 3.0683,
+            "p_value": 0.0021528852130164172,
+            "q_value_fdr": 0.005166924511239401
+          },
+          {
+            "term": "has_industry_coi",
+            "coef": -0.0274,
+            "se": 0.1955,
+            "irr": 0.973,
+            "ci_low": 0.6633,
+            "ci_high": 1.4273,
+            "z": -0.1401,
+            "p_value": 0.8886170851562131,
+            "q_value_fdr": 0.9694004565340507
+          }
+        ],
+        "year_terms_count": 7
+      }
+    },
+    "s6_funding_3level_2009_2024": {
+      "label": "S6_Funding3Level_2009_2024",
+      "y_col": "primary_citations",
+      "group_col": "disorder_group_reg",
+      "ref_group": "Colic_Only",
+      "ref_year": 2009,
+      "model_1_total": {
+        "n": 575,
+        "effective_weight_sum": 575.0,
+        "estimator": "NB2_MLE_bfgs",
+        "converged": true,
+        "alpha": 1.08833,
+        "aic": 4460.442,
+        "llf": -2206.221,
+        "main_terms": [
+          {
+            "term": "Intercept",
+            "coef": 3.7529,
+            "se": 0.2424,
+            "irr": 42.6457,
+            "ci_low": 26.5172,
+            "ci_high": 68.584,
+            "z": 15.4812,
+            "p_value": 4.649361176182358e-54,
+            "q_value_fdr": null
+          },
+          {
+            "term": "disorder_group_reg[Regurgitation_Only]",
+            "coef": 0.0118,
+            "se": 0.201,
+            "irr": 1.0119,
+            "ci_low": 0.6824,
+            "ci_high": 1.5003,
+            "z": 0.0588,
+            "p_value": 0.9531372263852509,
+            "q_value_fdr": 0.9531372263852509
+          },
+          {
+            "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+            "coef": -1.1123,
+            "se": 0.3845,
+            "irr": 0.3288,
+            "ci_low": 0.1547,
+            "ci_high": 0.6986,
+            "z": -2.8927,
+            "p_value": 0.003818965412265024,
+            "q_value_fdr": 0.005346551577171033
+          },
+          {
+            "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+            "coef": 0.5383,
+            "se": 0.1364,
+            "irr": 1.7132,
+            "ci_low": 1.3113,
+            "ci_high": 2.2381,
+            "z": 3.9474,
+            "p_value": 7.900826544762373e-05,
+            "q_value_fdr": 0.00013826446453334154
+          },
+          {
+            "term": "source_origin[scopus_only]",
+            "coef": -0.9408,
+            "se": 0.1372,
+            "irr": 0.3903,
+            "ci_low": 0.2983,
+            "ci_high": 0.5108,
+            "z": -6.8551,
+            "p_value": 7.126223548277489e-12,
+            "q_value_fdr": 2.4941782418971214e-11
+          },
+          {
+            "term": "source_origin[wos_only]",
+            "coef": -1.4794,
+            "se": 0.207,
+            "irr": 0.2278,
+            "ci_low": 0.1518,
+            "ci_high": 0.3418,
+            "z": -7.1464,
+            "p_value": 8.908020781953821e-13,
+            "q_value_fdr": 6.2356145473676755e-12
+          },
+          {
+            "term": "is_review_all",
+            "coef": 0.6365,
+            "se": 0.1049,
+            "irr": 1.8898,
+            "ci_low": 1.5386,
+            "ci_high": 2.3212,
+            "z": 6.0671,
+            "p_value": 1.3026934889639716e-09,
+            "q_value_fdr": 3.039618140915934e-09
+          },
+          {
+            "term": "is_guideline_consensus",
+            "coef": 0.8846,
+            "se": 0.505,
+            "irr": 2.4219,
+            "ci_low": 0.9001,
+            "ci_high": 6.5167,
+            "z": 1.7516,
+            "p_value": 0.07985105439241781,
+            "q_value_fdr": 0.09315956345782078
+          }
+        ],
+        "year_terms_count": 15
+      },
+      "model_2_adjusted": {
+        "n": 575,
+        "effective_weight_sum": 575.0,
+        "estimator": "NB2_MLE_bfgs",
+        "converged": true,
+        "alpha": 0.97233,
+        "aic": 4405.031,
+        "llf": -2173.515,
+        "main_terms": [
+          {
+            "term": "Intercept",
+            "coef": 3.8233,
+            "se": 0.2413,
+            "irr": 45.7539,
+            "ci_low": 28.5099,
+            "ci_high": 73.4279,
+            "z": 15.8416,
+            "p_value": 1.6070032064411736e-56,
+            "q_value_fdr": null
+          },
+          {
+            "term": "disorder_group_reg[Regurgitation_Only]",
+            "coef": -0.0172,
+            "se": 0.1941,
+            "irr": 0.983,
+            "ci_low": 0.6719,
+            "ci_high": 1.4381,
+            "z": -0.0885,
+            "p_value": 0.9295087695596618,
+            "q_value_fdr": 0.9295087695596618
+          },
+          {
+            "term": "disorder_group_reg[Other_Rare_Early_DGBI_Single]",
+            "coef": -0.9293,
+            "se": 0.3788,
+            "irr": 0.3948,
+            "ci_low": 0.1879,
+            "ci_high": 0.8295,
+            "z": -2.4534,
+            "p_value": 0.014151545995548735,
+            "q_value_fdr": 0.01886872799406498
+          },
+          {
+            "term": "disorder_group_reg[Multi_Disorder_Overlap]",
+            "coef": 0.579,
+            "se": 0.1344,
+            "irr": 1.7842,
+            "ci_low": 1.371,
+            "ci_high": 2.3221,
+            "z": 4.3069,
+            "p_value": 1.6556224586421165e-05,
+            "q_value_fdr": 4.9668673759263495e-05
+          },
+          {
+            "term": "source_origin[scopus_only]",
+            "coef": -0.7847,
+            "se": 0.1341,
+            "irr": 0.4562,
+            "ci_low": 0.3508,
+            "ci_high": 0.5933,
+            "z": -5.8535,
+            "p_value": 4.813595867587869e-09,
+            "q_value_fdr": 2.8881575205527218e-08
+          },
+          {
+            "term": "source_origin[wos_only]",
+            "coef": -1.3673,
+            "se": 0.2013,
+            "irr": 0.2548,
+            "ci_low": 0.1717,
+            "ci_high": 0.378,
+            "z": -6.7921,
+            "p_value": 1.104935412076579e-11,
+            "q_value_fdr": 1.3259224944918948e-10
+          },
+          {
+            "term": "funding_3level[Industry_or_Mixed]",
+            "coef": 0.0469,
+            "se": 0.154,
+            "irr": 1.0481,
+            "ci_low": 0.7751,
+            "ci_high": 1.4172,
+            "z": 0.3049,
+            "p_value": 0.7604698413441512,
+            "q_value_fdr": 0.8296034632845286
+          },
+          {
+            "term": "funding_3level[Unreported_or_Missing]",
+            "coef": -0.3927,
+            "se": 0.1055,
+            "irr": 0.6752,
+            "ci_low": 0.5491,
+            "ci_high": 0.8304,
+            "z": -3.7218,
+            "p_value": 0.00019784143247086655,
+            "q_value_fdr": 0.0004748194379300797
+          },
+          {
+            "term": "is_review_all",
+            "coef": 0.5814,
+            "se": 0.1039,
+            "irr": 1.7886,
+            "ci_low": 1.459,
+            "ci_high": 2.1926,
+            "z": 5.5946,
+            "p_value": 2.2113251712819056e-08,
+            "q_value_fdr": 8.845300685127622e-08
+          },
+          {
+            "term": "is_guideline_consensus",
+            "coef": 0.6984,
+            "se": 0.488,
+            "irr": 2.0106,
+            "ci_low": 0.7726,
+            "ci_high": 5.2324,
+            "z": 1.4313,
+            "p_value": 0.15235029970196629,
+            "q_value_fdr": 0.18282035964235954
+          },
+          {
+            "term": "theme_biotic_formula",
+            "coef": 0.3607,
+            "se": 0.1002,
+            "irr": 1.4344,
+            "ci_low": 1.1785,
+            "ci_high": 1.7458,
+            "z": 3.5987,
+            "p_value": 0.0003198353040409289,
+            "q_value_fdr": 0.0006396706080818578
+          },
+          {
+            "term": "international_collab",
+            "coef": 0.2975,
+            "se": 0.1096,
+            "irr": 1.3465,
+            "ci_low": 1.0862,
+            "ci_high": 1.6693,
+            "z": 2.7138,
+            "p_value": 0.006650795015283253,
+            "q_value_fdr": 0.00997619252292488
+          },
+          {
+            "term": "is_open_access",
+            "coef": 0.3299,
+            "se": 0.0999,
+            "irr": 1.3908,
+            "ci_low": 1.1435,
+            "ci_high": 1.6915,
+            "z": 3.3026,
+            "p_value": 0.0009580498585145377,
+            "q_value_fdr": 0.0016423711860249217
+          }
+        ],
+        "year_terms_count": 15
+      }
+    }
+  },
+  "table_5_top_cited_nci": {
+    "panel_a_guideline_consensus": [
+      {
+        "rank": 1,
+        "master_id": "REC_00397",
+        "first_author": "Benninga, Marc A.",
+        "pub_year": 2016,
+        "title": "Childhood Functional Gastrointestinal Disorders: Neonate/Toddler",
+        "journal": "Gastroenterology",
+        "doi": "10.1053/j.gastro.2016.02.016",
+        "pmid": "27144631",
+        "disorder_group": "Multi_Disorder_Overlap",
+        "evidence_tier": "Guideline_Consensus",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 303,
+        "nci": 7.6538
+      },
+      {
+        "rank": 2,
+        "master_id": "REC_00004",
+        "first_author": "Hyman, Paul E.",
+        "pub_year": 2006,
+        "title": "Childhood functional gastrointestinal disorders: Neonate/toddler",
+        "journal": "Gastroenterology",
+        "doi": "10.1053/j.gastro.2005.11.065",
+        "pmid": "16678565",
+        "disorder_group": "Multi_Disorder_Overlap",
+        "evidence_tier": "Guideline_Consensus",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 533,
+        "nci": 6.9825
+      },
+      {
+        "rank": 3,
+        "master_id": "REC_00023",
+        "first_author": "Haiden, Nadja",
+        "pub_year": 2024,
+        "title": "Infant formulas for the treatment of functional gastrointestinal disorders: A position paper of the ESPGHAN Nutrition Committee",
+        "journal": "Journal of Pediatric Gastroenterology and Nutrition",
+        "doi": "10.1002/jpn3.12240",
+        "pmid": "38766683",
+        "disorder_group": "Multi_Disorder_Overlap",
+        "evidence_tier": "Guideline_Consensus",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 12,
+        "nci": 3.8351
+      },
+      {
+        "rank": 4,
+        "master_id": "REC_00113",
+        "first_author": "Vandenplas, Yvan",
+        "pub_year": 2016,
+        "title": "Middle East Consensus Statement on the Diagnosis and Management of Functional Gastrointestinal Disorders in <12 Months Old Infants",
+        "journal": "Pediatric Gastroenterology, Hepatology and Nutrition",
+        "doi": "10.5223/pghn.2016.19.3.153",
+        "pmid": "27738596",
+        "disorder_group": "Multi_Disorder_Overlap",
+        "evidence_tier": "Guideline_Consensus",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 14,
+        "nci": 0.5326
+      },
+      {
+        "rank": 5,
+        "master_id": "REC_00487",
+        "first_author": "Francavilla, Ruggiero",
+        "pub_year": 2016,
+        "title": "Indications and Recommendations by Societies and Institutions fore the Use of Probiotics and Prebiotics in Paediatric Functional Intestinal Disorders",
+        "journal": "Journal of Pediatric Gastroenterology and Nutrition",
+        "doi": "10.1097/mpg.0000000000001220",
+        "pmid": "27380598",
+        "disorder_group": "Colic_Only",
+        "evidence_tier": "Guideline_Consensus",
+        "source_origin": "wos_only",
+        "citation_source": "wos",
+        "primary_citations": 11,
+        "nci": 0.2779
+      },
+      {
+        "rank": 6,
+        "master_id": "REC_00048",
+        "first_author": "Indrio, Flavia",
+        "pub_year": 2021,
+        "title": "Management of the Most Common Functional Gastrointestinal Disorders in Infancy: The Middle East Expert Consensus",
+        "journal": "Pediatric Gastroenterology, Hepatology and Nutrition",
+        "doi": "10.5223/pghn.2021.24.4.325",
+        "pmid": "34316467",
+        "disorder_group": "Multi_Disorder_Overlap",
+        "evidence_tier": "Guideline_Consensus",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 3,
+        "nci": 0.1493
+      }
+    ],
+    "panel_b_primary_and_sr_meta_top20": [
+      {
+        "rank": 1,
+        "master_id": "REC_00256",
+        "first_author": "Robin, Samantha G.",
+        "pub_year": 2018,
+        "title": "Prevalence of Pediatric Functional Gastrointestinal Disorders Utilizing the Rome IV Criteria",
+        "journal": "Journal of Pediatrics",
+        "doi": "10.1016/j.jpeds.2017.12.012",
+        "pmid": "29398057",
+        "disorder_group": "Multi_Disorder_Overlap",
+        "evidence_tier": "Prospective_Cohort_CrossSectional",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 281,
+        "nci": 7.5384
+      },
+      {
+        "rank": 2,
+        "master_id": "REC_00224",
+        "first_author": "Savino, Francesco",
+        "pub_year": 2007,
+        "title": "Lactobacillus reuteri (American type culture collection strain 55730) versus simethicone in the treatment of infantile colic:: A prospective randomized study",
+        "journal": "Pediatrics",
+        "doi": "10.1542/peds.2006-1222",
+        "pmid": "17200238",
+        "disorder_group": "Colic_Only",
+        "evidence_tier": "RCT_Clinical_Trial",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 221,
+        "nci": 6.3473
+      },
+      {
+        "rank": 3,
+        "master_id": "REC_00190",
+        "first_author": "Savino, Francesco",
+        "pub_year": 2010,
+        "title": "Lactobacillus reuteri DSM 17938 in Infantile Colic: A Randomized, Double-Blind, Placebo-Controlled Trial",
+        "journal": "Pediatrics",
+        "doi": "10.1542/peds.2010-0433",
+        "pmid": "20713478",
+        "disorder_group": "Colic_Only",
+        "evidence_tier": "RCT_Clinical_Trial",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 262,
+        "nci": 5.4791
+      },
+      {
+        "rank": 4,
+        "master_id": "REC_00530",
+        "first_author": "Kalmbach, David A.",
+        "pub_year": 2022,
+        "title": "Mother-to-Infant Bonding is Associated with Maternal Insomnia, Snoring, Cognitive Arousal, and Infant Sleep Problems and Colic",
+        "journal": "Behavioral Sleep Medicine",
+        "doi": "10.1080/15402002.2021.1926249",
+        "pmid": "34047659",
+        "disorder_group": "Colic_Only",
+        "evidence_tier": "Retrospective_Other_Primary",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 39,
+        "nci": 5.3309
+      },
+      {
+        "rank": 5,
+        "master_id": "REC_00361",
+        "first_author": "Nocerino, Rita",
+        "pub_year": 2020,
+        "title": "The therapeutic efficacy of Bifidobacterium animalis subsp. lactis BB-12(R) in infant colic: A randomised, double blind, placebo-controlled trial",
+        "journal": "Alimentary Pharmacology and Therapeutics",
+        "doi": "10.1111/apt.15561",
+        "pmid": "31797399",
+        "disorder_group": "Colic_Only",
+        "evidence_tier": "RCT_Clinical_Trial",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 92,
+        "nci": 5.2697
+      },
+      {
+        "rank": 6,
+        "master_id": "REC_00020",
+        "first_author": "Huang, Ying",
+        "pub_year": 2021,
+        "title": "Prevalence of functional gastrointestinal disorders in infants and young children in China",
+        "journal": "BMC Pediatrics",
+        "doi": "10.1186/s12887-021-02610-6",
+        "pmid": "33731059",
+        "disorder_group": "Multi_Disorder_Overlap",
+        "evidence_tier": "Prospective_Cohort_CrossSectional",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 50,
+        "nci": 4.8883
+      },
+      {
+        "rank": 7,
+        "master_id": "REC_00556",
+        "first_author": "Liu, Yuying",
+        "pub_year": 2018,
+        "title": "Probiotics in Disease Prevention and Treatment",
+        "journal": "Journal of Clinical Pharmacology",
+        "doi": "10.1002/jcph.1121",
+        "pmid": "30248200",
+        "disorder_group": "Colic_Only",
+        "evidence_tier": "Retrospective_Other_Primary",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 182,
+        "nci": 4.8825
+      },
+      {
+        "rank": 8,
+        "master_id": "REC_00620",
+        "first_author": "Indrio, Flavia",
+        "pub_year": 2014,
+        "title": "Prophylactic Use of a Probiotic in the Prevention of Colic, Regurgitation, and Functional Constipation A Randomized Clinical Trial",
+        "journal": "JAMA Pediatrics",
+        "doi": "10.1001/jamapediatrics.2013.4367",
+        "pmid": "24424513",
+        "disorder_group": "Multi_Disorder_Overlap",
+        "evidence_tier": "RCT_Clinical_Trial",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 167,
+        "nci": 4.8506
+      },
+      {
+        "rank": 9,
+        "master_id": "REC_00837",
+        "first_author": "de Weerth, Carolina",
+        "pub_year": 2013,
+        "title": "Intestinal Microbiota of Infants With Colic: Development and Specific Signatures",
+        "journal": "Pediatrics",
+        "doi": "10.1542/peds.2012-1449",
+        "pmid": "23319531",
+        "disorder_group": "Colic_Only",
+        "evidence_tier": "Retrospective_Other_Primary",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 179,
+        "nci": 4.6908
+      },
+      {
+        "rank": 10,
+        "master_id": "REC_00008",
+        "first_author": "Salvatore, Silvia",
+        "pub_year": 2019,
+        "title": "Neonatal Antibiotics and Prematurity Are Associated with an Increased Risk of Functional Gastrointestinal Disorders in the First Year of Life",
+        "journal": "Journal of Pediatrics",
+        "doi": "10.1016/j.jpeds.2019.04.061",
+        "pmid": "31201028",
+        "disorder_group": "Multi_Disorder_Overlap",
+        "evidence_tier": "Prospective_Cohort_CrossSectional",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 62,
+        "nci": 4.5052
+      },
+      {
+        "rank": 11,
+        "master_id": "REC_00162",
+        "first_author": "Szajewska, Hania",
+        "pub_year": 2013,
+        "title": "Lactobacillus reuteri DSM 17938 for the Management of Infantile Colic in Breastfed Infants: A Randomized, Double-Blind, Placebo-Controlled Trial",
+        "journal": "Journal of Pediatrics",
+        "doi": "10.1016/j.jpeds.2012.08.004",
+        "pmid": "22981952",
+        "disorder_group": "Colic_Only",
+        "evidence_tier": "RCT_Clinical_Trial",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 170,
+        "nci": 4.4549
+      },
+      {
+        "rank": 12,
+        "master_id": "REC_00236",
+        "first_author": "Engler, Anat Cohen",
+        "pub_year": 2012,
+        "title": "Breastfeeding may improve nocturnal sleep and reduce infantile colic: Potential role of breast milk melatonin",
+        "journal": "European Journal of Pediatrics",
+        "doi": "10.1007/s00431-011-1659-3",
+        "pmid": "22205210",
+        "disorder_group": "Colic_Only",
+        "evidence_tier": "Retrospective_Other_Primary",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 143,
+        "nci": 4.3054
+      },
+      {
+        "rank": 13,
+        "master_id": "REC_00005",
+        "first_author": "Gatzinsky, Cathrine",
+        "pub_year": 2023,
+        "title": "Bowel habits in healthy infants and the prevalence of functional constipation, infant colic and infant dyschezia",
+        "journal": "Acta Paediatrica",
+        "doi": "10.1111/apa.16736",
+        "pmid": "36855830",
+        "disorder_group": "Multi_Disorder_Overlap",
+        "evidence_tier": "Prospective_Cohort_CrossSectional",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 18,
+        "nci": 4.1942
+      },
+      {
+        "rank": 14,
+        "master_id": "REC_01069",
+        "first_author": "Landgren K.",
+        "pub_year": 2012,
+        "title": "Remembering the chaos - but life went on and the wound healed. A four year follow up with parents having had a baby with infantile colic",
+        "journal": "Open Nursing Journal",
+        "doi": "10.2174/1874434601206010053",
+        "pmid": "22655001",
+        "disorder_group": "Colic_Only",
+        "evidence_tier": "Retrospective_Other_Primary",
+        "source_origin": "scopus_only",
+        "citation_source": "scopus",
+        "primary_citations": 20,
+        "nci": 4.1667
+      },
+      {
+        "rank": 15,
+        "master_id": "REC_00426",
+        "first_author": "Tyrsin, Oleg Yu",
+        "pub_year": 2024,
+        "title": "Effect of Lactobacillus reuteri NCIMB 30351 drops on symptoms of infantile functional gastrointestinal disorders and gut microbiota in early infants: Results from a randomized, placebo-controlled clinical trial",
+        "journal": "European Journal of Pediatrics",
+        "doi": "10.1007/s00431-024-05473-y",
+        "pmid": "38427038",
+        "disorder_group": "Multi_Disorder_Overlap",
+        "evidence_tier": "RCT_Clinical_Trial",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 13,
+        "nci": 4.1546
+      },
+      {
+        "rank": 16,
+        "master_id": "REC_00201",
+        "first_author": "Chau, Kim",
+        "pub_year": 2015,
+        "title": "Probiotics for Infantile Colic: A Randomized, Double-Blind, Placebo-Controlled Trial Investigating Lactobacillus reuteri DSM 17938",
+        "journal": "Journal of Pediatrics",
+        "doi": "10.1016/j.jpeds.2014.09.020",
+        "pmid": "25444531",
+        "disorder_group": "Colic_Only",
+        "evidence_tier": "RCT_Clinical_Trial",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 135,
+        "nci": 4.1238
+      },
+      {
+        "rank": 17,
+        "master_id": "REC_00922",
+        "first_author": "Valla L.",
+        "pub_year": 2021,
+        "title": "Association between colic and sleep problems in infancy and subsequent development, emotional and behavioral problems: a longitudinal study",
+        "journal": "BMC Pediatrics",
+        "doi": "10.1186/s12887-020-02483-1",
+        "pmid": "33407244",
+        "disorder_group": "Colic_Only",
+        "evidence_tier": "Prospective_Cohort_CrossSectional",
+        "source_origin": "scopus_only",
+        "citation_source": "scopus",
+        "primary_citations": 15,
+        "nci": 4.0
+      },
+      {
+        "rank": 18,
+        "master_id": "REC_00235",
+        "first_author": "van Tilburg, Miranda A. L.",
+        "pub_year": 2015,
+        "title": "Prevalence of Functional Gastrointestinal Disorders in Infants and Toddlers",
+        "journal": "Journal of Pediatrics",
+        "doi": "10.1016/j.jpeds.2014.11.039",
+        "pmid": "25557967",
+        "disorder_group": "Multi_Disorder_Overlap",
+        "evidence_tier": "Prospective_Cohort_CrossSectional",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 130,
+        "nci": 3.9711
+      },
+      {
+        "rank": 19,
+        "master_id": "REC_00333",
+        "first_author": "Steutel, Nina F.",
+        "pub_year": 2020,
+        "title": "Prevalence of Functional Gastrointestinal Disorders in European Infants and Toddlers",
+        "journal": "Journal of Pediatrics",
+        "doi": "10.1016/j.jpeds.2020.02.076",
+        "pmid": "32446468",
+        "disorder_group": "Multi_Disorder_Overlap",
+        "evidence_tier": "Prospective_Cohort_CrossSectional",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 66,
+        "nci": 3.7804
+      },
+      {
+        "rank": 20,
+        "master_id": "REC_00654",
+        "first_author": "Sung, Valerie",
+        "pub_year": 2014,
+        "title": "Treating infant colic with the probiotic Lactobacillus reuteri: double blind, placebo controlled randomised trial",
+        "journal": "Bmj-british Medical Journal",
+        "doi": "10.1136/bmj.g2107",
+        "pmid": "24690625",
+        "disorder_group": "Colic_Only",
+        "evidence_tier": "RCT_Clinical_Trial",
+        "source_origin": "both",
+        "citation_source": "wos",
+        "primary_citations": 129,
+        "nci": 3.7469
+      }
+    ]
+  }
+}

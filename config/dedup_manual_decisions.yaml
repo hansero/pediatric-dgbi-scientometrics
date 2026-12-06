@@ -1,0 +1,20 @@
+# Audited manual deduplication overrides for Phase 2 borderline pairs.
+# All UIDs reference canonical WoS UT or Scopus EID identifiers.
+
+merge_pairs:
+  - primary_uid: "WOS:001887916500007"
+    secondary_uid: "2-s2.0-105051919001"
+    reason: "Identical Gracia et al. 2026 article with publisher DOI issue typo (pi66.3 vs pi66.4)"
+  - primary_uid: "WOS:000241386000059"
+    secondary_uid: "2-s2.0-37649030119"
+    reason: "Identical Underdown et al. 2006 Cochrane review with missing .pub2 suffix in WoS"
+
+exclude_duplicate_stubs:
+  - uid: "2-s2.0-85102157030"
+    duplicate_of_uid: "2-s2.0-85102322177"
+    reason: "MCN 2021 p.E3 CNE quiz stub (0 authors, 0 citations) companion to Simonson et al. 2021 systematic review"
+
+keep_separate_pairs:
+  - uid_a: "2-s2.0-35248872554"
+    uid_b: "2-s2.0-84983085062"
+    reason: "Distinct Clinical Evidence editions: Wade 2006 (PMID 16973017) vs Lucassen 2007 (PMID 19454097)"

@@ -1,0 +1,420 @@
+{
+  "gold_total": 36,
+  "raw_discovery_found": 35,
+  "raw_discovery_recall_pct": 97.22,
+  "post_screening_included": 34,
+  "post_screening_recall_pct": 94.44,
+  "exact_group_matches": 34,
+  "exact_group_concordance_pct": 100.0,
+  "group_recall": {
+    "Colic_Only": {
+      "included": 8,
+      "total": 8,
+      "recall_pct": 100.0
+    },
+    "Dyschezia_Only": {
+      "included": 6,
+      "total": 6,
+      "recall_pct": 100.0
+    },
+    "FuncDiarrhea_Only": {
+      "included": 3,
+      "total": 4,
+      "recall_pct": 75.0
+    },
+    "Multi_Disorder_Overlap": {
+      "included": 11,
+      "total": 12,
+      "recall_pct": 91.67
+    },
+    "Regurgitation_Only": {
+      "included": 6,
+      "total": 6,
+      "recall_pct": 100.0
+    }
+  },
+  "missed_or_excluded": [
+    {
+      "pmid": "41713704",
+      "doi": "10.1053/j.gastro.2026.01.039",
+      "expected_group": "Multi_Disorder_Overlap",
+      "title": "Rome V Pediatric Upper Gastrointestinal Disorders of Gut-Brain Interaction.",
+      "status": "NOT_IN_RAW_DISCOVERY",
+      "assigned_group": null,
+      "exact_group_match": false,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "39485949",
+      "doi": "10.1111/nmo.14950",
+      "expected_group": "FuncDiarrhea_Only",
+      "title": "Prevalence of functional diarrhea in children and adolescents.",
+      "status": "EXCLUDED_IN_SCREENING",
+      "assigned_group": "FuncDiarrhea_Only",
+      "exact_group_match": false,
+      "exclusion_reason": "exclusion_older_child_category_h"
+    }
+  ],
+  "details": [
+    {
+      "pmid": "16678565",
+      "doi": "10.1053/j.gastro.2005.11.065",
+      "expected_group": "Multi_Disorder_Overlap",
+      "title": "Childhood functional gastrointestinal disorders: neonate/toddler.",
+      "status": "INCLUDED",
+      "assigned_group": "Multi_Disorder_Overlap",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "27144631",
+      "doi": "10.1053/j.gastro.2016.02.016",
+      "expected_group": "Multi_Disorder_Overlap",
+      "title": "Childhood Functional Gastrointestinal Disorders: Neonate/Toddler.",
+      "status": "INCLUDED",
+      "assigned_group": "Multi_Disorder_Overlap",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "41713704",
+      "doi": "10.1053/j.gastro.2026.01.039",
+      "expected_group": "Multi_Disorder_Overlap",
+      "title": "Rome V Pediatric Upper Gastrointestinal Disorders of Gut-Brain Interaction.",
+      "status": "NOT_IN_RAW_DISCOVERY",
+      "assigned_group": null,
+      "exact_group_match": false,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "29398057",
+      "doi": "10.1016/j.jpeds.2017.12.012",
+      "expected_group": "Multi_Disorder_Overlap",
+      "title": "Prevalence of Pediatric Functional Gastrointestinal Disorders Utilizing the Rome IV Criteria.",
+      "status": "INCLUDED",
+      "assigned_group": "Multi_Disorder_Overlap",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "32446468",
+      "doi": "10.1016/j.jpeds.2020.02.076",
+      "expected_group": "Multi_Disorder_Overlap",
+      "title": "Prevalence of Functional Gastrointestinal Disorders in European Infants and Toddlers.",
+      "status": "INCLUDED",
+      "assigned_group": "Multi_Disorder_Overlap",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "24424513",
+      "doi": "10.1001/jamapediatrics.2013.4367",
+      "expected_group": "Multi_Disorder_Overlap",
+      "title": "Prophylactic use of a probiotic in the prevention of colic, regurgitation, and functional constipation: a randomized clinical trial.",
+      "status": "INCLUDED",
+      "assigned_group": "Multi_Disorder_Overlap",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "25646670",
+      "doi": "10.1111/apa.12962",
+      "expected_group": "Multi_Disorder_Overlap",
+      "title": "Algorithms for managing infant constipation, colic, regurgitation and cow's milk allergy in formula-fed infants.",
+      "status": "INCLUDED",
+      "assigned_group": "Multi_Disorder_Overlap",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "28401050",
+      "doi": "10.5223/pghn.2017.20.1.1",
+      "expected_group": "Multi_Disorder_Overlap",
+      "title": "The New Rome IV Criteria for Functional Gastrointestinal Disorders in Infants and Toddlers.",
+      "status": "INCLUDED",
+      "assigned_group": "Multi_Disorder_Overlap",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "32150302",
+      "doi": "10.1111/apa.15248",
+      "expected_group": "Multi_Disorder_Overlap",
+      "title": "A large-scale study to describe the prevalence, characteristics and management of functional gastrointestinal disorders in African infants.",
+      "status": "INCLUDED",
+      "assigned_group": "Multi_Disorder_Overlap",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "33731059",
+      "doi": "10.1186/s12887-021-02610-6",
+      "expected_group": "Multi_Disorder_Overlap",
+      "title": "Prevalence of functional gastrointestinal disorders in infants and young children in China.",
+      "status": "INCLUDED",
+      "assigned_group": "Multi_Disorder_Overlap",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "35624448",
+      "doi": "10.1186/s12887-022-03378-z",
+      "expected_group": "Multi_Disorder_Overlap",
+      "title": "Prevalence and risk factors of functional gastrointestinal disorders in Vietnamese infants and young children.",
+      "status": "INCLUDED",
+      "assigned_group": "Multi_Disorder_Overlap",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "38059377",
+      "doi": "10.4103/sjg.sjg_259_23",
+      "expected_group": "Multi_Disorder_Overlap",
+      "title": "Prevalence of functional gastrointestinal disorders in Saudi infants and toddlers: A cross-sectional multicenter study.",
+      "status": "INCLUDED",
+      "assigned_group": "Multi_Disorder_Overlap",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "17200238",
+      "doi": "10.1542/peds.2006-1222",
+      "expected_group": "Colic_Only",
+      "title": "Lactobacillus reuteri (American Type Culture Collection Strain 55730) versus simethicone in the treatment of infantile colic: a prospective randomized study.",
+      "status": "INCLUDED",
+      "assigned_group": "Colic_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "20713478",
+      "doi": "10.1542/peds.2010-0433",
+      "expected_group": "Colic_Only",
+      "title": "Lactobacillus reuteri DSM 17938 in infantile colic: a randomized, double-blind, placebo-controlled trial.",
+      "status": "INCLUDED",
+      "assigned_group": "Colic_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "24690625",
+      "doi": "10.1136/bmj.g2107",
+      "expected_group": "Colic_Only",
+      "title": "Treating infant colic with the probiotic Lactobacillus reuteri: double blind, placebo controlled randomised trial.",
+      "status": "INCLUDED",
+      "assigned_group": "Colic_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "29279326",
+      "doi": "10.1542/peds.2017-1811",
+      "expected_group": "Colic_Only",
+      "title": "Lactobacillus reuteri to Treat Infant Colic: A Meta-analysis.",
+      "status": "INCLUDED",
+      "assigned_group": "Colic_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "32150292",
+      "doi": "10.1111/apa.15247",
+      "expected_group": "Colic_Only",
+      "title": "A systematic review of prevention and treatment of infantile colic.",
+      "status": "INCLUDED",
+      "assigned_group": "Colic_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "32102827",
+      "doi": "10.1136/bmjopen-2019-035405",
+      "expected_group": "Colic_Only",
+      "title": "Comparison of common interventions for the treatment of infantile colic: a systematic review of reviews and guidelines.",
+      "status": "INCLUDED",
+      "assigned_group": "Colic_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "37962097",
+      "doi": "10.1111/apa.17036",
+      "expected_group": "Colic_Only",
+      "title": "Probiotics for infantile colic: Is there evidence beyond doubt? A meta-analysis and systematic review.",
+      "status": "INCLUDED",
+      "assigned_group": "Colic_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "43030097",
+      "doi": "10.3390/nu18213468",
+      "expected_group": "Colic_Only",
+      "title": "Efficacy of a Limosilactobacillus reuteri DSM 17938 and BG-R46(®) Formulation in Predominantly Breastfed Infants with Infant Distress Syndrome: A Randomized Double-Blind Placebo-Controlled Trial.",
+      "status": "INCLUDED",
+      "assigned_group": "Colic_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "17439600",
+      "doi": "10.1111/j.1442-2050.2007.00662.x",
+      "expected_group": "Regurgitation_Only",
+      "title": "Comparison of the effect of a cornstarch thickened formula and strengthened regular formula on regurgitation, gastric emptying and weight gain in infantile regurgitation.",
+      "status": "INCLUDED",
+      "assigned_group": "Regurgitation_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "18607265",
+      "doi": "10.1097/mpg.0b013e31815eeae9",
+      "expected_group": "Regurgitation_Only",
+      "title": "Natural evolution of infantile regurgitation versus the efficacy of thickened formula.",
+      "status": "INCLUDED",
+      "assigned_group": "Regurgitation_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "19001038",
+      "doi": "10.1542/peds.2008-1900",
+      "expected_group": "Regurgitation_Only",
+      "title": "The effect of thickened-feed interventions on gastroesophageal reflux in infants: systematic review and meta-analysis of randomized, controlled trials.",
+      "status": "INCLUDED",
+      "assigned_group": "Regurgitation_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "34908230",
+      "doi": "10.1111/mcn.13290",
+      "expected_group": "Regurgitation_Only",
+      "title": "Probiotics for preventing and treating infant regurgitation: A systematic review and meta-analysis.",
+      "status": "INCLUDED",
+      "assigned_group": "Regurgitation_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "38542810",
+      "doi": "10.3390/nu16060899",
+      "expected_group": "Regurgitation_Only",
+      "title": "Tolerance and Safety of an Anti-Regurgitation Formula Containing Locust Bean Gum, Pre-, and Postbiotics: A Multi-Country Multi-Center Prospective Randomized Controlled Study in Infants with Regurgitation.",
+      "status": "INCLUDED",
+      "assigned_group": "Regurgitation_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "42093671",
+      "doi": "10.3389/fped.2026.1754324",
+      "expected_group": "Regurgitation_Only",
+      "title": "Zinc-L-Carnosine (Polaprezinc) in managing infant regurgitation: a two-center randomized controlled trial.",
+      "status": "INCLUDED",
+      "assigned_group": "Regurgitation_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "19015279",
+      "doi": "10.1177/0009922808327109",
+      "expected_group": "Dyschezia_Only",
+      "title": "Infant dyschezia.",
+      "status": "INCLUDED",
+      "assigned_group": "Dyschezia_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "25539766",
+      "doi": "10.1136/archdischild-2014-307448",
+      "expected_group": "Dyschezia_Only",
+      "title": "Defecation patterns in infants: a prospective cohort study.",
+      "status": "INCLUDED",
+      "assigned_group": "Dyschezia_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "35884080",
+      "doi": "10.3390/children9071097",
+      "expected_group": "Dyschezia_Only",
+      "title": "Can Infant Dyschezia Be a Suspect of Rectosigmoid Redundancy?",
+      "status": "INCLUDED",
+      "assigned_group": "Dyschezia_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "36950058",
+      "doi": "10.5223/pghn.2023.26.2.116",
+      "expected_group": "Dyschezia_Only",
+      "title": "Prevalence, Risk Factors, and Pediatrician Awareness of Infant Dyschezia in Indonesia.",
+      "status": "INCLUDED",
+      "assigned_group": "Dyschezia_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "39775925",
+      "doi": "10.1002/jpn3.12437",
+      "expected_group": "Dyschezia_Only",
+      "title": "Prevalence of functional defecation disorders in European children: A systematic review and meta-analysis.",
+      "status": "INCLUDED",
+      "assigned_group": "Dyschezia_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "42403916",
+      "doi": "10.1155/ijpe/6410431",
+      "expected_group": "Dyschezia_Only",
+      "title": "Infant Dyschezia Is Associated With Increased Risk of Functional Constipation in Childhood: A Case-Control Study.",
+      "status": "INCLUDED",
+      "assigned_group": "Dyschezia_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "23812015",
+      "doi": "10.1093/tropej/fmt055",
+      "expected_group": "FuncDiarrhea_Only",
+      "title": "Toddler's diarrhea: is it an under-recognized entity in developing countries?",
+      "status": "INCLUDED",
+      "assigned_group": "FuncDiarrhea_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "32781992",
+      "doi": "10.1186/s12887-020-02267-7",
+      "expected_group": "FuncDiarrhea_Only",
+      "title": "A short course of oral ranitidine as a novel treatment for toddler's diarrhea: a parallel-group randomized controlled trial.",
+      "status": "INCLUDED",
+      "assigned_group": "FuncDiarrhea_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "37507618",
+      "doi": "10.1007/s12098-023-04730-6",
+      "expected_group": "FuncDiarrhea_Only",
+      "title": "Functional Diarrhea in Children.",
+      "status": "INCLUDED",
+      "assigned_group": "FuncDiarrhea_Only",
+      "exact_group_match": true,
+      "exclusion_reason": null
+    },
+    {
+      "pmid": "39485949",
+      "doi": "10.1111/nmo.14950",
+      "expected_group": "FuncDiarrhea_Only",
+      "title": "Prevalence of functional diarrhea in children and adolescents.",
+      "status": "EXCLUDED_IN_SCREENING",
+      "assigned_group": "FuncDiarrhea_Only",
+      "exact_group_match": false,
+      "exclusion_reason": "exclusion_older_child_category_h"
+    }
+  ]
+}

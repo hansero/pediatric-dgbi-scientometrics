@@ -1,0 +1,313 @@
+disorders:
+  regurgitation:
+    - '\binfant(?:ile)?\s+regurgitation\b'
+    - '\bfunctional\s+regurgitat\w*\b'
+    - '\banti-?regurgitat\w*\b'
+    - '\b(?:regurgitat\w*|posset\w*|spitting\s+up)\b(?:\W+\w+){0,3}\W+\b(?:infant\w*|newborn\w*|neonat\w*|bab(?:y|ies))\b'
+    - '\b(?:infant\w*|newborn\w*|neonat\w*|bab(?:y|ies))\b(?:\W+\w+){0,3}\W+\b(?:regurgitat\w*|posset\w*|spitting\s+up)\b'
+    - '\bfunctional\s+gastro-?o?esophageal\s+reflux\b'
+    - '\bphysiological\s+gastro-?o?esophageal\s+reflux\b'
+  colic_ids:
+    - '\binfant(?:ile)?\s+colic\w*\b'
+    - '\bbaby\s+colic\w*\b'
+    - '\binfant(?:ile)?\s+distress\s+syndrome\b'
+    - '(?<!ileo-)(?<!gastro-)(?<!ileo\s)(?<!gastro\s)(?<!renal\s)(?<!biliary\s)(?<!equine\s)\bcolic\w*\b(?:\W+\w+){0,3}\W+\b(?:infant\w*|newborn\w*|neonat\w*|bab(?:y|ies))\b'
+    - '\b(?:infant\w*|newborn\w*|neonat\w*|bab(?:y|ies))\b(?:\W+\w+){0,3}\W+(?<!ileo-)(?<!gastro-)\bcolic\w*\b'
+    - '\bparoxysmal\s+fussing\b'
+    - '\b(?:excessive(?:ly)?|unexplained)\s+crying\b(?:\W+\w+){0,5}\W+\b(?:infant\w*|bab(?:y|ies))\b'
+  func_diarrhea:
+    - '\btoddler(?:\x27?s)?\s+diarrh(?:ea|oea)\b'
+    - '\bchronic\s+non-?specific\s+diarrh(?:ea|oea)\b'
+    - '\bfunctional\s+diarrh(?:ea|oea)\b(?:\W+\w+){0,5}\W+\b(?:infant\w*|toddler\w*|child(?:ren)?|p(?:a)?ediatric\w*|preschool\w*)\b'
+    - '\b(?:infant\w*|toddler\w*|child(?:ren)?|p(?:a)?ediatric\w*|preschool\w*)\b(?:\W+\w+){0,5}\W+\bfunctional\s+diarrh(?:ea|oea)\b'
+  dyschezia:
+    - '\binfant(?:ile)?\s+dyschezia\b'
+    - '\bfunctional\s+dyschezia\b'
+    - '\bdyschezia\b(?:\W+\w+){0,4}\W+\b(?:infant\w*|newborn\w*|neonat\w*|bab(?:y|ies)|p(?:a)?ediatric\w*)\b'
+    - '\b(?:infant\w*|newborn\w*|neonat\w*|bab(?:y|ies)|p(?:a)?ediatric\w*)\b(?:\W+\w+){0,4}\W+\bdyschezia\b'
+
+disorders_contextual:
+  regurgitation:
+    - '(?<!mitral\s)(?<!aortic\s)(?<!tricuspid\s)(?<!pulmonary\s)(?<!valvular\s)(?<!valve\s)(?<!nasal\s)(?<!acid\s)(?<!gastric\s)(?<!esophageal\s)(?<!oesophageal\s)\b(?:anti-?regurgitat\w*|regurgitat\w*|posset\w*|spitting\s+up|(?:functional|physiological)\s+gastro-?o?esophageal\s+reflux)\b'
+  colic_ids:
+    - '(?<!ileo-)(?<!gastro-)(?<!ileo\s)(?<!gastro\s)(?<!renal\s)(?<!biliary\s)(?<!ureteral\s)(?<!ureteric\s)(?<!equine\s)(?<!transverse\s)(?<!middle\s)(?<!left\s)(?<!right\s)\b(?:colic(?:ky|s)?|infant(?:ile)?\s+distress\s+syndrome|paroxysmal\s+fussing|crying\s+syndrome)\b'
+  func_diarrhea:
+    - '\btoddler(?:\x27?s)?\s+diarrh(?:ea|oea)\b'
+    - '\bchronic\s+non-?specific\s+diarrh(?:ea|oea)\b'
+    - '\bfunctional\s+diarrh(?:ea|oea)\b'
+  dyschezia:
+    - '\bdyschezia\b'
+
+context_rules:
+  pediatric_context:
+    - '\b(?:infant\w*|newborn\w*|neonat\w*|bab(?:y|ies)|toddler\w*|early\s+childhood|p(?:a)?ediatric\w*|child(?:ren)?|first\s+(?:year|\d+\s+months?)\s+of\s+life|0\s*[-–]\s*(?:12|24|36|48)\s*months?|0\s*[-–]\s*4\s*years?)\b'
+  dgbi_umbrella:
+    - '\b(?:functional\s+gastrointestinal\s+disorders?|functional\s+gi\s+(?:disorders?|diseases?)|disorders?\s+of\s+(?:the\s+)?gut-?brain\s+interaction|gut-?brain\s+interaction\s+disorders?|fgids?|dgbis?|rome\s+(?:iii|iv|v)(?:\s+criteria)?)\b'
+
+exclusions:
+  cardiac:
+    - '\b(?:mitral|aortic|tricuspid|pulmonary|valvular|valve)\s+regurgitation\b'
+    - '\btetralogy\s+of\s+fallot\b'
+    - '\batrioventricular\s+valves?\b'
+  urologic_biliary:
+    - '\b(?:renal|ureter\w*|biliary)\s+colic\b'
+    - '\b(?:nephrolithiasis|urolithiasis)\b'
+  veterinary:
+    - '\bequine\s+colic\b'
+    - '\b(?:horse\w*|foal\w*|veterinar\w*|livestock)\b'
+  adult_pelvic:
+    - '\bendometrios\w*\b'
+    - '\brectovaginal\b'
+    - '\bdeep\s+infiltrating\b'
+  preterm_nicu:
+    - '\b(?:preterm|premature)\s+(?:infant\w*|neonat\w*|newborn\w*|bab(?:y|ies))\b'
+    - '\bpreterms\b'
+    - '\bvery\s+low\s+birth\s+weight\b'
+    - '\bVLBW\b'
+    - '\bNICU\b'
+    - '\bneonatal\s+intensive\s+care\b'
+    - '\bapnea\s+of\s+prematurity\b'
+  neuro_congenital_surgical:
+    - '\bcerebral\s+palsy\b'
+    - '\bneurologically\s+impaired\b'
+    - '\bneurodevelopmental\s+disabilit\w*\b'
+    - '\besophageal\s+atresia\b'
+    - '\btracheoesophageal\s+fistula\b'
+    - '\bhirschsprung\w*\b'
+    - '\banorectal\s+malformation\w*\b'
+    - '\bimperforate\s+anus\b'
+    - '\bnecrotizing\s+enterocolitis\b'
+    - '\bpyloric\s+stenosis\b'
+    - '\bileo-?colic\b'
+    - '\bgastro[- ]?colic\b'
+    - '\bintussusception\b'
+    - '\bachalasia\b'
+    - '\bcleft\s+(?:lip|palate)\b'
+  organic_gerd_primary:
+    - '\bfundoplication\b'
+    - '\bbarrett(?:\x27?s)?\s+esophagus\b'
+    - '\beosinophilic\s+(?:esophagitis|gastrointestinal)\b'
+    - '\berosive\s+esophagitis\b'
+  animal_preclinical:
+    - '\b(?:mice|mouse|rat|rats|murine|rabbit\w*|canine|feline|piglet\w*|dairy\s+calf|newborn\s+(?:dairy\s+)?calf|calves|lamb\w*|ovine|leishmania\s+infantum|sand\s*fl(?:y|ies))\b'
+  infectious_diarrhea:
+    - '\b(?:e\.?\s*coli|escherichia\s+coli|rotavirus|norovirus|shigella|salmonella|cholera)\b'
+    - '\bacute\s+infectious\s+diarrh(?:ea|oea)\b'
+    - '\bwaste\s+management\b'
+  adult_non_pediatric:
+    - '\b(?:in|among)\s+adults\b'
+    - '\badult\s+(?:migraine|neurologists?|patients|population|gastroenterolog\w*)\b'
+    - '\bfunctional\s+bowel\s+disorders?\b'
+    - '\bbile\s+acid\s+diarrh(?:ea|oea)\b'
+
+themes:
+  biotic_formula:
+    - '\bprobiotic\w*\b'
+    - '\bprebiotic\w*\b'
+    - '\bsynbiotic\w*\b'
+    - '\bpostbiotic\w*\b'
+    - '\b(?:l\.|lactobacillus|limosilactobacillus)\s+reuteri\b'
+    - '\b(?:l\.|lactobacillus|lacticaseibacillus)\s+rhamnosus\b'
+    - '\bbifidobacterium\b'
+    - '\bsaccharomyces\s+boulardii\b'
+    - '\bhuman\s+milk\s+oligosaccharide\w*\b'
+    - '\b(?:galacto-?oligosaccharide\w*|fructo-?oligosaccharide\w*|GOS|FOS|HMO)\b'
+    - '\b(?:thickened|anti-?regurgitation|AR|hydroly[sz]ed|amino\s+acid|infant)\s+formula\w*\b'
+    - '\b(?:carob\s+bean\s+gum|locust\s+bean\s+gum|rice\s+starch|cornstarch)\b'
+    - '\bmaternal\s+(?:elimination|diet)\b'
+  pharma:
+    - '\bproton\s+pump\s+inhibitor\w*\b'
+    - '\bPPIs?\b'
+    - '\b(?:omeprazole|lansoprazole|esomeprazole|pantoprazole)\b'
+    - '\b(?:H2\s+receptor\s+antagonist\w*|ranitidine|famotidine|cimetidine)\b'
+    - '\bsimethicone\b'
+    - '\balginate\w*\b'
+    - '\bdicyclomine\b'
+    - '\b(?:domperidone|cisapride|metoclopramide|prokinetic\w*)\b'
+    - '\b(?:herbal|phytotherap\w*|fennel|chamomile|gripe\s+water)\b'
+  pathophys_microbiome:
+    - '\bgut\s+(?:microbiota|microbiome)\b'
+    - '\bintestinal\s+(?:microbiota|flora|microbiome)\b'
+    - '\b(?:dysbiosis|short-?chain\s+fatty\s+acid\w*|SCFA)\b'
+    - '\b(?:gastric\s+emptying|motility|manometry|pH-?impedance|MII-pH)\b'
+    - '\bpelvic\s+floor\b'
+    - '\bgut-?brain\s+axis\b'
+    - '\bfecal\s+calprotectin\b'
+    - '\bvisceral\s+hypersensitivity\b'
+  epidemiology_psychosocial:
+    - '\b(?:prevalence|incidence|epidemiolog\w*)\b'
+    - '\bnatural\s+(?:history|evolution|course)\b'
+    - '\b(?:parental\s+anxiety|maternal\s+depression|postpartum\s+depression|parental\s+stress)\b'
+    - '\bquality\s+of\s+life\b'
+    - '\b(?:reassurance|parental\s+counseling)\b'
+    - '\b(?:healthcare\s+utilization|economic\s+burden|cost-?effectiveness)\b'
+
+funding:
+  industry_sponsors:
+    - '\bNestl[eé]\b'
+    - '\bDanone\b'
+    - '\bNutricia\b'
+    - '\bMead\s+Johnson\b'
+    - '\bReckitt(?:\s+Benckiser)?\b'
+    - '\bAbbott\b'
+    - '\bBio-?Gaia\b'
+    - '\bChr\.?\s*Hansen\b'
+    - '\bHiPP\b'
+    - '\bFriesland\s*Campina\b'
+    - '\bFriso\b'
+    - '\bProbi\b'
+    - '\bLallemand\b'
+    - '\bDicofarm\b'
+    - '\bHumana\b'
+    - '\bHero(?:\s+(?:Group|Nutrition|Baby))?\b'
+    - '\bPerrigo\b'
+    - '\bFerring\b'
+    - '\bAstraZeneca\b'
+    - '\bTakeda\b'
+    - '\bPfizer\b'
+    - '\bSanofi\b'
+    - '\bNovalac\b'
+    - '\bMenarini\b'
+    - '\bDanisco\b'
+    - '\bDSM\s+(?:Nutritional|Firmenich)\b'
+    - '\bYakult\b'
+    - '\bWinclove\b'
+    - '\bBiocodex\b'
+    - '\bAlfasigma\b'
+    - '\bMilupa\b'
+    - '\bAptamil\b'
+    - '\bNutrilon\b'
+    - '\bSandoz\b'
+    - '\bBoiron\b'
+    - '\bNorgine\b'
+    - '\bEnfamil\b'
+    - '\bS-?26\b'
+    - '\bWyeth\b'
+    - '\bBledina\b'
+    - '\bZoundream\b'
+    - '\bWalter\s+Bushnell\b'
+    - '\bLaboratoire\w*\b'
+    - '\bPvt\.?\s*Ltd\.?\b'
+    - '\bGmbH\b'
+    - '\bB\.V\.\b'
+    - '\bS\.p\.A\.\b'
+    - '\bPharmaceuticals?\b'
+  industry_phrases:
+    - '\bpharmaceutical\s+compan(?:y|ies)\b'
+    - '\bformula\s+(?:manufacturer|company)\b'
+    - '\b(?:commercial|industry|corporate|pharma(?:ceutical)?|for-?profit)\s+(?:sponsor(?:ship|ed)?|fund(?:ed|ing)|grant|support)\b'
+    - '\b(?:consultan(?:t|cy)|advisory\s+board|speaker(?:\x27?s)?\s+bureau|honorari(?:a|um)|employee\s+of)\b'
+  public_academic_keywords:
+    - '\b(?:National\s+Institutes\s+of\s+Health|NIH|European\s+Research\s+Council|ERC|Horizon(?:\s+\d+)?|ALF)\b'
+    - '\b(?:Medical\s+Research\s+Council|MRC|NHMRC|CIHR|DFG|SNF|NIHR|TÜBİTAK|TUBITAK|TBIdot;TAK)\b'
+    - '\b(?:National\s+(?:Natural\s+)?Science\s+Foundation|NSFC|National\s+(?:Health|Research)\s+(?:Council|Institutes)|Ministry\s+of\s+(?:Health|Science|Education))\b'
+    - '\b(?:state\s+secretariat|scientific\s+and\s+technological\s+research\s+council|county\s+council|government|regional\s+research|health\s+district)\b'
+    - '\b(?:university|universit[eé]|universidad|hospital|foundation|charity|charitable|research\s+(?:council|cent(?:er|re)|fund|foundation|institute|unit))\b'
+    - '\b(?:school\s+of\s+(?:medicine|nursing|public\s+health)|faculty\s+of\s+medicine|department\s+of\s+p(?:a)?ediatrics?|internal\s+(?:grant|funding))\b'
+  no_funding_patterns:
+    - '\bno\s+(?:external\s+|specific\s+|financial\s+|public\s+|commercial\s+)?funding\b'
+    - '\bno\s+funders?\s+to\s+report\b'
+    - '\b(?:did\s+not\s+receive|received\s+no)\s+(?:any\s+)?(?:specific\s+)?(?:grant|funding|financial\s+support)\b'
+    - '\b(?:not\s+funded|unfunded|self-?funded|no\s+financial\s+support)\b'
+    - '^(?:none|n/a|nil)\.?\s*$'
+  coi_positive_patterns:
+    - '\b(?:employed\s+by|employee\s+of|paid\s+employees?\s+of|consultan(?:t|cy)\s+(?:for|to|of)|advisory\s+board|speaker(?:\x27?s)?\s+(?:for|bureau)|honorari(?:a|um)|received\s+(?:grants?|funding|fees|support|honoraria|research\s+support)\s+from|declare[sd]?\s+(?:the\s+following\s+)?(?:potential\s+)?(?:competing|conflicts?\s+of)\s+interests?\s*[:(]|declared\s+financial\s+relationships|stock(?:holder)?|shareholder|equity|patent\w*|royalties)\b'
+  coi_negative_patterns:
+    - '\b(?:no\s+(?:potential\s+|financial\s+|real\s+or\s+perceived\s+|actual\s+or\s+potential\s+|known\s+|relevant\s+|commercial\s+|other\s+|any\s+)*(?:conflicts?\s+of\s+interests?|competing\s+(?:financial\s+)?interests?|financial\s+conflicts?|financial\s+relationships?|disclosures?)|nothing\s+to\s+disclose|absence\s+of\s+any\s+commercial|have\s+no\s+conflicts?\s+to\s+report)\b'
+    - '\bnone\s+of\s+the\s+authors\s+(?:have|has|declare[sd]?|report(?:ed)?)\s+(?:any\s+)?(?:(?:potential|financial|competing|relevant|personal)\s+)*(?:conflicts?\s+of\s+interests?|competing\s+(?:financial\s+)?interests?|relationships?|disclosures?)\b'
+    - '\bauthors?\s+(?:declare[sd]?|report(?:ed)?|state[sd]?)\s+(?:that\s+)?(?:they\s+have\s+)?none\b'
+    - '^(?:(?:declaration\s+of\s+|statement\s+of\s+|author\s+)?(?:potential\s+|financial\s+)?(?:competing\s+(?:financial\s+)?interests?|conflicts?\s+of\s+interests?(?:\s+statement)?|financial\s+disclosures?|disclosures?)\s*:?\s*)?(?:none(?:\s+(?:declared|reported|to\s+declare|to\s+report|exist(?:s)?)(?:\s+by\s+(?:any\s+of\s+)?(?:the\s+)?authors?)?)?|nil|not\s+applicable|n/?a)\.?$'
+
+evidence_tiers:
+  rct_patterns:
+    - '\brandomi[sz]ed\s+(?:controlled|clinical)\s+trial\b'
+    - '\bdouble-?blind(?:ed)?\b.*\bplacebo-?controlled\b'
+    - '\bRCT\b'
+    - '\bparallel-?group\s+randomi[sz]ed\b'
+  guideline_consensus_patterns:
+    - '\b(?:clinical\s+practice\s+)?guideline\w*\b'
+    - '\bconsensus\b'
+    - '\bexpert\s+consensus\b'
+    - '\bclinical\s+algorithm\w*\b'
+    - '\bposition\s+paper\b'
+    - '\bworking\s+group\s+report\b'
+    - '\bjoint\s+recommendations?\b'
+    - '\brome\s+(?:iii|iv|v)\s+(?:foundation|committee|consensus|working\s+team)\b'
+    - '\bESPGHAN\b.*\bNASPGHAN\b'
+  systematic_review_patterns:
+    - '\bsystematic\s+(?:review|literature\s+review)\b'
+    - '\bscoping\s+review\b'
+    - '\breview\s+of\s+reviews\b'
+    - '\bmeta-?analys[ie]s\b'
+    - '\bnetwork\s+meta-?analys[ie]s\b'
+    - '\bPRISMA\b'
+    - '\bCochrane\b'
+    - '\bumbrella\s+review\b'
+  prospective_cohort_patterns:
+    - '\bprospective\s+(?:cohort|observational|multicenter|longitudinal)\b'
+    - '\bbirth\s+cohort\b'
+    - '\bcross-?sectional\b'
+    - '\bobservational\s+(?:cohort|study)\b'
+    - '\bsurvey\b'
+    - '\blongitudinal\b'
+    - '\bprevalence\s+(?:study|of)\b'
+    - '\bmulticent(?:er|re)\s+study\b'
+
+trial_registry_patterns:
+  - '\bNCT\d{8}\b'
+  - '\bISRCTN\d{5,}\b'
+  - '\bEudraCT\s*\d{4}-\d{6}-\d{2}\b'
+  - '\bChiCTR[\w-]*\d+\b'
+  - '\bACTRN\d+\b'
+  - '\bDRKS\d+\b'
+  - '\bNTR\d{4,}\b'
+  - '\bNL\d{4,}\b'
+
+country_normalization:
+  england: United Kingdom
+  scotland: United Kingdom
+  wales: United Kingdom
+  northern ireland: United Kingdom
+  uk: United Kingdom
+  u k: United Kingdom
+  united kingdom: United Kingdom
+  usa: United States
+  u s a: United States
+  united states: United States
+  united states of america: United States
+  peoples r china: China
+  people s republic of china: China
+  p r china: China
+  china: China
+  turkey: Türkiye
+  turkiye: Türkiye
+  türkiye: Türkiye
+  south korea: South Korea
+  korea: South Korea
+  rep of korea: South Korea
+  russian federation: Russia
+  russia: Russia
+  netherlands: Netherlands
+  the netherlands: Netherlands
+
+keyword_thesaurus:
+  infantile colic: infant colic
+  infant colic: infant colic
+  baby colic: infant colic
+  infantile regurgitation: infant regurgitation
+  infant regurgitation: infant regurgitation
+  infantile dyschezia: infant dyschezia
+  infant dyschezia: infant dyschezia
+  toddlers diarrhea: toddler diarrhea
+  toddler's diarrhea: toddler diarrhea
+  chronic nonspecific diarrhea: functional diarrhea
+  chronic non-specific diarrhea: functional diarrhea
+  functional diarrhoea: functional diarrhea
+  functional diarrhea: functional diarrhea
+  lactobacillus reuteri: limosilactobacillus reuteri
+  l. reuteri: limosilactobacillus reuteri
+  limosilactobacillus reuteri: limosilactobacillus reuteri
+  disorders of gut-brain interaction: disorders of gut-brain interaction
+  functional gastrointestinal disorders: functional gastrointestinal disorders
+  fgids: functional gastrointestinal disorders
+  dgbis: disorders of gut-brain interaction

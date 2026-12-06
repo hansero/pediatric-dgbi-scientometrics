@@ -1,0 +1,188 @@
+{
+  "wave": "Wave_1_v1.3_Pre_FinalRefinement",
+  "wave1_corpus_n": 726,
+  "included_audit": {
+    "n": 213,
+    "table_2x2": {
+      "both_1": 182,
+      "r1_1_r2_0": 5,
+      "r1_0_r2_1": 17,
+      "both_0": 9
+    },
+    "r1_positive_n": 187,
+    "r1_positive_pct": 87.79,
+    "r2_positive_n": 199,
+    "r2_positive_pct": 93.43,
+    "observed_agreement_pct": 89.67,
+    "disagreements_n": 22,
+    "cohen_kappa": 0.3986,
+    "cohen_kappa_ci95": [
+      0.1986,
+      0.5986
+    ],
+    "gwet_ac1": 0.8755,
+    "pabak": 0.7934,
+    "positive_agreement_pct": 94.3,
+    "negative_agreement_pct": 45.0,
+    "mcnemar_exact_p": 0.0169
+  },
+  "excluded_boundary_audit": {
+    "n": 50,
+    "table_2x2": {
+      "both_1": 5,
+      "r1_1_r2_0": 0,
+      "r1_0_r2_1": 3,
+      "both_0": 42
+    },
+    "r1_positive_n": 5,
+    "r1_positive_pct": 10.0,
+    "r2_positive_n": 8,
+    "r2_positive_pct": 16.0,
+    "observed_agreement_pct": 94.0,
+    "disagreements_n": 3,
+    "cohen_kappa": 0.7368,
+    "cohen_kappa_ci95": [
+      0.4583,
+      1.0
+    ],
+    "gwet_ac1": 0.9225,
+    "pabak": 0.88,
+    "positive_agreement_pct": 76.92,
+    "negative_agreement_pct": 96.55,
+    "mcnemar_exact_p": 0.25
+  },
+  "combined_all_263": {
+    "n": 263,
+    "table_2x2": {
+      "both_1": 187,
+      "r1_1_r2_0": 5,
+      "r1_0_r2_1": 20,
+      "both_0": 51
+    },
+    "r1_positive_n": 192,
+    "r1_positive_pct": 73.0,
+    "r2_positive_n": 207,
+    "r2_positive_pct": 78.71,
+    "observed_agreement_pct": 90.49,
+    "disagreements_n": 25,
+    "cohen_kappa": 0.7416,
+    "cohen_kappa_ci95": [
+      0.6471,
+      0.8362
+    ],
+    "gwet_ac1": 0.85,
+    "pabak": 0.8099,
+    "positive_agreement_pct": 93.73,
+    "negative_agreement_pct": 80.31,
+    "mcnemar_exact_p": 0.0041
+  },
+  "wave1_consensus_metrics": {
+    "included_consensus_relevant_n": 191,
+    "included_sample_n": 213,
+    "unweighted_precision_pct": 89.67,
+    "population_weighted_precision_pct": 87.66,
+    "r1_group_accuracy_among_r1_relevant_pct": 98.4,
+    "excluded_boundary_fn_n": 8,
+    "excluded_boundary_sample_n": 50,
+    "excluded_boundary_fnr_pct": 16.0,
+    "by_disorder_group": {
+      "Colic_Only": {
+        "corpus_n": 568,
+        "sample_n": 75,
+        "r1_relevant_n": 59,
+        "r2_relevant_n": 69,
+        "consensus_relevant_n": 65,
+        "consensus_precision_pct": 86.67,
+        "observed_agreement_pct": 81.33
+      },
+      "Multi_Disorder_Overlap": {
+        "corpus_n": 95,
+        "sample_n": 75,
+        "r1_relevant_n": 69,
+        "r2_relevant_n": 72,
+        "consensus_relevant_n": 68,
+        "consensus_precision_pct": 90.67,
+        "observed_agreement_pct": 93.33
+      },
+      "Regurgitation_Only": {
+        "corpus_n": 50,
+        "sample_n": 50,
+        "r1_relevant_n": 46,
+        "r2_relevant_n": 45,
+        "consensus_relevant_n": 45,
+        "consensus_precision_pct": 90.0,
+        "observed_agreement_pct": 94.0
+      },
+      "Dyschezia_Only": {
+        "corpus_n": 8,
+        "sample_n": 8,
+        "r1_relevant_n": 8,
+        "r2_relevant_n": 8,
+        "consensus_relevant_n": 8,
+        "consensus_precision_pct": 100.0,
+        "observed_agreement_pct": 100.0
+      },
+      "FuncDiarrhea_Only": {
+        "corpus_n": 5,
+        "sample_n": 5,
+        "r1_relevant_n": 5,
+        "r2_relevant_n": 5,
+        "consensus_relevant_n": 5,
+        "consensus_precision_pct": 100.0,
+        "observed_agreement_pct": 100.0
+      }
+    }
+  },
+  "intra_rater_retest_status": "Pending_20pct_Retest_Scoring (43 flagged records)",
+  "v1_4_final_refinement": {
+    "final_corpus_n": 728,
+    "delta_from_wave1": {
+      "removed_fp_n": 14,
+      "recovered_fn_and_mesh_n": 16,
+      "reclassified_group_n": 1,
+      "net_change": 2
+    },
+    "audited_included_dropped_n": 7,
+    "audited_included_dropped_all_zero_consensus": true,
+    "audited_included_remaining_n": 206,
+    "post_refinement_unweighted_precision_pct": 92.72,
+    "post_refinement_pop_weighted_precision_pct": 89.41,
+    "post_refinement_by_group": {
+      "Colic_Only": {
+        "corpus_n": 575,
+        "audited_remaining_n": 74,
+        "consensus_relevant_n": 65,
+        "precision_pct": 87.84
+      },
+      "Dyschezia_Only": {
+        "corpus_n": 8,
+        "audited_remaining_n": 8,
+        "consensus_relevant_n": 8,
+        "precision_pct": 100.0
+      },
+      "FuncDiarrhea_Only": {
+        "corpus_n": 5,
+        "audited_remaining_n": 5,
+        "consensus_relevant_n": 5,
+        "precision_pct": 100.0
+      },
+      "Multi_Disorder_Overlap": {
+        "corpus_n": 94,
+        "audited_remaining_n": 73,
+        "consensus_relevant_n": 69,
+        "precision_pct": 94.52
+      },
+      "Regurgitation_Only": {
+        "corpus_n": 46,
+        "audited_remaining_n": 46,
+        "consensus_relevant_n": 44,
+        "precision_pct": 95.65
+      }
+    },
+    "audited_excluded_recovered_n": 3,
+    "audited_excluded_recovered_all_fn_consensus": true,
+    "audited_excluded_remaining_n": 47,
+    "post_refinement_boundary_fn_n": 5,
+    "post_refinement_boundary_fnr_pct": 10.64
+  }
+}

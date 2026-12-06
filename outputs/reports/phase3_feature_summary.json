@@ -1,0 +1,157 @@
+{
+  "gate_3_status": "READY",
+  "fixed_denominator_n": 728,
+  "disorder_groups": {
+    "Colic_Only": 575,
+    "Multi_Disorder_Overlap": 94,
+    "Regurgitation_Only": 46,
+    "Dyschezia_Only": 8,
+    "FuncDiarrhea_Only": 5
+  },
+  "rome_eras": {
+    "Rome_IV": 429,
+    "Rome_III": 248,
+    "Rome_V_Transition": 51
+  },
+  "evidence_tiers": {
+    "Retrospective_Other_Primary": 231,
+    "Prospective_Cohort_CrossSectional": 155,
+    "RCT_Clinical_Trial": 136,
+    "Narrative_Review": 111,
+    "Systematic_Review_Meta": 89,
+    "Guideline_Consensus": 6
+  },
+  "evidence_profile_buckets": {
+    "Single_Primary_Original": 465,
+    "Single_Review_or_Guideline": 169,
+    "Overlap_Primary_Original": 57,
+    "Umbrella_Overlap_Review_or_Guideline": 37
+  },
+  "review_inflation": {
+    "Colic_Only": {
+      "total": 575,
+      "primary_original": 424,
+      "rct": 113,
+      "systematic_review_meta": 77,
+      "narrative_review": 73,
+      "all_reviews": 150,
+      "guideline_consensus": 1,
+      "ror": 0.354,
+      "narrative_ror": 0.172,
+      "review_to_rct": 1.327
+    },
+    "Regurgitation_Only": {
+      "total": 46,
+      "primary_original": 32,
+      "rct": 17,
+      "systematic_review_meta": 4,
+      "narrative_review": 10,
+      "all_reviews": 14,
+      "guideline_consensus": 0,
+      "ror": 0.438,
+      "narrative_ror": 0.312,
+      "review_to_rct": 0.824
+    },
+    "Dyschezia_Only": {
+      "total": 8,
+      "primary_original": 6,
+      "rct": 0,
+      "systematic_review_meta": 1,
+      "narrative_review": 1,
+      "all_reviews": 2,
+      "guideline_consensus": 0,
+      "ror": 0.333,
+      "narrative_ror": 0.167,
+      "review_to_rct": null
+    },
+    "FuncDiarrhea_Only": {
+      "total": 5,
+      "primary_original": 3,
+      "rct": 1,
+      "systematic_review_meta": 0,
+      "narrative_review": 2,
+      "all_reviews": 2,
+      "guideline_consensus": 0,
+      "ror": 0.667,
+      "narrative_ror": 0.667,
+      "review_to_rct": 2.0
+    },
+    "Multi_Disorder_Overlap": {
+      "total": 94,
+      "primary_original": 57,
+      "rct": 5,
+      "systematic_review_meta": 7,
+      "narrative_review": 25,
+      "all_reviews": 32,
+      "guideline_consensus": 5,
+      "ror": 0.561,
+      "narrative_ror": 0.439,
+      "review_to_rct": 6.4
+    },
+    "Overall": {
+      "total": 728,
+      "primary_original": 522,
+      "rct": 136,
+      "systematic_review_meta": 89,
+      "narrative_review": 111,
+      "all_reviews": 200,
+      "guideline_consensus": 6,
+      "ror": 0.383,
+      "narrative_ror": 0.213,
+      "review_to_rct": 1.471
+    }
+  },
+  "primary_themes": {
+    "Other_General": 251,
+    "Biotic_Formula": 224,
+    "Epidemiology_Psychosocial": 165,
+    "Pharma": 47,
+    "Pathophys_Microbiome": 41
+  },
+  "theme_flags_true": {
+    "theme_biotic_formula": 258,
+    "theme_pharma": 85,
+    "theme_pathophys_microbiome": 105,
+    "theme_epidemiology_psychosocial": 246
+  },
+  "funding_category_all": {
+    "None_Declared_or_Missing": 432,
+    "Public_Academic_NonProfit": 223,
+    "Industry_Commercial": 40,
+    "Mixed_Public_Industry": 33
+  },
+  "funding_category_2009_plus": {
+    "None_Declared_or_Missing": 381,
+    "Public_Academic_NonProfit": 217,
+    "Industry_Commercial": 40,
+    "Mixed_Public_Industry": 33
+  },
+  "funding_2009_plus_n": 671,
+  "industry_funded_2009_plus_pct": 10.88,
+  "coi_2017_plus_n": 442,
+  "coi_status_2017_plus": {
+    "Not_Available": 235,
+    "Declared_No_COI": 141,
+    "Industry_or_Financial_COI": 56,
+    "Other_Declared_COI": 10
+  },
+  "industry_coi_2017_plus_pct": 12.67,
+  "trial_registry": {
+    "all_with_registry": 63,
+    "rct_count": 136,
+    "rct_with_registry": 41,
+    "rct_registry_pct": 30.15
+  },
+  "citations_and_nci": {
+    "citation_source_counts": {
+      "wos": 604,
+      "scopus": 124
+    },
+    "mature_window_2006_2024_n": 632,
+    "median_primary_citations": 8.0,
+    "median_nci": 0.6055,
+    "mean_nci": 0.9973,
+    "s3_wos_only_n": 604,
+    "s3_scopus_only_n": 681
+  }
+}
