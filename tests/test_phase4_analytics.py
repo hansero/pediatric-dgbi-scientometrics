@@ -213,6 +213,9 @@ class TestPhase4Analytics(unittest.TestCase):
             self.assertEqual(trends["group_trends"][sparse_grp]["primary_model"], "Sparse_Descriptive_Only")
             self.assertIsNone(trends["group_trends"][sparse_grp]["poisson"])
         self.assertIsNotNone(trends["rome_v_transition_2026"])
+        self.assertIn("denominator_sensitivity", trends)
+        self.assertIn("excl_2021_2023_mesh_dip", trends["denominator_sensitivity"])
+        self.assertIn("pre_dip_2006_2020", trends["denominator_sensitivity"])
 
         rrr = compute_rrr_prevalence_comparison(self.df, self.study_params)
         self.assertEqual(len(rrr), 4)
@@ -227,6 +230,9 @@ class TestPhase4Analytics(unittest.TestCase):
             else:
                 self.assertGreater(row["rrr_all_high_bound"], row["rrr_all_low_bound"])
                 self.assertIsNotNone(row["rrr_all_midpoint"])
+                self.assertGreater(row["oe_single_high_bound"], row["oe_single_low_bound"])
+            self.assertGreater(row["oe_single_midpoint"], 0.0)
+        self.assertAlmostEqual(sum(r["expected_share_mid_pct"] for r in rrr), 100.0, places=1)
         self.assertTrue(rrr_by_grp["FuncDiarrhea_Only"]["is_upper_unbounded"])
         self.assertEqual(rrr_by_grp["Dyschezia_Only"]["prevalence_low_pct"], 4.0)
         self.assertEqual(rrr_by_grp["Dyschezia_Only"]["prevalence_high_pct"], 6.9)
@@ -284,6 +290,9 @@ class TestPhase4Analytics(unittest.TestCase):
         self.assertAlmostEqual(s4["fractional_weight_sum_mature"], float(mature_n), places=4)
         self.assertTrue(s4["fractional_nb2_clustered"]["model_2_adjusted"]["converged"])
         self.assertEqual(s4["fractional_nb2_clustered"]["group_col"], "fractional_disorder")
+        self.assertTrue(sens["s7_journal_clustered_se"]["model_2_adjusted"]["converged"])
+        self.assertIn("ClusterSandwich", sens["s7_journal_clustered_se"]["model_2_adjusted"]["estimator"])
+        self.assertTrue(sens["s8_bradford_zone_adjusted"]["model_2_adjusted"]["converged"])
 
         # Direct call verifying non-empty clustered terms
         sub = self.df[self.df["is_mature_citation_window"]].copy()

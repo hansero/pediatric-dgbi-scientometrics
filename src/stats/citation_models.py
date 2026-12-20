@@ -263,6 +263,28 @@ def _fit_nb2_core(
             converged = bool(getattr(glm_nb, "converged", True))
             alpha_val = alpha_mom
 
+        if cluster_groups is not None:
+            # Analytic Liang-Zeger cluster-robust sandwich for unweighted NB2 (log link)
+            eta = np.clip(X_arr @ params, -20.0, 20.0)
+            mu_nb = np.maximum(np.exp(eta), 1e-9)
+            denom = 1.0 + alpha_val * mu_nb
+            w_irls = mu_nb / denom
+            hess = X_arr.T @ (w_irls[:, None] * X_arr)
+            bread = np.linalg.pinv(hess)
+            row_scores = (((y_arr - mu_nb) / denom)[:, None]) * X_arr
+            cg = np.asarray(cluster_groups)
+            _, inverse_idx = np.unique(cg, return_inverse=True)
+            n_clusters = int(inverse_idx.max()) + 1
+            cluster_scores = np.zeros((n_clusters, n_cols), dtype=float)
+            np.add.at(cluster_scores, inverse_idx, row_scores)
+            meat = cluster_scores.T @ cluster_scores
+            dof_adj = float(n_clusters) / max(1.0, float(n_clusters - 1))
+            cov_cl = dof_adj * (bread @ meat @ bread)
+            bse = np.sqrt(np.maximum(np.diag(cov_cl), 1e-12))
+            tvals = [float(params[i] / bse[i]) for i in range(n_cols)]
+            pvals = [float(2.0 * stats.norm.sf(abs(z_i))) for z_i in tvals]
+            estimator = f"{estimator}_ClusterSandwich"
+
     # Apply BH-FDR across substantive predictors (excluding Intercept and year fixed-effect dummies)
     fdr_input = [
         pvals[i]
@@ -390,6 +412,7 @@ def fit_two_stage_nb2(
     include_source_origin: bool = True,
     include_guideline: bool = True,
     extra_model2_cols: list[str] | None = None,
+    extra_model2_cat_cols: list[tuple[str, str]] | None = None,
     use_funding_3level: bool = False,
     weights: np.ndarray | None = None,
     cluster_groups: np.ndarray | None = None,
@@ -408,6 +431,8 @@ def fit_two_stage_nb2(
         cat_cols_m1.append(("source_origin", ref_src))
 
     cat_cols_m2 = list(cat_cols_m1)
+    if extra_model2_cat_cols:
+        cat_cols_m2.extend(extra_model2_cat_cols)
     m1_bins = ["is_review_all"]
     if include_guideline:
         m1_bins.append("is_guideline_consensus")
@@ -583,6 +608,44 @@ def run_sensitivity_suite(df: pd.DataFrame, study_params: dict[str, Any]) -> dic
         label="S6_Funding3Level_2009_2024",
     )
 
+    # S7 Journal-clustered SEs on mature window (2006-2024)
+    journal_clusters = mature["journal"].map(normalize_journal_name).to_numpy()
+    s7_journal_clustered = fit_two_stage_nb2(
+        mature,
+        cluster_groups=journal_clusters,
+        label="S7_Journal_Clustered_SE_2006_2024",
+    )
+
+    # S8 Bradford-zone covariate adjustment on mature window (2006-2024)
+    j_canon_all = df["journal"].map(normalize_journal_name)
+    j_counts = (
+        pd.DataFrame({"journal": j_canon_all, "cit": pd.to_numeric(df["primary_citations"], errors="coerce").fillna(0)})
+        .groupby("journal", as_index=False)
+        .agg(articles=("journal", "size"), total_citations=("cit", "sum"))
+        .sort_values(["articles", "total_citations", "journal"], ascending=[False, False, True])
+        .reset_index(drop=True)
+    )
+    target_b = float(n_total) / 3.0
+    cum_b = 0
+    j_zone_map: dict[str, str] = {}
+    for row_b in j_counts.itertuples():
+        if cum_b < target_b:
+            j_zone_map[str(row_b.journal)] = "Zone_1_Core"
+        elif cum_b < 2.0 * target_b:
+            j_zone_map[str(row_b.journal)] = "Zone_2_Middle"
+        else:
+            j_zone_map[str(row_b.journal)] = "Zone_3_Peripheral"
+        cum_b += int(row_b.articles)
+
+    mature_brad = mature.copy()
+    mature_brad["bradford_zone"] = mature_brad["journal"].map(normalize_journal_name).map(j_zone_map).fillna("Zone_3_Peripheral")
+    ref_brad = "Zone_1_Core" if (mature_brad["bradford_zone"] == "Zone_1_Core").any() else str(mature_brad["bradford_zone"].iloc[0])
+    s8_bradford = fit_two_stage_nb2(
+        mature_brad,
+        extra_model2_cat_cols=[("bradford_zone", ref_brad)],
+        label="S8_Bradford_Zone_2006_2024",
+    )
+
     return {
         "fixed_denominator_n": n_total,
         "overdispersion_and_zinb_diagnostics": overdisp_diag,
@@ -607,6 +670,8 @@ def run_sensitivity_suite(df: pd.DataFrame, study_params: dict[str, Any]) -> dic
         },
         "s5_coi_2017_2024": s5_coi_nb2,
         "s6_funding_3level_2009_2024": s6_fund_3level_nb2,
+        "s7_journal_clustered_se": s7_journal_clustered,
+        "s8_bradford_zone_adjusted": s8_bradford,
     }
 
 

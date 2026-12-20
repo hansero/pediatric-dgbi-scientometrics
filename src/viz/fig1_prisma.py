@@ -236,7 +236,7 @@ def render_fig1_prisma(project_root: Path, out_dir: Path) -> dict[str, Any]:
             f"Metadata Enrichment & Rule-Based Screening (n = {prisma['total_unique_screened']:,})\n"
             "Enriched via PubMed, OpenAlex, and Crossref APIs\n"
             "Focus rule: Title / Author-KW / MeSH or >=2 abstract hits (no KeyWords Plus)\n"
-            "Validated by blinded dual-reviewer audit and external gold-standard set"
+            "Validated by independent dual-reviewer audit and external gold-standard set"
         ),
         facecolor="#F0FDF4",
         edgecolor=OKABE_ITO["bluish_green"],
@@ -323,7 +323,7 @@ def render_fig1_prisma(project_root: Path, out_dir: Path) -> dict[str, Any]:
         _arrow(ax, cx, y_bus, cx, y_bot_boxes + h_bot_boxes + 0.009)
 
     ax.set_title(
-        "Figure 1. PRISMA-S and BIBLIO Workflow for Early-Childhood DGBI Literature (2006–2026)",
+        "Figure 1. PRISMA-S and BIBLIO Workflow for Early-Life DGBI Literature (2006–2026)",
         fontsize=11.0,
         fontweight="bold",
         pad=10,

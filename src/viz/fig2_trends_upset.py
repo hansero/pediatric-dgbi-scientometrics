@@ -109,7 +109,7 @@ def render_fig2_trends_upset(project_root: Path, out_dir: Path) -> dict[str, Any
         linestyle="--",
         linewidth=1.5,
         zorder=5,
-        label=f"Poisson offset trend (2006–2025): APC = +{ov['primary_apc_pct']:.2f}%/yr (p < 0.001)",
+        label=f"Poisson offset trend (2006–2025): APC = +{ov['primary_apc_pct']:.2f}%/yr (ARR {ov['primary_arr']:.3f}, p < 0.001)",
     )
 
     ax_r.set_ylabel("Rate per 100,000 Pediatric Articles", color=OKABE_ITO["vermilion"], fontweight="bold")

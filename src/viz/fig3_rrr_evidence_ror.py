@@ -1,7 +1,8 @@
-"""Figure 3: Publication asymmetry (H1 RRR) and review inflation / umbrella masking (H2)."""
+"""Figure 3: Publication asymmetry (H1 O/E share parity) and review-to-RCT balance / umbrella masking (H2)."""
 
 from __future__ import annotations
 
+from decimal import Decimal, ROUND_HALF_UP
 import json
 from pathlib import Path
 from typing import Any
@@ -48,7 +49,7 @@ def render_fig3_rrr_evidence_ror(project_root: Path, out_dir: Path) -> dict[str,
     )
     y_lim_shared = (-0.58, 3.65)
 
-    # --- Panel A: H1 Relative Representation Ratio (RRR) on log10 scale ---
+    # --- Panel A: H1 Observed / Expected Single-Disorder Share Ratio (true parity = 1.0) ---
     ax_a = axes[0]
     # Canonical order aligned identically with Panels B and C
     order_a = ["Colic_Only", "Regurgitation_Only", "Dyschezia_Only", "FuncDiarrhea_Only"]
@@ -56,46 +57,52 @@ def render_fig3_rrr_evidence_ror(project_root: Path, out_dir: Path) -> dict[str,
     y_a = np.arange(len(order_a))[::-1]
 
     ax_a.axvline(1.0, color="#374151", linestyle="--", linewidth=1.2, zorder=1)
-    ax_a.axvspan(0.05, 1.0, color="#FEF2F2", alpha=0.55, zorder=0)
-    ax_a.axvspan(1.0, 160.0, color="#EFF6FF", alpha=0.50, zorder=0)
+    ax_a.axvspan(0.02, 1.0, color="#FEF2F2", alpha=0.55, zorder=0)
+    ax_a.axvspan(1.0, 22.0, color="#EFF6FF", alpha=0.50, zorder=0)
 
     for g_key, yp in zip(order_a, y_a):
         rec = rrr_map[g_key]
-        lo = float(rec["rrr_all_low_bound"])
-        raw_hi = rec.get("rrr_all_high_bound")
-        raw_mid = rec.get("rrr_all_midpoint")
+        lo = float(rec["oe_single_low_bound"])
+        raw_hi = rec.get("oe_single_high_bound")
+        mid = float(rec["oe_single_midpoint"])
         is_unbounded = bool(rec.get("is_upper_unbounded", False)) or pd.isna(raw_hi)
         col = DISORDER_COLORS[g_key]
 
         if is_unbounded:
-            arrow_tip = min(max(lo * 4.5, 4.5), 14.0)
+            # Show evaluated European 0.6% interval (0.21-0.48, midpoint comparator O/E 0.34) + open arrow for 0% US floor
+            hi_pos = float(rec.get("oe_single_at_upper_sum") or mid)
+            ax_a.plot([lo, hi_pos], [yp, yp], color=col, linewidth=3.4, solid_capstyle="round", zorder=3)
+            ax_a.scatter([mid], [yp], color=col, edgecolor="white", linewidth=1.0, s=66, marker="D", zorder=4)
+            arrow_tip = 2.4
             ax_a.annotate(
                 "",
                 xy=(arrow_tip, yp),
-                xytext=(lo, yp),
+                xytext=(hi_pos, yp),
                 arrowprops=dict(
-                    arrowstyle="-|>,head_width=0.28,head_length=0.48",
+                    arrowstyle="-|>,head_width=0.25,head_length=0.42",
                     color=col,
-                    lw=3.0,
-                    shrinkA=0,
+                    lw=1.8,
+                    ls="--",
+                    shrinkA=2,
                     shrinkB=0,
                 ),
                 zorder=3,
             )
-            ax_a.scatter([lo], [yp], color=col, edgecolor="white", linewidth=1.0, s=62, marker="o", zorder=4)
+            lo_str = str(Decimal(str(lo)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+            hi_pos_str = str(Decimal(str(hi_pos)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
             ax_a.text(
-                arrow_tip * 1.18,
-                yp,
-                f"≥{lo:.2f} (open)",
-                va="center",
-                ha="left",
-                fontsize=7.6,
+                0.55,
+                yp + 0.17,
+                f"{lo_str}–{hi_pos_str} at 0.6%\n(open >0% floor)",
+                va="bottom",
+                ha="center",
+                fontsize=7.0,
                 color="#111827",
+                bbox=dict(boxstyle="round,pad=0.10", facecolor="white", edgecolor="none", alpha=0.80),
                 zorder=5,
             )
         else:
             hi = float(raw_hi)
-            mid = float(raw_mid)
             ax_a.plot([lo, hi], [yp, yp], color=col, linewidth=3.4, solid_capstyle="round", zorder=3)
             ax_a.scatter([mid], [yp], color=col, edgecolor="white", linewidth=1.0, s=68, marker="D", zorder=4)
             # Place interval text cleanly above bar so it never collides with x=1 dashed line
@@ -107,15 +114,15 @@ def render_fig3_rrr_evidence_ror(project_root: Path, out_dir: Path) -> dict[str,
                 ha="center",
                 fontsize=7.6,
                 color="#111827",
-                bbox=dict(boxstyle="round,pad=0.10", facecolor="white", edgecolor="none", alpha=0.72),
+                bbox=dict(boxstyle="round,pad=0.10", facecolor="white", edgecolor="none", alpha=0.78),
                 zorder=5,
             )
 
     ax_a.set_xscale("log")
-    ax_a.set_xlim(0.05, 160.0)
+    ax_a.set_xlim(0.02, 22.0)
     ax_a.set_ylim(*y_lim_shared)
-    ax_a.set_xticks([0.1, 1.0, 10.0, 100.0])
-    ax_a.set_xticklabels(["0.1", "1", "10", "100"], fontsize=8.3)
+    ax_a.set_xticks([0.05, 0.1, 0.25, 1.0, 4.0, 10.0])
+    ax_a.set_xticklabels(["0.05", "0.1", "0.25", "1", "4", "10"], fontsize=8.1)
     ax_a.xaxis.set_minor_formatter(plt.NullFormatter())
     ax_a.set_yticks(y_a)
     ax_a.set_yticklabels(
@@ -125,11 +132,11 @@ def render_fig3_rrr_evidence_ror(project_root: Path, out_dir: Path) -> dict[str,
         ],
         fontsize=8.0,
     )
-    ax_a.set_xlabel("Relative Representation Ratio (log scale)")
+    ax_a.set_xlabel("Observed / Expected Share Ratio (log scale; parity = 1)")
     # Place Under/Over-represented cleanly inside top of shaded regions with comfortable margins
-    ax_a.text(0.24, 3.45, "Under-represented", ha="center", va="center", fontsize=7.1, color="#991B1B", style="italic", fontweight="bold")
-    ax_a.text(13.0, 3.45, "Over-represented", ha="center", va="center", fontsize=7.1, color="#1E40AF", style="italic", fontweight="bold")
-    ax_a.set_title("A. Publication Share vs. Prevalence (H1)", loc="left", pad=10)
+    ax_a.text(0.14, 3.45, "Under-represented", ha="center", va="center", fontsize=7.1, color="#991B1B", style="italic", fontweight="bold")
+    ax_a.text(4.2, 3.45, "Over-represented", ha="center", va="center", fontsize=7.1, color="#1E40AF", style="italic", fontweight="bold")
+    ax_a.set_title("A. Observed vs. Expected Share (H1)", loc="left", pad=10)
 
     # --- Panel B: Disorder-Inclusive 4-Bucket Evidence Profile (Dedicated Non-Disorder Palette) ---
     ax_b = axes[1]
@@ -232,7 +239,7 @@ def render_fig3_rrr_evidence_ror(project_root: Path, out_dir: Path) -> dict[str,
             ax_c.text(
                 txt_pad,
                 yp + bh / 2.0,
-                "NA (0 RCTs)",
+                "NA (0 dedicated RCTs)",
                 va="center",
                 fontsize=7.3,
                 style="italic",
@@ -263,7 +270,7 @@ def render_fig3_rrr_evidence_ror(project_root: Path, out_dir: Path) -> dict[str,
     ax_c.set_xlim(0, x_max_c)
     ax_c.set_ylim(*y_lim_shared)
     ax_c.set_xlabel("Reviews per RCT Ratio")
-    ax_c.set_title("C. Review-to-RCT Inflation (H2)", loc="left", pad=10)
+    ax_c.set_title("C. Review-to-RCT Balance (H2)", loc="left", pad=10)
     ax_c.legend(loc="upper center", bbox_to_anchor=(0.45, -0.17), ncol=1, fontsize=7.5)
 
     return save_figure_multi(fig, out_dir, "fig3_rrr_evidence_ror")

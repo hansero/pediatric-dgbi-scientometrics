@@ -1,7 +1,9 @@
 # Public Analytic Corpus Data Dictionary (License-Compliant Release)
 
 - **Records (`N`):** 728
-- **Compliance Note:** Copyrighted Web of Science and Scopus raw abstracts, full author/affiliation strings, and verbatim funding text fields are intentionally excluded per Clarivate and Elsevier database licensing terms. Identifiers (`doi`, `pmid`) and all derived analytic classifications, normalized citation indices (`nci`), and sensitivity flags required to reproduce Tables 1–2 and S1–S5 are retained.
+- **Compliance Note:** Copyrighted Web of Science and Scopus raw abstracts, full author/affiliation strings, and verbatim funding text fields are intentionally excluded per Clarivate and Elsevier database licensing terms. Identifiers (`doi`, `pmid`) and all derived analytic classifications, normalized citation indices (`nci`), and sensitivity flags required to reproduce Tables 1–2 and Supplementary Tables S1, S2, S5, and S6 (plus Datasets S3–S4) are retained.
+- **PubMed Coverage Note:** Of N = 728 included articles, 587 (80.6%) have a PubMed ID (`pmid`) and 141 (19.4%) are indexed in Web of Science Core Collection and/or Scopus without PubMed indexing.
+- **Shared Supplement-Level DOI Note:** Three distinct 2016 supplement articles with separate PubMed IDs (`REC_00087` / PMID `27380594`, `REC_00105` / PMID `27380599`, and `REC_00487` / PMID `27380598`) share a publisher-assigned issue-level DOI (`10.1097/mpg.0000000000001220`). Because they have distinct titles and PMIDs, all three are intentionally retained as separate records.
 
 ## Variables
 

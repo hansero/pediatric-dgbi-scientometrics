@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+from decimal import Decimal, ROUND_HALF_UP
 import math
 from typing import Any
 
@@ -224,6 +225,24 @@ def compute_pediatric_normalized_trends(
         for g in groups
     }
 
+    # PubMed denominator sensitivity analyses addressing 2021-2023 MeSH-indexing dip (excl. 2021-2023 & 2006-2020)
+    excl_dip_df = complete_df[~complete_df["pub_year"].isin([2021, 2022, 2023])].copy()
+    pre_dip_df = complete_df[complete_df["pub_year"] <= 2020].copy()
+    denominator_sensitivity = {
+        "excl_2021_2023_mesh_dip": _fit_offset_count_trend(
+            excl_dip_df["dgbi_n"].to_numpy(dtype=float),
+            t=(excl_dip_df["pub_year"].to_numpy(dtype=float) - float(start_year)),
+            offset=np.log(excl_dip_df["pubmed_pediatric_total"].to_numpy(dtype=float)),
+            label="Overall_Excl_2021_2023",
+        ),
+        "pre_dip_2006_2020": _fit_offset_count_trend(
+            pre_dip_df["dgbi_n"].to_numpy(dtype=float),
+            t=(pre_dip_df["pub_year"].to_numpy(dtype=float) - float(start_year)),
+            offset=np.log(pre_dip_df["pubmed_pediatric_total"].to_numpy(dtype=float)),
+            label="Overall_2006_2020",
+        ),
+    }
+
     trans_rows = yearly_df[yearly_df["is_rome_v_transition"]].to_dict(orient="records")
     return {
         "fixed_denominator_n": n_total,
@@ -231,6 +250,7 @@ def compute_pediatric_normalized_trends(
         "complete_years_n": int(len(complete_df)),
         "complete_years_dgbi_n": int(complete_df["dgbi_n"].sum()),
         "overall_trend": overall_trend,
+        "denominator_sensitivity": denominator_sensitivity,
         "group_trends": group_trends,
         "rome_v_transition_2026": trans_rows[0] if trans_rows else None,
         "yearly_series": yearly_rows,
@@ -241,21 +261,33 @@ def compute_rrr_prevalence_comparison(
     df: pd.DataFrame,
     study_params: dict[str, Any],
 ) -> list[dict[str, Any]]:
-    """Compute Relative Representation Ratios (RRR) using published Rome IV survey/meta-analytic benchmarks (H1).
+    """Compute Relative Representation Ratios (RRR) and normalized Expected-Share O/E ratios (H1).
 
-    When a disorder's lower prevalence bound is 0.0% (e.g., Rome IV toddler functional diarrhea),
-    the upper RRR bound is mathematically unbounded; per Option A, only the lower-bound RRR
-    (evaluated at the positive upper prevalence bound) is reported and midpoint RRR is omitted.
+    Legacy `rrr_*` metrics divide publication share by raw prevalence. Normalized `expected_share_*`
+    expresses each phenotype's prevalence as a proportion of the summed prevalence across the four
+    target disorders, so `oe_single_*` (= single-disorder share / expected share) has true parity at 1.0.
+    When `low_pct == 0.0` (toddler functional diarrhea), central expected share uses the published positive
+    upper estimate (0.6%, avoiding any synthetic midpoint) paired with comparator midpoints.
     """
     n_total = assert_single_denominator(df)
     n_single = int((df["disorder_group"] != "Multi_Disorder_Overlap").sum())
     ref_ranges = study_params["prevalence_reference_ranges"]
+    ordered_4 = ("Colic_Only", "Regurgitation_Only", "Dyschezia_Only", "FuncDiarrhea_Only")
+
+    low_map = {g: float(ref_ranges[g]["low_pct"]) for g in ordered_4}
+    high_map = {g: float(ref_ranges[g]["high_pct"]) for g in ordered_4}
+    central_map = {
+        g: (high_map[g] if low_map[g] <= 0.0 else 0.5 * (low_map[g] + high_map[g]))
+        for g in ordered_4
+    }
+    sum_central = sum(central_map.values())
+    sum_highs = sum(high_map.values())
 
     rows: list[dict[str, Any]] = []
-    for group in ("Colic_Only", "Regurgitation_Only", "Dyschezia_Only", "FuncDiarrhea_Only"):
+    for group in ordered_4:
         ref = ref_ranges[group]
-        low_pct = float(ref["low_pct"])
-        high_pct = float(ref["high_pct"])
+        low_pct = low_map[group]
+        high_pct = high_map[group]
         if high_pct <= 0.0:
             raise ValueError(f"Upper prevalence bound must be > 0 for {group}, got {high_pct}")
         is_upper_unbounded = low_pct <= 0.0
@@ -289,6 +321,32 @@ def compute_rrr_prevalence_comparison(
             rrr_single_mid = round(share_single / mid_pct, 3)
             rrr_all_display = f"{rrr_all_low:.2f}–{rrr_all_high:.2f}"
 
+        # Normalized expected shares (sum to 100% across the 4 disorders -> true O/E parity at 1.0)
+        other_highs = sum(high_map[g] for g in ordered_4 if g != group)
+        other_lows = sum(low_map[g] for g in ordered_4 if g != group)
+        exp_mid = 100.0 * central_map[group] / sum_central if sum_central > 0 else 0.0
+        exp_min = 100.0 * low_pct / (low_pct + other_highs) if (low_pct + other_highs) > 0 else 0.0
+        exp_max = 100.0 * high_pct / (high_pct + other_lows) if (high_pct + other_lows) > 0 else 0.0
+        exp_all_high = 100.0 * high_pct / sum_highs if sum_highs > 0 else 0.0
+
+        oe_single_low = round(share_single / exp_max, 3) if exp_max > 0 else None
+        oe_single_mid = round(share_single / exp_mid, 3) if exp_mid > 0 else None
+        oe_single_high = None if is_upper_unbounded else (round(share_single / exp_min, 3) if exp_min > 0 else None)
+        oe_single_at_high_sum = round(share_single / exp_all_high, 3) if exp_all_high > 0 else None
+
+        oe_all_low = round(share_all / exp_max, 3) if exp_max > 0 else None
+        oe_all_mid = round(share_all / exp_mid, 3) if exp_mid > 0 else None
+        oe_all_high = None if is_upper_unbounded else (round(share_all / exp_min, 3) if exp_min > 0 else None)
+
+        if is_upper_unbounded:
+            lo_str = str(Decimal(str(oe_single_low)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+            hi_pos_str = str(Decimal(str(oe_single_at_high_sum)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+            oe_single_display = f"{lo_str}–{hi_pos_str} at 0.6% (open >0% floor)"
+        else:
+            lo_str = str(Decimal(str(oe_single_low)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+            hi_str = str(Decimal(str(oe_single_high)).quantize(Decimal("0.01"), rounding=ROUND_HALF_UP))
+            oe_single_display = f"{lo_str}–{hi_str}"
+
         rows.append(
             {
                 "disorder_group": group,
@@ -308,6 +366,17 @@ def compute_rrr_prevalence_comparison(
                 "prevalence_high_pct": round(high_pct, 2),
                 "prevalence_midpoint_pct": mid_pct,
                 "is_upper_unbounded": is_upper_unbounded,
+                "expected_share_min_pct": round(exp_min, 3),
+                "expected_share_mid_pct": round(exp_mid, 3),
+                "expected_share_max_pct": round(exp_max, 3),
+                "oe_single_low_bound": oe_single_low,
+                "oe_single_high_bound": oe_single_high,
+                "oe_single_midpoint": oe_single_mid,
+                "oe_single_at_upper_sum": oe_single_at_high_sum,
+                "oe_single_display": oe_single_display,
+                "oe_all_low_bound": oe_all_low,
+                "oe_all_high_bound": oe_all_high,
+                "oe_all_midpoint": oe_all_mid,
                 "rrr_all_low_bound": rrr_all_low,
                 "rrr_all_high_bound": rrr_all_high,
                 "rrr_all_midpoint": rrr_all_mid,

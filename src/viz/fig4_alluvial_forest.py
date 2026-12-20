@@ -414,11 +414,11 @@ def render_fig4_alluvial_forest(project_root: Path, out_dir: Path) -> dict[str, 
     ax_b.text(8.8, 11.55, "Model 2 IRR (95% CI) & BH-FDR q", ha="left", fontsize=7.5, fontweight="bold", color="#111827")
     ax_b.set_title(f"B. 2-Stage NB2 Citation Model (2006–2024, n = {n_mature})", loc="left", pad=8)
 
-    h1_handle = plt.Line2D([0], [0], marker="o", color=OKABE_ITO["blue"], markerfacecolor="white", linestyle="-", markersize=5.2, label="Model 1 (Total)")
-    h2_sig = plt.Line2D([0], [0], marker="s", color=OKABE_ITO["vermilion"], linestyle="-", markersize=5.2, label="Model 2 (q < 0.05)")
-    h2_ns = plt.Line2D([0], [0], marker="s", color="#374151", linestyle="-", markersize=5.2, label="Model 2 (q ≥ 0.05)")
+    h1_handle = plt.Line2D([0], [0], marker="o", color=OKABE_ITO["blue"], markerfacecolor="white", linestyle="-", markersize=5.2, label="Model 1 (Minimally adjusted)")
+    h2_sig = plt.Line2D([0], [0], marker="s", color=OKABE_ITO["vermilion"], linestyle="-", markersize=5.2, label="Model 2 (Fully adjusted, q < 0.05)")
+    h2_ns = plt.Line2D([0], [0], marker="s", color="#374151", linestyle="-", markersize=5.2, label="Model 2 (Fully adjusted, q ≥ 0.05)")
     h2_cov = plt.Line2D([0], [0], marker="s", color="#6B7280", linestyle="-", markersize=4.8, alpha=0.8, label="Indexing covariates")
-    ax_b.legend(handles=[h1_handle, h2_sig, h2_ns, h2_cov], loc="lower left", bbox_to_anchor=(-0.05, -0.24), ncol=2, fontsize=7.2)
+    ax_b.legend(handles=[h1_handle, h2_sig, h2_ns, h2_cov], loc="lower left", bbox_to_anchor=(-0.05, -0.24), ncol=2, fontsize=7.0)
 
     fig.subplots_adjust(right=0.79)
     return save_figure_multi(fig, out_dir, "fig4_alluvial_forest")

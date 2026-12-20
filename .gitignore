@@ -27,6 +27,7 @@ outputs/figures/*.tif
 
 # Unpublished manuscript drafts, EndNote databases, reference PDFs, and internal planning notes
 Submission_*/
+submission_*/
 manuscript/
 feedback_from_RESUL_Round1/
 docs/
@@ -37,11 +38,23 @@ plan_yalınlaştırma.md
 *_StudyFlow_*.md
 final_revision_before_submission.md
 protocol_v1.md
+EJP_Alignment.md
+submission_migration_plan.md
+Konsensus_ve_Revision_V3_Plani.md
+explainer*.docx
+outputs/figures_v6/
+outputs/v6_revised_staging/
+outputs/jecp_staging/
 
 # Local manuscript-draft packaging & target-journal audit helpers (depend on excluded manuscript/ folders)
+scripts/
 src/audit/build_submission_v3.py
+src/audit/build_submission_v4.py
+src/audit/build_submission_v5.py
+src/audit/build_submission_v6.py
 src/audit/docx_exporter.py
 src/audit/manuscript_audit.py
+src/viz/build_v6_figures.py
 outputs/reports/phase5_scientific_writing_audit.json
 tests/test_phase5_viz_and_audit.py
 

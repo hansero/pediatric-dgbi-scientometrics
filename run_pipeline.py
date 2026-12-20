@@ -736,6 +736,8 @@ def _cmd_phase4_run() -> int:
         + _flatten_nb2_pair(sens_res["s4_fractional_weighting"]["fractional_nb2_clustered"], "S4_Fractional_Weighted")
         + _flatten_nb2_pair(sens_res["s5_coi_2017_2024"], "S5_CoI_2017_2024")
         + _flatten_nb2_pair(sens_res["s6_funding_3level_2009_2024"], "S6_Funding3Level_2009_2024")
+        + _flatten_nb2_pair(sens_res["s7_journal_clustered_se"], "S7_Journal_Clustered_SE")
+        + _flatten_nb2_pair(sens_res["s8_bradford_zone_adjusted"], "S8_Bradford_Zone_2006_2024")
     )
     pd.DataFrame(s5_rows).to_csv(tables_dir / "table_s5_sensitivity_suite.csv", index=False, encoding="utf-8")
 
@@ -802,6 +804,8 @@ def _cmd_phase4_run() -> int:
             sens_res["s3_risk_a_single_db"]["wos_only_nb2"]["model_2_adjusted"]["converged"],
             sens_res["s3_risk_a_single_db"]["scopus_only_nb2"]["model_2_adjusted"]["converged"],
             sens_res["s4_fractional_weighting"]["fractional_nb2_clustered"]["model_2_adjusted"]["converged"],
+            sens_res["s7_journal_clustered_se"]["model_2_adjusted"]["converged"],
+            sens_res["s8_bradford_zone_adjusted"]["model_2_adjusted"]["converged"],
         ]
     )
     gate_status = "READY" if all_converged else "ACTION_REQUIRED"

@@ -1,4 +1,4 @@
-"""Phase 5 single-denominator consistency audit, Online Resources Excel workbook, and Open Science export."""
+"""Phase 5 single-denominator consistency audit, Supplementary Tables Excel workbook, and Open Science export."""
 
 from __future__ import annotations
 
@@ -16,9 +16,10 @@ REQUIRED_FIGURE_STEMS = [
     "fig1_prisma_biblio_flow",
     "fig2_trends_rome_upset",
     "fig3_rrr_evidence_ror",
-    "fig4_alluvial_forest",
+    "fig4_nb2_citation_forest",
     "fig_s1_collab_and_journal_bridge",
     "fig_s2_leiden_keywords_and_bursts",
+    "fig_s3_alluvial_flows",
 ]
 
 OPEN_SCIENCE_COLUMNS = [
@@ -74,7 +75,7 @@ OPEN_SCIENCE_COLUMNS = [
 def _write_excel_supplements(project_root: Path, n_master: int) -> Path:
     tables_dir = project_root / "outputs" / "tables"
     reports_dir = project_root / "outputs" / "reports"
-    out_xlsx = tables_dir / "Online_Resources_S1_to_S6.xlsx"
+    out_xlsx = tables_dir / "Supplementary_Tables_S1_to_S6.xlsx"
 
     search_log = json.loads((project_root / "data" / "raw" / "search_execution_log.json").read_text(encoding="utf-8"))
     queries_cfg = yaml.safe_load((project_root / "config" / "queries.yaml").read_text(encoding="utf-8"))
@@ -183,19 +184,109 @@ def _write_excel_supplements(project_root: Path, n_master: int) -> Path:
     if cov_path.exists():
         cov_data = json.loads(cov_path.read_text(encoding="utf-8"))
         cov_counts = cov_data.get("counts") or {}
+        cov_total = int(cov_data.get("total_records", 1145))
+        cov_2009 = int(cov_data.get("records_2009_plus", 1067))
+        cov_2017 = int(cov_data.get("records_2017_plus", 703))
         for k, pct in (cov_data.get("percentages") or {}).items():
+            denom_n = cov_2009 if "2009" in str(k) else (cov_2017 if "2017" in str(k) else cov_total)
             s1_rows.append(
                 {
-                    "category": "Metadata_Coverage",
-                    "database": "Enriched_Cohort",
+                    "category": "Metadata_Coverage_Screened",
+                    "database": f"Screened_Pool_n={denom_n}",
                     "item": str(k),
                     "value": pct,
-                    "details": f"count={cov_counts.get(k, '')}",
+                    "details": f"count={cov_counts.get(k, '')}/{denom_n}",
                 }
             )
+
+    # WoSCC UI interface filters + non-English exclusion source breakdown (H1-#12, H1-#33, V5-5)
+    wos_cfg = queries_cfg.get("wos") or {}
+    s1_rows.append(
+        {
+            "category": "WoS_Interface_Filters",
+            "database": "WoSCC",
+            "item": "ui_interface_filters_applied",
+            "value": f"Years {wos_cfg.get('years', '2006-2026')}",
+            "details": (
+                f"Editions={','.join(wos_cfg.get('editions') or [])} | "
+                f"DocumentTypes={','.join(wos_cfg.get('document_types') or [])} | "
+                "No search-stage English language limit was applied in the WoSCC UI export (35 non-English records "
+                "present in raw export); search-stage LIMIT-TO(LANGUAGE, 'English') was applied in Scopus only, and "
+                "English-language eligibility was enforced uniformly across both databases during Phase 2 screening."
+            ),
+        }
+    )
+
+    p2_pq = project_root / "data" / "processed" / "phase2_screened_corpus.parquet"
+    if p2_pq.exists():
+        p2_df = pd.read_parquet(p2_pq)
+        ne_df = p2_df[p2_df["exclusion_reason"] == "non_english_language"]
+        src_vc = ne_df["source_origin"].value_counts().to_dict() if len(ne_df) else {}
+        s1_rows.append(
+            {
+                "category": "Non_English_Exclusion_Source_Breakdown",
+                "database": "WoSCC+Scopus",
+                "item": "non_english_language_total_57",
+                "value": int(len(ne_df)),
+                "details": (
+                    f"By source_origin: {', '.join(f'{k}={int(v)}' for k, v in sorted(src_vc.items()))} | "
+                    "Reflects 35 raw WoS non-English records plus Scopus/dual-indexed English-abstract or bilingual "
+                    "records flagged as non-English full texts via PubMed, OpenAlex, or Crossref language metadata."
+                ),
+            }
+        )
+
+    # PubMed pediatric denominator query + 2006-2026 annual baseline (H1-#13)
+    pm_q = ((queries_cfg.get("pubmed") or {}).get("baseline_pediatric_query")) or ""
+    s1_rows.append(
+        {
+            "category": "PubMed_Pediatric_Offset_Query",
+            "database": "PubMed",
+            "item": "baseline_pediatric_query",
+            "value": "2006-2026",
+            "details": pm_q,
+        }
+    )
+    base_csv = project_root / "data" / "processed" / "pubmed_pediatric_baseline.csv"
+    if base_csv.exists():
+        bdf = pd.read_csv(base_csv)
+        for brow in bdf.itertuples():
+            s1_rows.append(
+                {
+                    "category": "PubMed_Pediatric_Annual_Denominator",
+                    "database": "PubMed",
+                    "item": f"year_{int(brow.pub_year)}",
+                    "value": int(brow.pubmed_pediatric_total),
+                    "details": "Annual PubMed count matching baseline_pediatric_query",
+                }
+            )
+
     master_pq = project_root / "data" / "processed" / "master_corpus.parquet"
     if master_pq.exists():
-        mdf = pd.read_parquet(master_pq, columns=["pub_year", "disorder_group"])
+        mdf_full = pd.read_parquet(master_pq)
+        mdf = mdf_full[["pub_year", "disorder_group"]]
+        # Included corpus coverage (H2-#7)
+        n_inc = int(len(mdf_full))
+        n_inc_2009 = int(mdf_full["is_funding_window_2009_plus"].astype(bool).sum())
+        n_inc_2017 = int(mdf_full["is_coi_window_2017_plus"].astype(bool).sum())
+        k_fund_inc = int(mdf_full.loc[mdf_full["is_funding_window_2009_plus"].astype(bool), "has_funding_reported"].astype(bool).sum())
+        k_coi_inc = int(mdf_full.loc[mdf_full["is_coi_window_2017_plus"].astype(bool), "has_coi_statement"].astype(bool).sum())
+        k_ctry_inc = int(mdf_full["country_count"].fillna(0).astype(int).gt(0).sum())
+        for item_nm, k_val, d_val in (
+            ("included_with_citations", n_inc, n_inc),
+            ("included_with_country_metadata", k_ctry_inc, n_inc),
+            ("included_with_funding_reported_2009_plus", k_fund_inc, n_inc_2009),
+            ("included_with_coi_statement_2017_plus", k_coi_inc, n_inc_2017),
+        ):
+            s1_rows.append(
+                {
+                    "category": "Metadata_Coverage_Included",
+                    "database": f"Included_Corpus_N={d_val}",
+                    "item": item_nm,
+                    "value": round(100.0 * k_val / d_val, 2) if d_val else 0.0,
+                    "details": f"count={k_val}/{d_val}",
+                }
+            )
         grp_order = [
             ("Colic_Only", "Colic"),
             ("Multi_Disorder_Overlap", "Multi"),
@@ -228,19 +319,162 @@ def _write_excel_supplements(project_root: Path, n_master: int) -> Path:
                     "details": f"{_grp_breakdown(sub_df)} | {note}",
                 }
             )
+
+    # Software versions, clustering/burst parameters, and model diagnostics (H1-#21)
+    import sys as _sys
+    import numpy as _np
+    import scipy as _scipy
+    import statsmodels as _sm
+    import igraph as _ig
+
+    s1_rows.extend(
+        [
+            {
+                "category": "Software_and_Environment",
+                "database": "Python_Stack",
+                "item": "runtime_versions",
+                "value": _sys.version.split()[0],
+                "details": (
+                    f"pandas={pd.__version__} | numpy={_np.__version__} | "
+                    f"scipy={_scipy.__version__} | statsmodels={_sm.__version__} | igraph={_ig.__version__}"
+                ),
+            },
+            {
+                "category": "Clustering_and_Burst_Parameters",
+                "database": "Phase4_Networks",
+                "item": "leiden_and_kleinberg_params",
+                "value": "seed=42",
+                "details": (
+                    f"Leiden keyword network: min_freq=5, min_edge_weight=2, modularity Q={net_json.get('leiden_keywords', {}).get('modularity_q', 0.26)} "
+                    f"(nodes={net_json.get('leiden_keywords', {}).get('network_nodes_n', 193)}, clusters={net_json.get('leiden_keywords', {}).get('leiden_clusters_n', 5)}) | "
+                    f"Kleinberg burst: s={net_json.get('keyword_bursts', {}).get('s_param', 2.0)}, gamma={net_json.get('keyword_bursts', {}).get('gamma_param', 1.0)}, min_freq=5, top_n=20"
+                ),
+            },
+        ]
+    )
+    trends_path = reports_dir / "phase4_trends_rrr_rome.json"
+    if trends_path.exists():
+        tr_json = json.loads(trends_path.read_text(encoding="utf-8"))
+        ov_tr = (tr_json.get("pediatric_normalized_trends") or {}).get("overall_trend") or {}
+        ov_p = ov_tr.get("poisson") or {}
+        ov_nb = ov_tr.get("nb2") or {}
+        s1_rows.append(
+            {
+                "category": "Model_Diagnostics",
+                "database": "Trend_Poisson_vs_NB2",
+                "item": "overall_complete_years_2006_2025",
+                "value": f"pearson_disp={ov_p.get('pearson_dispersion')}",
+                "details": (
+                    f"Poisson AIC={ov_p.get('aic')}, LLF={ov_p.get('llf')}, ARR={ov_p.get('arr')} | "
+                    f"NB2 AIC={ov_nb.get('aic')}, alpha={ov_nb.get('alpha')}, ARR={ov_nb.get('arr')} ({ov_nb.get('arr_ci_low')}-{ov_nb.get('arr_ci_high')}), LRT p={ov_tr.get('lrt_nb2_vs_poisson_p')}"
+                ),
+            }
+        )
+    cit_path_diag = reports_dir / "phase4_citation_models.json"
+    if cit_path_diag.exists():
+        c_diag_json = json.loads(cit_path_diag.read_text(encoding="utf-8"))
+        od = (c_diag_json.get("nb2_and_sensitivity_suite") or {}).get("overdispersion_and_zinb_diagnostics") or {}
+        s1_rows.append(
+            {
+                "category": "Model_Diagnostics",
+                "database": "Citation_NB2_Diagnostics",
+                "item": "mature_2006_2024_overdispersion",
+                "value": f"CT_t={od.get('cameron_trivedi_t')}",
+                "details": (
+                    f"n={od.get('n')}, mean={od.get('mean_citations')}, var={od.get('var_citations')}, "
+                    f"Poisson_disp={od.get('poisson_pearson_dispersion')}, Poisson_AIC={od.get('poisson_aic')}, "
+                    f"NB2_AIC={od.get('nb2_aic')}, obs_zero={od.get('observed_zero_pct')}%, "
+                    f"NB2_pred_zero={od.get('nb2_predicted_zero_pct')}%, ZINB_converged={od.get('zinb_converged')}"
+                ),
+            }
+        )
     s1_df = pd.DataFrame(s1_rows)
 
-    # Sheet S2: H1 Prevalence Benchmarks + Gold-Standard Recall + Rome III vs IV + Extended Table 1 & 5-Group Omnibus Tests
+    # Sheet S2: H1 Prevalence Benchmarks + Gold-Standard Recall + Rome III vs IV + Trends + Contrasts + S4 Fractional
     rome_df = pd.read_csv(tables_dir / "table_2_rome_era_comparison.csv")
     gold_details = pd.DataFrame(gold_rep.get("details") or [])
+    gold_summary_df = pd.DataFrame(
+        [
+            {
+                "section": "Gold_Standard_Recall_Summary",
+                "gold_total": gold_rep.get("gold_total"),
+                "raw_discovery_found": gold_rep.get("raw_discovery_found"),
+                "raw_discovery_recall_pct": gold_rep.get("raw_discovery_recall_pct"),
+                "post_screening_included": gold_rep.get("post_screening_included"),
+                "post_screening_recall_pct": gold_rep.get("post_screening_recall_pct"),
+                "exact_group_matches": gold_rep.get("exact_group_matches"),
+                "exact_group_concordance_pct": gold_rep.get("exact_group_concordance_pct"),
+                "note": (
+                    "Primary recall: 35/36 (97.2%) retrieved in raw discovery and 34/36 (94.4%) included in final "
+                    "corpus with 34/34 (100%) disorder-group concordance. Two references were not included: PMID "
+                    "41713704 (Rome V upper-GI consensus, absent from raw discovery because queries omitted 'Rome V') "
+                    "and PMID 39485949 (retrieved in raw discovery and excluded during screening for ages 8-18 years, Category H)."
+                ),
+            }
+        ]
+    )
     s2_parts = [
         rome_df.assign(section="Rome_Era_Comparison"),
+        gold_summary_df,
         gold_details.assign(section="Gold_Standard_Recall"),
     ]
     rrr_csv = tables_dir / "table_rrr_prevalence_h1.csv"
     if rrr_csv.exists():
         rrr_df = pd.read_csv(rrr_csv)
         s2_parts.insert(0, rrr_df.assign(section="H1_Prevalence_Benchmarks"))
+
+    trends_path_s2 = reports_dir / "phase4_trends_rrr_rome.json"
+    if trends_path_s2.exists():
+        tr2 = json.loads(trends_path_s2.read_text(encoding="utf-8"))
+        pt2 = tr2.get("pediatric_normalized_trends") or {}
+        tr_rows: list[dict[str, Any]] = []
+        for t_obj in [pt2.get("overall_trend"), *((pt2.get("group_trends") or {}).values())]:
+            if not t_obj:
+                continue
+            p_sub = t_obj.get("poisson") or {}
+            nb_sub = t_obj.get("nb2") or {}
+            tr_rows.append(
+                {
+                    "section": "Group_Trend_ARRs_2006_2025",
+                    "indicator": t_obj.get("label"),
+                    "total_events_2006_2025": t_obj.get("total_events_2006_2025"),
+                    "primary_model": t_obj.get("primary_model"),
+                    "primary_arr": t_obj.get("primary_arr"),
+                    "primary_arr_ci_low": t_obj.get("primary_arr_ci_low"),
+                    "primary_arr_ci_high": t_obj.get("primary_arr_ci_high"),
+                    "primary_apc_pct": t_obj.get("primary_apc_pct"),
+                    "primary_p_value": t_obj.get("primary_p_value"),
+                    "poisson_pearson_dispersion": p_sub.get("pearson_dispersion"),
+                    "lrt_nb2_vs_poisson_p": t_obj.get("lrt_nb2_vs_poisson_p"),
+                    "nb2_arr": nb_sub.get("arr"),
+                    "nb2_arr_ci_low": nb_sub.get("arr_ci_low"),
+                    "nb2_arr_ci_high": nb_sub.get("arr_ci_high"),
+                }
+            )
+        for s_key, s_obj in (pt2.get("denominator_sensitivity") or {}).items():
+            p_sub = s_obj.get("poisson") or {}
+            nb_sub = s_obj.get("nb2") or {}
+            tr_rows.append(
+                {
+                    "section": "PubMed_Denominator_Sensitivity",
+                    "indicator": s_obj.get("label") or s_key,
+                    "total_events_2006_2025": s_obj.get("total_events_2006_2025"),
+                    "primary_model": s_obj.get("primary_model"),
+                    "primary_arr": s_obj.get("primary_arr"),
+                    "primary_arr_ci_low": s_obj.get("primary_arr_ci_low"),
+                    "primary_arr_ci_high": s_obj.get("primary_arr_ci_high"),
+                    "primary_apc_pct": s_obj.get("primary_apc_pct"),
+                    "primary_p_value": s_obj.get("primary_p_value"),
+                    "poisson_pearson_dispersion": p_sub.get("pearson_dispersion"),
+                    "lrt_nb2_vs_poisson_p": s_obj.get("lrt_nb2_vs_poisson_p"),
+                    "nb2_arr": nb_sub.get("arr"),
+                    "nb2_arr_ci_low": nb_sub.get("arr_ci_low"),
+                    "nb2_arr_ci_high": nb_sub.get("arr_ci_high"),
+                }
+            )
+        if tr_rows:
+            s2_parts.append(pd.DataFrame(tr_rows))
+
     t1_csv = tables_dir / "table_1_disorder_summary.csv"
     if t1_csv.exists():
         t1_ext_df = pd.read_csv(t1_csv)
@@ -249,6 +483,7 @@ def _write_excel_supplements(project_root: Path, n_master: int) -> Path:
     hyp_path = reports_dir / "phase4_hypothesis_models.json"
     cit_path = reports_dir / "phase4_citation_models.json"
     omnibus_rows: list[dict[str, Any]] = []
+    contrast_rows: list[dict[str, Any]] = []
     if hyp_path.exists():
         hyp_data = json.loads(hyp_path.read_text(encoding="utf-8"))
         htests = (hyp_data.get("table_1_and_group_tests") or {}).get("hypothesis_tests_5_group") or {}
@@ -271,6 +506,25 @@ def _write_excel_supplements(project_root: Path, n_master: int) -> Path:
                     "group_summary": gsummary,
                 }
             )
+            pc = ind_obj.get("planned_upper_vs_lower_contrast")
+            if pc:
+                contrast_rows.append(
+                    {
+                        "section": "Planned_HighVolume_vs_RareLowerTract_Contrasts",
+                        "indicator": ind_name,
+                        "contrast": "Colic+Regurgitation (high-volume) vs Dyschezia+FuncDiarrhea (rare lower-tract)",
+                        "colic_regurg_k_n": pc.get("colic_regurg_k_n"),
+                        "colic_regurg_pct": pc.get("colic_regurg_pct"),
+                        "dyschezia_funcdiarr_k_n": pc.get("dyschezia_funcdiarr_k_n"),
+                        "dyschezia_funcdiarr_pct": pc.get("dyschezia_funcdiarr_pct"),
+                        "fisher_or": pc.get("fisher_or"),
+                        "odds_ratio_haldane": pc.get("odds_ratio_haldane"),
+                        "ci_low": pc.get("ci_low"),
+                        "ci_high": pc.get("ci_high"),
+                        "p_value": pc.get("fisher_p_value"),
+                        "q_value_fdr": pc.get("q_value_fdr"),
+                    }
+                )
     if cit_path.exists():
         cit_data = json.loads(cit_path.read_text(encoding="utf-8"))
         m_tests = (cit_data.get("nonparametric_citation_tests") or {}).get("mature_2006_2024") or {}
@@ -293,8 +547,13 @@ def _write_excel_supplements(project_root: Path, n_master: int) -> Path:
                         "group_summary": gsummary,
                     }
                 )
+        s4_desc = ((cit_data.get("nb2_and_sensitivity_suite") or {}).get("s4_fractional_weighting") or {}).get("fractional_descriptive") or []
+        if s4_desc:
+            s2_parts.append(pd.DataFrame(s4_desc).assign(section="S4_Fractional_Review_to_RCT"))
     if omnibus_rows:
         s2_parts.append(pd.DataFrame(omnibus_rows))
+    if contrast_rows:
+        s2_parts.append(pd.DataFrame(contrast_rows))
     s2_df = pd.concat(s2_parts, ignore_index=True)
 
     # Sheet S3: Top-25 Countries, Institutions, Authors + Top-15 Journals + Top NCI
@@ -310,6 +569,26 @@ def _write_excel_supplements(project_root: Path, n_master: int) -> Path:
         part = pd.read_csv(tables_dir / fname)
         part.insert(0, "section", sec_label)
         s3_parts.append(part)
+    s3_parts.append(
+        pd.DataFrame(
+            [
+                {
+                    "section": "Top26_Audit_Notes",
+                    "master_id": "REC_00556",
+                    "pmid": "30248200",
+                    "title": "Probiotics in Disease Prevention and Treatment (Liu Y et al., 2018)",
+                    "audit_finding": "24/26 Top-cited Panel A+B records fully concordant. REC_00556 is indexed as Article (not Review) in WoSCC, Scopus, and PubMed without Review publication type, and mentions infant colic twice in its abstract, yielding Colic_Only / Retrospective_Other_Primary under deterministic rules; preserved without post-hoc manual override to maintain rule symmetry.",
+                },
+                {
+                    "section": "Top26_Audit_Notes",
+                    "master_id": "REC_00487",
+                    "pmid": "27380598",
+                    "title": "Indications and Recommendations by Societies and Institutions fore the Use of Probiotics and Prebiotics in Paediatric Functional Intestinal Disorders (Francavilla R et al., 2016)",
+                    "audit_finding": "Among the four target early-life DGBIs, covers only infantile colic (Colic_Only correct); assigned Guideline_Consensus via title token 'Recommendations' (PubMed type Review); preserved without manual override.",
+                },
+            ]
+        )
+    )
     s3_df = pd.concat(s3_parts, ignore_index=True)
 
     # Sheet S4: Lexicons & Keyword Check-Tag Filters
@@ -398,9 +677,11 @@ def _write_excel_supplements(project_root: Path, n_master: int) -> Path:
         val_rep = json.loads(val_rep_path.read_text(encoding="utf-8"))
         comb = val_rep.get("combined_all_263") or {}
         cons_m = val_rep.get("wave1_consensus_metrics") or {}
+        v14_m = val_rep.get("v1_4_final_refinement") or {}
         val_status = (
-            f"Completed (Combined k={comb.get('cohen_kappa')}, AC1={comb.get('gwet_ac1')}, "
-            f"Po={comb.get('observed_agreement_pct')}%; Wave1 Precision={cons_m.get('unweighted_precision_pct')}%)"
+            f"Completed (Independent dual-reviewer audit, blinded to each other's ratings while aware of algorithmic stratum labels: "
+            f"Combined k={comb.get('cohen_kappa')}, AC1={comb.get('gwet_ac1')}, Po={comb.get('observed_agreement_pct')}%; "
+            f"Wave1 Precision={cons_m.get('unweighted_precision_pct')}%; Post-refinement Precision={v14_m.get('post_refinement_unweighted_precision_pct')}%)"
         )
         val_loc = "data/validation/validation_wave1_consensus_final.xlsx; outputs/reports/validation_agreement_report.json"
     else:
@@ -417,7 +698,7 @@ def _write_excel_supplements(project_root: Path, n_master: int) -> Path:
         {"guideline": "PRISMA-S", "item_no": "6", "item": "Contacts (no authors contacted; bibliographic metadata study)", "status": "Not applicable", "location": "Materials & Methods"},
         {"guideline": "PRISMA-S", "item_no": "7", "item": "Other methods (no hand-searching or grey-literature addition to preserve single-denominator corpus)", "status": "Reported", "location": "Materials & Methods"},
         {"guideline": "PRISMA-S", "item_no": "8", "item": "Full search strategies (exact untruncated WoSCC and Scopus Boolean queries + pilot blocks)", "status": "Reported", "location": "Online Resource S1 (config/queries.yaml)"},
-        {"guideline": "PRISMA-S", "item_no": "9", "item": "Limits and restrictions (2006-2026, English language, Article/Review, WoS subject exclusions)", "status": "Reported", "location": "Materials & Methods; Online Resource S1"},
+        {"guideline": "PRISMA-S", "item_no": "9", "item": "Limits and restrictions (2006-2026, Article/Review; Scopus English query limit, unified English screening, WoS subject exclusions)", "status": "Reported", "location": "Materials & Methods; Online Resource S1"},
         {"guideline": "PRISMA-S", "item_no": "10", "item": "Search filters (custom clinical phenotype blocks & exclusion clauses; no external validated filter reused)", "status": "Reported", "location": "Materials & Methods; Online Resource S1, S4"},
         {"guideline": "PRISMA-S", "item_no": "11", "item": "Prior work (novel search strategy designed for Rome III-V pediatric DGBIs)", "status": "Not applicable", "location": "Introduction; Materials & Methods"},
         {"guideline": "PRISMA-S", "item_no": "12", "item": "Updates (cross-sectional single-day UTC acquisition; no subsequent search update)", "status": "Reported", "location": "Materials & Methods; Online Resource S1"},
@@ -429,20 +710,20 @@ def _write_excel_supplements(project_root: Path, n_master: int) -> Path:
         {"guideline": "BIBLIO", "item_no": "1", "item": "Title identifying scientometric/bibliometric study and topic", "status": "Reported", "location": "Title Page"},
         {"guideline": "BIBLIO", "item_no": "2", "item": "Structured abstract (Purpose, Methods, Results, Conclusion)", "status": "Reported", "location": "Abstract"},
         {"guideline": "BIBLIO", "item_no": "3", "item": "Background and scientific rationale (Rome III-V DGBI epidemiology & evidence asymmetry)", "status": "Reported", "location": "Introduction"},
-        {"guideline": "BIBLIO", "item_no": "4", "item": "Explicit objectives and prespecified hypotheses (H1-H4) & secondary aims", "status": "Reported", "location": "Introduction"},
+        {"guideline": "BIBLIO", "item_no": "4", "item": "Explicit objectives and a-priori hypotheses (H1-H4) & secondary aims", "status": "Reported", "location": "Introduction"},
         {"guideline": "BIBLIO", "item_no": "5", "item": "Search engines / bibliographic databases and rationale for WoSCC + Scopus", "status": "Reported", "location": "Materials & Methods"},
         {"guideline": "BIBLIO", "item_no": "6", "item": "Complete search strategy, Boolean blocks, and exact query strings", "status": "Reported", "location": "Materials & Methods; Online Resource S1"},
         {"guideline": "BIBLIO", "item_no": "7", "item": "Time period (January 2006-November 20, 2026 UTC; complete-year vs 2026 Rome V split)", "status": "Reported", "location": "Materials & Methods; Results"},
         {"guideline": "BIBLIO", "item_no": "8", "item": "Eligibility criteria, Focus Rule, exclusion priority cascade, and non-English/doc-type gates", "status": "Reported", "location": "Materials & Methods; Fig. 1; Online Resource S4"},
         {"guideline": "BIBLIO", "item_no": "9", "item": "Data refinement, deduplication, entity harmonization, and citation scale standardization (NCI)", "status": "Reported", "location": "Materials & Methods; Online Resource S1, S4, S5"},
-        {"guideline": "BIBLIO", "item_no": "10", "item": "Quality / screening validation (independent mutually blinded dual-reviewer audit n=263 + gold recall)", "status": val_status, "location": val_loc},
+        {"guideline": "BIBLIO", "item_no": "10", "item": "Quality / screening validation (independent dual-reviewer audit blinded to partner ratings while aware of algorithmic strata, n=263 + gold recall)", "status": val_status, "location": val_loc},
         {"guideline": "BIBLIO", "item_no": "11", "item": "Data synthesis, statistical models, software versions, and network/burst parameters", "status": "Reported", "location": "Materials & Methods (Statistical and network modeling)"},
         {"guideline": "BIBLIO", "item_no": "12", "item": "Schematic flow diagram of record selection and exclusion counts", "status": "Reported", "location": "Fig. 1"},
         {"guideline": "BIBLIO", "item_no": "13", "item": "Main quantitative findings (volume, pediatric-normalized growth, H1-H4, citation impact)", "status": "Reported", "location": "Results; Tables 1-2; Figs. 2-4"},
         {"guideline": "BIBLIO", "item_no": "14", "item": "Core journals and disciplinary structure (Bradford zoning, specialty bridge)", "status": "Reported", "location": "Results; Online Resource Fig. S1C, S3"},
         {"guideline": "BIBLIO", "item_no": "15", "item": "Productivity and collaboration networks (countries, institutions, authors)", "status": "Reported", "location": "Results; Online Resource Fig. S1A-B, S3"},
         {"guideline": "BIBLIO", "item_no": "16", "item": "Thematic landscape and temporal evolution (Leiden keyword communities, Kleinberg bursts)", "status": "Reported", "location": "Results; Online Resource Fig. S2, S3, S4"},
-        {"guideline": "BIBLIO", "item_no": "17", "item": "Summary and interpretation of principal findings", "status": "Reported", "location": "Discussion (Principal findings & Review inflation)"},
+        {"guideline": "BIBLIO", "item_no": "17", "item": "Summary and interpretation of principal findings", "status": "Reported", "location": "Discussion (Principal findings & Review-to-trial balance)"},
         {"guideline": "BIBLIO", "item_no": "18", "item": "Comparison with prior literature and clinical/research-policy implications", "status": "Reported", "location": "Discussion"},
         {"guideline": "BIBLIO", "item_no": "19", "item": "Methodological strengths, limitations, and generalizability boundaries", "status": "Reported", "location": "Discussion (Strengths, limitations, and future directions)"},
         {"guideline": "BIBLIO", "item_no": "20", "item": "Conclusions and transparent declarations (ethics, funding, CoI, authorship, data/code, AI)", "status": "Reported", "location": "Discussion; Declarations"},
@@ -455,7 +736,7 @@ def _write_excel_supplements(project_root: Path, n_master: int) -> Path:
             ("S2_GoldRecall_RomeEras", s2_df),
             ("S3_Collab_Journals_TopNCI", s3_df),
             ("S4_Lexicons_CheckTags", s4_df),
-            ("S5_Sensitivity_S1_to_S5", s5_df),
+            ("S5_Sensitivity_S1_to_S8", s5_df),
             ("S6_BIBLIO_PRISMAS_Checklists", s6_df),
         ):
             sdf.to_excel(writer, sheet_name=sheet_name, index=False)
@@ -482,7 +763,9 @@ def _write_open_science_release(project_root: Path, df: pd.DataFrame) -> tuple[P
         "# Public Analytic Corpus Data Dictionary (License-Compliant Release)",
         "",
         f"- **Records (`N`):** {len(pub_df)}",
-        "- **Compliance Note:** Copyrighted Web of Science and Scopus raw abstracts, full author/affiliation strings, and verbatim funding text fields are intentionally excluded per Clarivate and Elsevier database licensing terms. Identifiers (`doi`, `pmid`) and all derived analytic classifications, normalized citation indices (`nci`), and sensitivity flags required to reproduce Tables 1–2 and S1–S5 are retained.",
+        "- **Compliance Note:** Copyrighted Web of Science and Scopus raw abstracts, full author/affiliation strings, and verbatim funding text fields are intentionally excluded per Clarivate and Elsevier database licensing terms. Identifiers (`doi`, `pmid`) and all derived analytic classifications, normalized citation indices (`nci`), and sensitivity flags required to reproduce Tables 1–2 and Supplementary Tables S1, S2, S5, and S6 (plus Datasets S3–S4) are retained.",
+        "- **PubMed Coverage Note:** Of N = 728 included articles, 587 (80.6%) have a PubMed ID (`pmid`) and 141 (19.4%) are indexed in Web of Science Core Collection and/or Scopus without PubMed indexing.",
+        "- **Shared Supplement-Level DOI Note:** Three distinct 2016 supplement articles with separate PubMed IDs (`REC_00087` / PMID `27380594`, `REC_00105` / PMID `27380599`, and `REC_00487` / PMID `27380598`) share a publisher-assigned issue-level DOI (`10.1097/mpg.0000000000001220`). Because they have distinct titles and PMIDs, all three are intentionally retained as separate records.",
         "",
         "## Variables",
         "",
@@ -600,7 +883,7 @@ def run_consistency_audit(project_root: Path, check_figures: bool = True) -> dic
             "open_science_license_safe": len(leaked) == 0,
         },
         "figures": fig_status,
-        "online_resources_xlsx": str(xlsx_path),
+        "supplementary_tables_xlsx": str(xlsx_path),
         "open_science_csv": str(os_csv_path),
         "open_science_dict": str(os_dict_path),
     }

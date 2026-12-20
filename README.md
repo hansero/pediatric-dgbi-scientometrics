@@ -1,6 +1,6 @@
 # Pediatric DGBI Scientometrics (2006–2026)
 
-**Evidence Asymmetry, Review Inflation, and Citation Impact in Pediatric Disorders of Gut-Brain Interaction (2006–2026): A Scientometric Study**
+**Evidence Asymmetry and Citation Impact Across Early-Life Disorders of Gut-Brain Interaction (2006–2026): A Scientometric Study**
 
 **Authors:**
 - **Oguzhan Serin, MD, MSc** — Department of Pediatrics, Ankara Training and Research Hospital, Ankara, Türkiye ([ORCID: 0000-0002-3276-748X](https://orcid.org/0000-0002-3276-748X))
@@ -18,7 +18,7 @@ This repository provides the reproducible computational pipeline, license-compli
 5. Multi-disorder / broad pediatric DGBI umbrella literature
 
 The codebase evaluates four prespecified hypotheses across the fixed `N = 728` corpus (2006–2026):
-- **H1:** Research output vs. Rome IV community prevalence parity (Relative Representation Ratios, RRR).
+- **H1:** Research output vs. community prevalence representation (**Observed-to-Expected [O/E] single-disorder share ratios**, `n = 634`: colic O/E `5.80` [range `3.00–10.46`], regurgitation `0.12`, dyschezia `0.06`, functional diarrhea `0.34` at the 0.6% European estimate [`0.21–0.48`], open above the 0.0% US survey floor; interpreted alongside evidence design rather than equating volume differences directly to clinical treatment gaps).
 - **H2:** Evidence architecture (strict RCTs, review-to-RCT ratios, review-to-original ratios, inclusive overlap masking).
 - **H3:** Commercial/mixed sponsorship vs. biotic/formula thematic focus (logistic and Firth-penalized multivariable models, 2009–2025, `n = 620`).
 - **H4:** Rome III (2006–2015, `n = 248`) vs. Rome IV (2016–2025, `n = 429`) transitions alongside partial 2026 Rome V updates (`n = 51`), plus two-stage negative binomial (NB2) mature citation modeling (2006–2024, `n = 632`) and Leiden/Kleinberg thematic network analyses.
@@ -34,10 +34,10 @@ The codebase evaluates four prespecified hypotheses across the fixed `N = 728` c
 │   │   ├── analytic_corpus_public_release.csv   # License-compliant N = 728 record-level analytic dataset
 │   │   └── DATA_DICTIONARY.md                   # Variable definitions and compliance statement
 │   ├── tables/
-│   │   ├── Online_Resources_S1_to_S6.xlsx       # Complete supplementary tables (S1–S6)
+│   │   ├── Supplementary_Tables_S1_to_S6.xlsx   # Complete supplementary workbook (Tables S1, S2, S5, S6 & Datasets S3–S4)
 │   │   └── table_*.csv / network_*.csv          # Aggregated descriptive, regression, sensitivity, and network tables
 │   ├── reports/                                 # JSON statistical, validation, coverage, and consistency audit reports
-│   └── figures/                                 # Figures 1–4 and S1–S2 (PNG, SVG, PDF)
+│   └── figures/                                 # Figures 1–4 and S1–S3 (PNG, SVG, PDF; Fig. 4: NB2 citation forest plot; Fig. S3: alluvial flows)
 ├── src/
 │   ├── audit/consistency_audit.py               # Single-denominator (N = 728) verification & supplement builder
 │   ├── classify/                                # Rule-based screening, evidence hierarchy, themes/funding, NCI
@@ -45,7 +45,7 @@ The codebase evaluates four prespecified hypotheses across the fixed `N = 728` c
 │   ├── enrich/                                  # PubMed, OpenAlex, and Crossref metadata enrichment clients
 │   ├── ingest/                                  # WoSCC and Scopus parsers and search-execution auditing
 │   ├── network/                                 # Collaboration networks, Bradford zones, Leiden clustering, Kleinberg bursts
-│   ├── stats/                                   # Pediatric-offset trends, RRR, Fisher/Monte Carlo, Logit/Firth, NB2 models
+│   ├── stats/                                   # Pediatric-offset trends, O/E prevalence representation, Fisher/Monte Carlo, Logit/Firth, NB2 models
 │   └── viz/                                     # Matplotlib figure generators with colorblind-safe Okabe-Ito palette
 ├── tests/                                       # Unit, pipeline, and open-science release verification tests
 ├── pyproject.toml
@@ -103,6 +103,15 @@ python run_pipeline.py --help
 | Mature citation cohort | 2006–2024 | **632** | 45 (2025) + 51 (2026) | Median citations/NCI and two-stage NB2 citation models |
 | Funding regression window | 2009–2025 | **620** | 57 (2006–2008) + 51 (2026) | Biotic/formula logistic regression (H3) |
 | CoI descriptive window | 2017–2026 | **442** | 286 pre-2017 | Industry conflict-of-interest summaries |
+
+---
+
+## Release Notes (`v2.0.0`)
+
+- Updated study title and H1 framing to the **Observed-to-Expected (O/E)** single-disorder share ratio framework (`n = 634`) alongside existing regression and sensitivity outputs.
+- Split the former combined Figure 4 into standalone **`Fig. 4` (NB2 citation forest plot, `fig4_nb2_citation_forest`)** and **`Fig. S3` (2009–2026 thematic, evidence, and funding alluvial flows, `fig_s3_alluvial_flows`)** under `outputs/figures/`.
+- Replaced journal-specific supplementary workbook naming with **`outputs/tables/Supplementary_Tables_S1_to_S6.xlsx`** and updated `outputs/open_science/DATA_DICTIONARY.md` with PubMed coverage (`587/728` with PMID; `141/728`, `19.4%` without) and the 3-article shared supplement-level DOI note (`10.1097/mpg.0000000000001220`).
+- Added pinned dependency lockfile (`requirements_lock.txt`) for reproducible Python environment setup.
 
 ---
 
